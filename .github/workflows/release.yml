@@ -1,0 +1,28 @@
+name: 发布离线包
+on:
+  push:
+    tags: ['v1.0.0']
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    if: github.repository == 'GX-WHU/railmap-wuhan'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: 构建离线包并核验锁定数据
+        run: python3 -B .github/package.py "$GITHUB_REF_NAME"
+      - name: 发布离线包与校验文件
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --verify-tag \
+            --title "武汉铁路枢纽运行图 $GITHUB_REF_NAME" --notes-file .github/releases/v1.0.0.md \
+            "dist/railmap-wuhan-$GITHUB_REF_NAME.zip" "dist/railmap-wuhan-$GITHUB_REF_NAME.zip.sha256"

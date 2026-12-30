@@ -2,7 +2,7 @@
 
 在武汉铁路地图上回放一天的列车运行。沿着旅游环线看列车两次跨江，或把武汉、汉口、武昌、武汉东放在同一块看板上，对照到发时刻和站场动画。
 
-**[下载 v1.0.0 离线包](https://github.com/XiangGao-WHU/railmap-wuhan/releases/download/v1.0.0/railmap-wuhan-v1.0.0.zip)** · [使用与数据说明](docs/使用与数据说明.md) · [数据下载与格式](docs/数据交换格式.md)
+**[下载 v1.0.0 离线包](https://github.com/GX-WHU/railmap-wuhan/releases/download/v1.0.0/railmap-wuhan-v1.0.0.zip)** · [使用与数据说明](docs/使用与数据说明.md) · [数据下载与格式](docs/数据交换格式.md)
 
 本项目免费提供。部分车次、站台和车型资料来自 [RailGo](https://api.railgo.dev/)。底图与轨道 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright/zh-CN)，地图数据库按 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) 提供。
 
