@@ -1,0 +1,51 @@
+#geographic,#geographic canvas{position:absolute;inset:0;pointer-events:none}
+#geographic{background:#f8f9f6;overflow:hidden}
+#geographic canvas{will-change:transform}
+#map:not(.geoview) .mapOnly,#map.geoview .diagramOnly,#map.geoview #est{display:none!important}
+#mode{display:flex;align-items:center;gap:2px;padding:3px}
+#mode button{height:30px;font-size:12.5px;min-width:56px;padding:0 10px;border-radius:7px;font-weight:500}
+#mode button[aria-pressed=true]{background:#2f485e;color:#fff}
+.geoview .glass:not(#stopFollow){background:#fffffff5;border-color:#c4d0d8;box-shadow:0 2px 9px #24425b19}
+.geoview .glass:not(#stopFollow) button,.geoview .maptools button.glass{color:#2b455e}
+.geoview .glass button+button{border-color:#dce4e8}
+.geoview .glass:not(#stopFollow) button:hover,.geoview .maptools button.glass:hover{background:#eaf2f6}
+.geoview #mode button[aria-pressed=true],.geoview #mode button[aria-pressed=true]:hover{background:#153e57;color:white}
+.geoview .metrics span,.geoview .metrics>button:hover span{color:#576b7a}
+.geoview #moving{color:#007e71}
+.geoview #dwelling{color:#ac6309}
+.geoview .metrics em{background:#009582}
+.geoview .metrics .amber{background:#d2861e}
+.geoview .legend{left:14px;bottom:12px;background:#0b1e32ed;padding:7px 12px;gap:13px;border-radius:8px}
+.geoview .legend span{color:#e3eff8}
+#mapcredit{position:absolute;bottom:10px;right:14px;display:flex;align-items:center;gap:4px;background:#ffffffed;border-radius:5px;color:#375368;font-size:11px;padding:5px 8px;box-shadow:0 0 0 1px #29436419}
+#mapcredit a{color:#244f6f;text-decoration:none}
+#mapcredit a:hover{text-decoration:underline}
+#ruler{display:inline-block;text-align:center;height:17px;border:solid #486575;border-width:0 1px 2px;white-space:nowrap;margin:0 6px 0 0;font-size:10px}
+#where small{overflow-wrap:anywhere}
+#showRoute{justify-content:flex-start;margin:0 18px;padding:6px 8px 6px 12px;background:#162c40;color:#aad3f4;font-size:12px}
+#showRoute:hover{background:#203e58;color:white}
+#showRoute i:last-child{margin-left:auto}
+#showRoute i svg{width:15px;height:15px}
+#routeList .segment{width:100%;border-bottom:1px solid #27384e;border-radius:0;display:grid;grid-template-columns:minmax(0,1fr) auto 18px;padding:12px;gap:6px 10px;text-align:left}
+.segment strong{color:#e2edf9;grid-column:1;font-size:14px}
+.segment i{grid-area:1/3/3/4;color:#899fb3}
+.segment span{font-size:13px;grid-row:2;grid-column:1/3;color:#7be2ce;white-space:normal}
+.segment small{font-variant-numeric:tabular-nums}
+@media(max-width:520px){#routeList .segment{grid-template-columns:minmax(0,1fr) 18px}.segment i{grid-area:1/2/3/3}.segment small{grid-row:3}.segment span{grid-column:1}}
+@media(max-width:1050px){#mode button{min-width:43px;padding:0 6px;font-size:12px}.geoview .legend{gap:8px}.geoview .legend span{font-size:11px}}
+@media(max-width:950px){.geoview .legend{bottom:41px;left:9px}#mapcredit{bottom:8px;left:9px;right:auto}}
+@media(max-width:760px){#mode{position:absolute;right:0;top:45px}#layerMenu{top:86px;max-height:calc(100% - 94px)}#mode button{font-size:11.5px}#stopFollow{top:99px}.geoview .legend{padding:5px 8px}.geoview .legend span{font-size:10px}#mapcredit{font-size:10px}}
+@media(max-width:389px){.geoview .legend{max-width:calc(100% - 65px);gap:4px}.geoview .legend span{font-size:9px}}
+@media(max-height:540px) and (orientation:landscape){#mode{position:static}.geoview .zoom{bottom:39px}.geoview .legend{bottom:10px}.geoview .legend span{font-size:10px}#mapcredit{bottom:9px;right:10px;left:auto}#ruler{display:none}}
+@media(max-height:540px) and (orientation:landscape){
+  .geoview .legend{padding:5px 7px;gap:7px}
+  .geoview .legend span{font-size:10px;gap:3px}
+  .geoview #mapcredit{padding:4px;font-size:10px}
+}
+@media(max-height:540px) and (orientation:landscape) and (max-width:905px){
+  .geoview .legend{display:none}
+}
+@media(max-height:340px) and (orientation:landscape){
+  .geoview .zoom{grid-template-columns:repeat(2,34px);bottom:33px;right:10px}
+  .geoview .zoom button{height:33px;min-width:34px;border:0}
+}

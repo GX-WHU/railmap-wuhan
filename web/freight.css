@@ -1,0 +1,85 @@
+/* Freight shares the main map projection and replay clock. */
+:root{--cargo:#ffb46e;--cargo-bg:#362b25}
+:root[data-theme=light]{--cargo:#984207;--cargo-bg:#fff1e3}
+#freightToggle{font-weight:600}
+#freightToggle i,.fc-search,#freightDay{color:var(--cargo)}
+#freightToggle[aria-pressed=true]{background:var(--cargo-bg);color:var(--cargo)}
+#freightRails{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#freightStatus{position:absolute;left:18px;top:102px;padding:9px 12px;font-size:13px;color:var(--cargo);font-weight:600;line-height:18px}
+#freightStatus:before{content:"";width:9px;height:9px;background:var(--cargo);border:1px solid var(--panel);border-radius:2px}
+.freightOnly #freightStatus{top:18px}
+.freightOn #side :is(#board,#detail),.freightOn #mode,.freightOn #cities,.freightOn #clearLine,
+.freightOnly .date:not(#freightDay),.freightOnly .metrics,.freightOnly #legend,
+.freightOnly .headtools :is(#tours,#stats,#dataButton,#multi,#platforms),
+.freightOnly #layerMenu :is(#types,hr,h3:not(:first-child)),.freightOnly #layerMenu label:has([data-opt="through"]),
+#freightDateShort{display:none!important}
+.freightOn:not(.freightOnly) .metrics:before{content:"客运";font-size:11px;color:var(--soft);writing-mode:vertical-rl;letter-spacing:3px;padding-left:8px}
+#freightPane {height:100%;display:flex;flex-direction:column;min-height:0;overflow:hidden;text-align:left}
+#freightPane button{color:var(--ink)}
+#freightPane button:hover,.fc-actions button:hover{background:var(--light)}
+.fc-head,.fc-actions,.fc-head strong,.fc-filters,.fc-foot,.fc-summary,.fc-title,.fc-code,#freightTabs,.fc-switch,.fc-row>span {display:flex;align-items:center;gap:9px}
+.fc-filters label{color:var(--soft)}
+.fc-head{padding:16px 16px 12px;flex-wrap:wrap;gap:5px}
+.fc-head strong{font-size:19px;letter-spacing:1px;margin-right:auto}
+.fc-head button,.fc-foot button,.fc-title button,.fc-summary button{font-size:12px;padding:6px;gap:4px}
+#freightPane .fc-head button,#freightPane .fc-title button,#freightPane .fc-foot button,#freightPane .fc-summary button{color:var(--mint)}
+.fc-head svg,.fc-title svg,.fc-foot svg{width:15px;height:15px}
+.fc-switch{margin:0 16px;background:var(--bg);border:1px solid var(--line);border-radius:9px;gap:2px;padding:3px}
+.fc-switch button{flex:1;height:30px;font-size:13px}
+#freightPane .fc-switch [aria-pressed=true]{color:var(--cargo);background:var(--panel);font-weight:600;box-shadow:0 1px 5px #13213520}
+.fc-filters{justify-content:space-between;padding:12px 16px 3px;font-size:12px}
+#freightType{color:var(--ink);background:var(--panel);font:inherit;width:68%;max-height:40px;border:1px solid var(--line);border-radius:6px;padding:5px}
+#freightTabs{border-bottom:1px solid var(--line);gap:0;padding:0 12px}
+#freightTabs button{padding:12px 5px 10px;border-radius:0;flex:1;font-size:13px;box-shadow:inset 0 -2px transparent}
+#freightTabs [aria-pressed=true]{color:var(--cargo);font-weight:600;box-shadow:inset 0 -2px var(--cargo)}
+#freightScroll{flex:1;overflow:auto;overscroll-behavior:contain;min-height:0}
+.fc-foot,.fc-summary{justify-content:space-between;color:var(--soft);font-size:12px;padding:8px 16px;background:var(--bg);min-height:39px}
+.fc-foot{border-top:1px solid var(--line)}
+.fc-summary b{font-weight:600;color:var(--ink)}
+.fc-empty{margin:18px 14px;background:var(--bg);border-radius:10px;text-align:center;padding:23px 10px 13px}
+.fc-empty strong{font-size:15px}
+.fc-empty p,.fc-selection p,.fc-note,.fc-detail{font-size:12px;color:var(--soft);line-height:1.8;overflow-wrap:anywhere}
+.fc-empty p{margin:5px 0 15px}
+#freightPane .fc-near{display:flex;width:100%;line-height:1.65;padding:10px 7px;color:var(--panel);background:var(--mint);font-size:13px;font-weight:600;white-space:normal}
+#freightPane .fc-near:hover{filter:brightness(1.06)}
+#freightPane .fc-link{color:var(--mint);padding:10px;margin-top:4px;font-size:13px}
+.fc-note,.fc-subtitle{margin:12px 16px}.fc-subtitle{font-size:13px;font-weight:600;color:var(--soft)}
+.fc-row{width:100%;padding:13px 16px;border-bottom:1px solid var(--line);text-align:left;white-space:normal;border-radius:0;overflow-wrap:anywhere}
+.fc-row{display:block;line-height:1.5;content-visibility:auto;contain-intrinsic-size:auto 96px}
+.fc-row>span{flex-wrap:wrap;gap:4px 8px}
+.fc-row b,.fc-row time,.fc-code{font-weight:600;font-size:15px;font-variant-numeric:tabular-nums}
+.fc-row time{margin-left:auto;color:var(--cargo);font-size:13px}
+.fc-row.fc-running{background:var(--cargo-bg);box-shadow:inset 3px 0 var(--cargo)}
+.fc-route{font-size:13px;margin:4px 0}
+.fc-tag{background:var(--light);border-radius:4px;padding:1px 5px;font-size:11px;color:var(--mint)}
+.fc-tag[data-kind=计划]{color:var(--blue)}
+.fc-sub{color:var(--soft);font-size:12px}
+.fc-selection{padding:6px 16px 20px;overflow-wrap:anywhere}
+.fc-selection h3{margin:10px 0 6px}
+.fc-selection p{margin-bottom:7px}
+.fc-title{justify-content:space-between;font-size:12px}
+.fc-title svg{transform:rotate(180deg)}
+.fc-code{font-size:21px;justify-content:space-between;margin-top:6px}
+.fc-code small{font-weight:400;color:var(--cargo)}
+.fc-detail{padding:10px 12px;background:var(--cargo-bg);color:var(--cargo);border-radius:7px;margin:12px 0}
+.fc-actions{margin:12px 0;flex-wrap:wrap}
+.fc-actions button{background:var(--bg);color:var(--mint);flex:1;padding:9px;font-size:13px;border:1px solid var(--line)}
+#freightPane .fc-actions button:last-child{background:var(--mint);color:var(--panel);font-weight:600}
+.fc-files a{font-size:13px}
+@media(min-width:1321px) and (max-width:1460px){
+  .topbar{padding-inline:15px;gap:12px}.topbar .headtools{gap:2px}
+  .topbar .headtools #stats span{display:none}.topbar .searchbox{min-width:0;max-width:19vw}
+}
+@media(max-width:900px){.headtools #freightToggle span{display:none}.topbar .headtools #freightToggle{padding-inline:4px;min-width:30px}}
+@media(max-width:1220px){.topbar .headtools #tours span,.topbar .headtools #stats span{display:none}}
+@media(max-width:1020px){.topbar .headtools #multi span,.topbar .headtools #platforms span{display:none}.topbar .headtools :is(#multi,#platforms) i{display:flex}}
+@media(max-width:760px){.fc-head{padding:11px 48px 10px 14px}.fc-head strong{font-size:16px}.fc-head button{padding-inline:3px}.fc-head i{display:none}
+ #freightStatus,.freightOnly #freightStatus{left:10px;top:10px;padding:7px 9px;font-size:12px}
+ .freightOn:not(.freightOnly) #freightStatus{top:78px}
+ .freightOnly .topbar #freightDateLabel{display:inline;font-size:12px}
+ #freightDay #freightDateShort{color:var(--cargo)}
+ .topbar .headtools #freightToggle{min-width:24px;padding:0 2px}
+}
+@media(max-width:460px){.topbar .headtools{gap:0}.topbar .searchbox{padding-inline:4px}}
+@media(max-width:405px){.freightOn:not(.freightOnly) .metrics:before{display:none}}
+@media(max-height:570px){.fc-filters{padding-top:5px}.fc-head{padding-block:4px}.fc-foot{padding-block:2px;min-height:26px}.fc-switch button{height:24px}#freightTabs button{padding-block:6px}}

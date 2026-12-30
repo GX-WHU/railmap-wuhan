@@ -1,0 +1,1712 @@
+[
+  {
+    "id": "2026-12-25_24000G151507",
+    "train": "G1515",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        1211,
+        1219
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        1210,
+        1219
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_38000G153720",
+    "train": "G1537",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "武汉",
+        649,
+        652
+      ]
+    ],
+    "alternate": [
+      [
+        "武汉",
+        648,
+        651
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_38000G20450E",
+    "train": "G2045/G2048",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "武汉",
+        627,
+        636
+      ]
+    ],
+    "alternate": [
+      [
+        "武汉",
+        628,
+        636
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_390000G67801",
+    "train": "G678/G675",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        800,
+        800
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        802,
+        802
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_39000D520808",
+    "train": "D5208",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        1246,
+        1246
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        1183,
+        1183
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_39000D59710A",
+    "train": "D5971",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        630,
+        630
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        625,
+        625
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_39000G179307",
+    "train": "G1793/G1796",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        580,
+        600
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        580,
+        604
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_39000G345910",
+    "train": "G3459",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        1112,
+        1112
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        1110,
+        1110
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_39000G683909",
+    "train": "G6839",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        1251,
+        1251
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        1249,
+        1249
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_3b000G118804",
+    "train": "G1188/G1185",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "武汉",
+        639,
+        645
+      ]
+    ],
+    "alternate": [
+      [
+        "武汉",
+        638,
+        645
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_41000G390600",
+    "train": "G3906",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        792,
+        792
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        791,
+        791
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_42000D30080Y",
+    "train": "D3008/D3005",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        726,
+        738
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        726,
+        734
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_42000D315806",
+    "train": "D3158/D3155",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        600,
+        626
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        600,
+        629
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_42000D581209",
+    "train": "D5812",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        831,
+        831
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        826,
+        826
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_42000G678206",
+    "train": "G6782",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        785,
+        785
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        782,
+        782
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_4e0000G5260E",
+    "train": "G526",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "武汉",
+        1036,
+        1036
+      ]
+    ],
+    "alternate": [
+      [
+        "武汉",
+        1037,
+        1037
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_4e0000G6920C",
+    "train": "G692",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "武汉",
+        699,
+        699
+      ]
+    ],
+    "alternate": [
+      [
+        "武汉",
+        700,
+        700
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_4e0000G8520G",
+    "train": "G852/G853",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "武汉",
+        703,
+        703
+      ]
+    ],
+    "alternate": [
+      [
+        "武汉",
+        705,
+        705
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_4e000G110320",
+    "train": "G1103",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "武汉",
+        405,
+        405
+      ]
+    ],
+    "alternate": [
+      [
+        "武汉",
+        408,
+        408
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_4e000G228801",
+    "train": "G2288/G2289",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "武汉",
+        447,
+        447
+      ],
+      [
+        "汉口",
+        470,
+        485
+      ]
+    ],
+    "alternate": [
+      [
+        "武汉",
+        447,
+        447
+      ],
+      [
+        "汉口",
+        468,
+        485
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_4r000G323208",
+    "train": "G3232/G3229",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        1050,
+        1071
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        1050,
+        1072
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_4r000G68080A",
+    "train": "G6808",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        596,
+        596
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        595,
+        595
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_4r000G681802",
+    "train": "G6818",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        777,
+        777
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        775,
+        775
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_4r000G682802",
+    "train": "G6828",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        956,
+        956
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        955,
+        955
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_4r000G683806",
+    "train": "G6838",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        1106,
+        1106
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        1105,
+        1105
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_4r000G68480B",
+    "train": "G6848",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        1263,
+        1263
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        1262,
+        1262
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_53000G323901",
+    "train": "G3239",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        1041,
+        1041
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        1040,
+        1040
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_54000D227202",
+    "train": "D2272/D2273",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        854,
+        866
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        853,
+        866
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_550000D956A0",
+    "train": "D956/D957",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        844,
+        851
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        843,
+        851
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_55000D221602",
+    "train": "D2216/D2217",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "武汉",
+        880,
+        895
+      ],
+      [
+        "汉口",
+        916,
+        920
+      ]
+    ],
+    "alternate": [
+      [
+        "武汉",
+        881,
+        895
+      ],
+      [
+        "汉口",
+        916,
+        920
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_55000D249604",
+    "train": "D2496/D2497",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        1065,
+        1069
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        1064,
+        1069
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_55000D306003",
+    "train": "D3060/D3061",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        910,
+        910
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        911,
+        911
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_55000G154007",
+    "train": "G1540/G1541",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "武汉",
+        708,
+        712
+      ]
+    ],
+    "alternate": [
+      [
+        "武汉",
+        709,
+        712
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_55000G174403",
+    "train": "G1744/G1745",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "武汉",
+        1105,
+        1115
+      ]
+    ],
+    "alternate": [
+      [
+        "武汉",
+        1103,
+        1115
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_56000D22220C",
+    "train": "D2222/D2223",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        763,
+        769
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        761,
+        769
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_56000D224608",
+    "train": "D2246/D2247",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        889,
+        897
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        890,
+        897
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_56000D226208",
+    "train": "D2262/D2263",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        835,
+        840
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        838,
+        845
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_56000G324206",
+    "train": "G3242/G3243",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        720,
+        720
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        719,
+        719
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_580000G6480D",
+    "train": "G648",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "武汉",
+        1024,
+        1040
+      ]
+    ],
+    "alternate": [
+      [
+        "武汉",
+        1024,
+        1042
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_58000D224210",
+    "train": "D2242/D2243",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "武汉",
+        748,
+        752
+      ],
+      [
+        "汉口",
+        775,
+        794
+      ]
+    ],
+    "alternate": [
+      [
+        "武汉",
+        748,
+        752
+      ],
+      [
+        "汉口",
+        774,
+        794
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_5f000D315203",
+    "train": "D3152/D3153",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "武汉",
+        815,
+        815
+      ]
+    ],
+    "alternate": [
+      [
+        "武汉",
+        813,
+        813
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_5j0000G59004",
+    "train": "G590/G591",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "武汉",
+        858,
+        858
+      ]
+    ],
+    "alternate": [
+      [
+        "武汉",
+        857,
+        857
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_5l0000G452J0",
+    "train": "G452/G453",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        696,
+        696
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        695,
+        695
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_5l000D226808",
+    "train": "D2268/D2269",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        873,
+        879
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        872,
+        879
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_5l000D237304",
+    "train": "D2373",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        685,
+        693
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        684,
+        693
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_5l000D300607",
+    "train": "D3006/D3007",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        1162,
+        1175
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        1160,
+        1175
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_5l000D301402",
+    "train": "D3014/D3015",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        1382,
+        1382
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        1380,
+        1380
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_5l000D306402",
+    "train": "D3064/D3065",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        970,
+        970
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        971,
+        971
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_5l000G171607",
+    "train": "G1716/G1717",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        1022,
+        1056
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        1020,
+        1056
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_5l000G173603",
+    "train": "G1736/G1737",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        1200,
+        1204
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        1200,
+        1206
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_5l000G174100",
+    "train": "G1741",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "武汉",
+        635,
+        639
+      ]
+    ],
+    "alternate": [
+      [
+        "武汉",
+        633,
+        639
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_5l000G177203",
+    "train": "G1772/G1773",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "武汉",
+        682,
+        686
+      ]
+    ],
+    "alternate": [
+      [
+        "武汉",
+        683,
+        686
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_5l000G177602",
+    "train": "G1776/G1777",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "武汉",
+        1182,
+        1187
+      ]
+    ],
+    "alternate": [
+      [
+        "武汉",
+        1183,
+        1187
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_5l000G236601",
+    "train": "G2366/G2367",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        1243,
+        1243
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        1242,
+        1242
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_5q000G241002",
+    "train": "G2410/G2411",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        1338,
+        1338
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        1339,
+        1339
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_5u000D223610",
+    "train": "D2236/D2237",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "武汉",
+        686,
+        692
+      ],
+      [
+        "汉口",
+        715,
+        723
+      ]
+    ],
+    "alternate": [
+      [
+        "武汉",
+        686,
+        692
+      ],
+      [
+        "汉口",
+        716,
+        723
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_61000G155002",
+    "train": "G1550/G1547",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "武汉",
+        1043,
+        1048
+      ]
+    ],
+    "alternate": [
+      [
+        "武汉",
+        1043,
+        1052
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_61000G385400",
+    "train": "G3854/G3855",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "武汉",
+        647,
+        653
+      ],
+      [
+        "汉口",
+        674,
+        692
+      ]
+    ],
+    "alternate": [
+      [
+        "武汉",
+        647,
+        652
+      ],
+      [
+        "汉口",
+        674,
+        692
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_630000G54200",
+    "train": "G542",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "武汉",
+        705,
+        711
+      ]
+    ],
+    "alternate": [
+      [
+        "武汉",
+        705,
+        710
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_6c0000G8640K",
+    "train": "G864/G865",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "武汉",
+        636,
+        641
+      ]
+    ],
+    "alternate": [
+      [
+        "武汉",
+        636,
+        643
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_6c000G11400N",
+    "train": "G1140/G1141",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "武汉",
+        1136,
+        1143
+      ],
+      [
+        "汉口",
+        1166,
+        1179
+      ]
+    ],
+    "alternate": [
+      [
+        "武汉",
+        1136,
+        1143
+      ],
+      [
+        "汉口",
+        1165,
+        1179
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_6c000G17420F",
+    "train": "G1742",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "武汉",
+        845,
+        858
+      ]
+    ],
+    "alternate": [
+      [
+        "武汉",
+        845,
+        854
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_6c000G174609",
+    "train": "G1746/G1743",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "武汉",
+        700,
+        707
+      ]
+    ],
+    "alternate": [
+      [
+        "武汉",
+        700,
+        715
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_6c000G17780F",
+    "train": "G1778/G1775",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "武汉",
+        563,
+        571
+      ]
+    ],
+    "alternate": [
+      [
+        "武汉",
+        563,
+        572
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_6c000G178404",
+    "train": "G1784/G1781",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "武汉",
+        592,
+        599
+      ]
+    ],
+    "alternate": [
+      [
+        "武汉",
+        592,
+        597
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_6i0000G83004",
+    "train": "G830/G831",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "武汉",
+        1063,
+        1067
+      ],
+      [
+        "汉口",
+        1086,
+        1117
+      ]
+    ],
+    "alternate": [
+      [
+        "武汉",
+        1063,
+        1067
+      ],
+      [
+        "汉口",
+        1086,
+        1115
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_760000D3540H",
+    "train": "D354/D351",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        1008,
+        1017
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        1008,
+        1015
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_760000D6380I",
+    "train": "D638/D635",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        1001,
+        1012
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        1001,
+        1010
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_76000D22080L",
+    "train": "D2208/D2205",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        1013,
+        1024
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        1013,
+        1023
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_76000D224502",
+    "train": "D2245/D2248",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        905,
+        920
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        905,
+        919
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_76000D22640G",
+    "train": "D2264/D2261",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        1083,
+        1089
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        1083,
+        1088
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_76000D23740F",
+    "train": "D2374/D2371",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        1037,
+        1049
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        1037,
+        1050
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_76000D30580D",
+    "train": "D3058/D3055",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        927,
+        934
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        927,
+        935
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_76000D307808",
+    "train": "D3078/D3075",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        1102,
+        1114
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        1102,
+        1111
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_770000D6580E",
+    "train": "D658/D655",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        814,
+        818
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        831,
+        837
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_77000D22700F",
+    "train": "D2270/D2267",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        863,
+        868
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        858,
+        868
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_77000D227404",
+    "train": "D2274/D2271",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        895,
+        903
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        895,
+        904
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_78000G269004",
+    "train": "G2690/G2687",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "武汉",
+        1039,
+        1044
+      ]
+    ],
+    "alternate": [
+      [
+        "武汉",
+        1039,
+        1047
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-25_7b000G338401",
+    "train": "G3384/G3381",
+    "selected": "compass",
+    "other": "panorama",
+    "calls": [
+      [
+        "汉口",
+        523,
+        532
+      ]
+    ],
+    "alternate": [
+      [
+        "汉口",
+        523,
+        535
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-24_560000V52900",
+    "train": "V529/V532",
+    "selected": "compass",
+    "other": "gtfs",
+    "calls": [
+      [
+        "武昌",
+        -11,
+        15
+      ]
+    ],
+    "alternate": [
+      [
+        "武昌",
+        1429,
+        15
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-24_5l0000D98600",
+    "train": "D986/D987",
+    "selected": "compass",
+    "other": "gtfs",
+    "calls": [
+      [
+        "武昌",
+        -3,
+        3
+      ]
+    ],
+    "alternate": [
+      [
+        "武昌",
+        1437,
+        3
+      ]
+    ]
+  },
+  {
+    "id": "2026-12-24_670000V43700",
+    "train": "V437/V436",
+    "selected": "compass",
+    "other": "gtfs",
+    "calls": [
+      [
+        "武昌",
+        669,
+        669
+      ]
+    ],
+    "alternate": [
+      [
+        "武昌",
+        669,
+        668
+      ]
+    ]
+  }
+]

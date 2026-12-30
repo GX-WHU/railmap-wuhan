@@ -1,0 +1,105 @@
+:root[data-theme=light]{
+  color-scheme:light;
+  --bg:#f3f6f8;--panel:#fff;--light:#eaf0f4;--line:#dce4e9;
+  --mint:#007568;--ink:#172f45;--soft:#526a7e;--muted:#6b8092;--blue:#155b97;
+  --hover:#ebf3f7;--current:#e4f5f1;--accent:#115776;
+  --shadow:0 3px 12px #1a425013;
+  button:hover{background:var(--hover);color:var(--accent)}
+  .topbar,footer{background:var(--panel);border-color:var(--line)}
+  .brand h1{font-weight:700;letter-spacing:1px}
+  .brand img{border-radius:9px}
+  .date,.date i,.date b,.headtools button,.headtools #stats,.headtools #multi,.headtools #platforms{color:#354f63;border-color:var(--line)}
+  .headtools #stats,.headtools #multi,.headtools #platforms,.headtools #tours{background:none;border:none;padding-inline:9px}
+  .headtools button:hover,.headtools #multi:hover,.headtools #stats:hover,.headtools #platforms:hover,.headtools #tours:hover{background:var(--hover);color:var(--mint)}
+  .headtools #stats i,.headtools #platforms i,.headtools #multi i{color:#127e77}
+  #tours i{color:#ae4564}
+  .searchbox,kbd{color:var(--soft);background:var(--bg);border-color:var(--line)}
+  .searchbox:focus-within{border-color:var(--mint)}
+  .searchbox input::placeholder{color:var(--muted)}
+  .glass,.popover,dialog,#toast,#tip,#speed,#preview{background:#fffffff9;color:var(--ink);border-color:#ccd8e0;box-shadow:var(--shadow)}
+  dialog{background:white;border-radius:10px;box-shadow:0 12px 55px #233b5636}
+  dialog::backdrop{background:#162f4559;backdrop-filter:blur(2px)}
+  .glass{border-radius:7px}
+  .metrics button+button,.zoom button+button{border-color:var(--line)}
+  .maptools button,.zoom button,.metrics span,.metrics button:hover span,.legend span,.geoview .legend span,.estimate,#mapcredit,#mapcredit a{color:var(--soft)}
+  #dwelling{color:#a05a09}#moving{color:var(--mint)}
+  .metrics em{box-shadow:none;background:#158674}.metrics .amber{background:#cb751b}
+  #mode button[aria-pressed=true],.geoview #mode button[aria-pressed=true],.geoview #mode button[aria-pressed=true]:hover{background:#23536c;color:white}
+  #legend{background:#fffffff2;border-radius:6px;box-shadow:0 1px 6px #25455f1c;padding:7px 11px;gap:11px}
+  #legend b,#types em{background:var(--ink-day)}
+  #stopFollow{background:#f8fffc;border-color:#609d99;color:var(--mint)}
+  .sidecap,.sidecap>span,.sidecap button,.dheader button,.cols,#tip div,#layerMenu label,#clockwrap>span,#ticks,#modal p{color:var(--soft)}
+  .sidecap button:hover{background:none;color:var(--mint)}
+  .stationhead b,#rows button,#rows b,.traincode,.triplist .triprow.local,.segment strong,.bFoot span+span{color:var(--ink)}
+  .stationhead button i,#tabs,#boardFilters,#jump input,#jump button:not(.filled){background:var(--bg);color:var(--soft)}
+  #tabs .active,#boardFilters button[aria-pressed=true]{background:white;color:var(--mint);box-shadow:0 1px 4px #20384a25}
+  #rows button,button.multiRow{border-color:#e5ebef}
+  #rows button:hover,.results button.on,#picker button:hover,#roster button:hover,#routeList button:hover,button.multiRow:hover,.triplist .triprow:hover{background:var(--hover)}
+  #rows .next,button.multiRow.upcoming{background:var(--current);box-shadow:inset 3px 0 var(--mint)}
+  .tag{color:#046457;background:#d8f1e9}.tag.arr{color:#165f99;background:#e0edfc}
+  #picker .chosen,#speedMenu .chosen,#boardMaps[aria-pressed=true],#boardYards[aria-pressed=true],.multiBar button:hover,.presets button:hover,.pickList label:has(:checked){background:var(--current);border-color:#a8d4cd;color:var(--mint)}
+  #layerMenu input{background:#c8d4db}#layerMenu input:checked{background:var(--mint)}
+  .dheader button:hover,.searchbox i{color:var(--mint)}
+  .dtop .tag{color:#15597c!important;background:#e4eff5!important}
+  .status,.triplist .triprow.active{background:#e4f5f1;color:#026455}
+  .status small,.segment span{color:#176e65}
+  .dbtns button,#showRoute,.overview>div,.statline div{background:#edf3f7;color:#214f6a}
+  .dbtns .primary,.filled,#jump .filled,#editBoards,.yardActions button.filled{background:var(--mint);color:white;border-color:var(--mint)}
+  .dbtns .primary:hover,.filled:hover,#editBoards:hover{background:#075f58;color:white}
+  #boardCount{background:#ffffff26}
+  #clock:hover{background:none;color:#055c53}
+  .track{background:#d6e0e7}
+  #routeList .segment,.triprow .name:before,.bFoot,.multiBar button,.presets button,#boardFilters,.pickList label,#tourList button,.stationBoard,#roster button{border-color:var(--line)}
+  .triprow .name:before{background:#bac9d4}
+  .triplist .triprow{color:#506679}
+  .stationBoard{background:white;border-radius:8px}
+  #boardsPage{background:var(--bg)}
+  .boardTop{background:#fff;border-bottom:1px solid var(--line)}
+  .multiBar button,.presets button,.pickList label,#tourList button{background:white;color:#294960}
+  .bCols,.dwells,#tourList button:hover{background:#edf3f6;color:var(--soft)}
+  .dwells.occupied{background:#ffefd9;color:#924e08}
+  .bScroll{scrollbar-color:#c1cfd8 transparent}
+  .multiCredit,.multiCredit a,.bLocate,.pickBottom,.bFoot,#tourList .tourStops{color:var(--soft)}
+  .bLocate.manual{color:var(--mint);background:var(--current)}
+  .openStation i svg{color:var(--muted)}
+  button.multiRow b,.traincode,#catalog button b{color:var(--ink-day, var(--ink))!important}
+  button.multiRow time,#tourList time{color:var(--ink)}
+  .bYardGrid .model{color:#194571;background:#dbe9f9}
+  #tourList .tourNumber{color:#a8345b}
+  ::-webkit-scrollbar-thumb{background:#bdced9}
+  #map:not(.geoview){background:#f8fafc}
+  #map.day:not(.geoview){background:#fffdfa}
+  #map.night:not(.geoview){background:#e9eff6}
+  .water use:first-child{stroke:#c9e5f5}
+  .water use:nth-child(2){fill:#c6e7f8;stroke:#a6d3ec}
+  .water use:nth-child(3){stroke:#a6d3ec}
+  .water use:nth-child(4){stroke:#c6e7f8}
+  .water g:not(.riverwords){fill:#d4eafa;stroke:#b4d6e7}
+  .riverwords{fill:#417392;stroke:#f8fafc;stroke-width:2.5px;paint-order:stroke}
+  .localities{fill:#96b3c4;opacity:.45}
+  .bridges text,.node text{stroke:#f8fafc;fill:#2e536b}
+  .node.hub text,.node[data-name=天河机场] text{fill:#13364e}
+  .node.minor text,.node.boundary text{fill:#577084}
+  .node .pin{fill:#f8fcff;stroke:#1d4868}
+  .node .core{fill:#225174}
+  .node.chosen .pin,.node.chosen text{fill:var(--mint)}
+  .node.chosen .core{fill:white}
+  .node.chosen .halo{fill:#0d958820;stroke:#008779}
+  .node .switch{fill:white;stroke:#718597}
+  .node .unserved{fill:#fff;stroke:#8394a1}
+  .node[data-name=天河机场] path{fill:#245a7e}
+  .tracks .railBase{stroke:#fff}
+  .tracks .railCore{stroke:#f6f9fb}
+  .tracks [data-a]{stroke:var(--rail)}
+  #highlight path{stroke:#d47c09}
+  .bypassLabel{fill:#635778;stroke:#fafbfc}
+}
+@media(max-width:1040px){:root[data-theme=light] .headtools :is(#stats,#multi,#platforms,#tours){padding-inline:5px}}
+@media(max-width:760px){:root[data-theme=light] #legend{gap:4px 8px;padding:5px 6px}:root[data-theme=light] .headtools :is(#stats,#multi,#platforms,#tours){padding-inline:4px}}
+@media(max-width:480px){:root[data-theme=light] .headtools :is(#stats,#multi,#platforms,#tours){padding-inline:2px}}
+.bypassLabel{fill:#9bb7cf;font:12px "Microsoft YaHei UI",sans-serif;paint-order:stroke;stroke:#0c1827;stroke-width:5px;stroke-linejoin:round}
+.node .unserved{fill:#101d2e;stroke:#a5b6c6;stroke-width:2}
+.node.chosen .unserved{stroke:var(--mint);stroke-width:3}
+.estimate a{pointer-events:auto;color:inherit;text-decoration:none}
+.estimate a:hover{text-decoration:underline}
+@media(max-width:950px){#map:not(.geoview) .estimate{display:block;left:12px;bottom:41px;right:auto;font-size:10px}}

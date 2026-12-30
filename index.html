@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <script>try{if(localStorage.getItem("wuhan-theme")==="dark")document.documentElement.dataset.theme="dark";}catch{}</script>
+  <title>武汉铁路枢纽 · 客运运行图</title>
+  <link rel="icon" href="web/mark.svg">
+  <link rel="stylesheet" href="web/style.css">
+  <link rel="stylesheet" href="web/map.css">
+  <link rel="stylesheet" href="web/boards.css">
+  <link rel="stylesheet" href="web/day.css">
+  <link rel="stylesheet" href="web/yard.css">
+  <link rel="stylesheet" href="web/data-panel.css">
+  <script defer src="web/icons.js"></script>
+  <script src="web/local-data.js"></script>
+  <script src="web/edition.js"></script>
+  <script defer src="web/engine.js"></script>
+  <script defer src="web/scene.js"></script>
+  <script defer src="web/rail.js"></script>
+  <script defer src="web/land.js"></script>
+  <script defer src="web/track-layer.js"></script>
+  <script defer src="web/geography.js"></script>
+  <script defer src="web/layouts.js"></script>
+  <script defer src="web/platform-model.js"></script>
+  <script defer src="web/yard-directions.js"></script>
+  <script defer src="web/yard-motion.js"></script>
+  <script defer src="web/yard.js"></script>
+  <script defer src="web/boards.js"></script>
+  <script defer src="web/corridors.js"></script>
+  <script defer src="web/replay-paths.js"></script>
+  <script defer src="web/daily-feed.js"></script>
+  <script defer src="web/supplement.js"></script>
+  <script defer src="web/daily-codes.js"></script>
+  <script defer src="web/daily-check.js"></script>
+  <script defer src="web/assemble.js"></script>
+  <script defer src="web/stop-coords.js"></script>
+  <script defer src="web/exchange.js"></script>
+  <script defer src="web/checked-calls.js"></script>
+  <script defer src="web/snapshot.js"></script>
+  <script defer src="web/data-panel.js"></script>
+  <link rel="stylesheet" href="web/freight.css">
+  <link rel="stylesheet" href="web/freight-yard.css">
+  <script defer src="web/freight-geo.js"></script>
+  <script defer src="web/freight-data.js"></script>
+  <script defer src="web/freight-calendar.js"></script>
+  <script defer src="web/freight-model.js"></script>
+  <script defer src="web/freight-map.js"></script>
+  <script defer src="web/freight-yard.js"></script>
+  <script defer src="web/freight.js"></script>
+  <link rel="stylesheet" href="web/stock.css">
+  <script defer src="web/stock-stop.js"></script>
+  <script defer src="web/stock-data.js"></script>
+  <script defer src="web/stock-refs.js"></script>
+  <script defer src="web/stock-classic.js"></script>
+  <script defer src="web/stock-intercity.js"></script>
+  <script defer src="web/stock.js"></script>
+  <script defer src="web/stock-paint.js"></script>
+  <script defer src="web/stock-lookup.js"></script>
+  <script defer src="web/stock-panel.js"></script>
+  <script defer src="web/app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <img src="web/mark.svg" alt="" width="40" height="40">
+    <div><h1>武汉铁路枢纽</h1></div>
+  </div>
+  <label class="date" title="切换运行图日期"><i data-i="CalendarDays"></i><span id="day"></span><span id="shortDay"></span><b id="weekday"></b><i data-i="ChevronDown"></i><select id="scheduleDate" aria-label="运行图日期"></select></label>
+  <label class="date" id="freightDay" hidden><i data-i="CalendarDays"></i><span id="freightDateLabel"></span><span id="freightDateShort"></span><i data-i="ChevronDown"></i><select id="freightDate" aria-label="货运回放日期"></select></label>
+  <div class="searchbox" id="searchbox">
+    <i data-i="Search"></i><input id="search" aria-label="搜索车次或车站" type="search" placeholder="搜索车次或车站" autocomplete="off" spellcheck="false"><kbd>/</kbd>
+    <div class="popover results" id="results" hidden></div>
+  </div>
+  <div class="headtools">
+    <button id="freightToggle" title="货运列车" aria-label="货运列车" aria-pressed="false" aria-controls="freightPane"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="11" rx="1.5"/><path d="M7 7v5m5-5v5m5-5v5M1 16h22"/><circle cx="6" cy="18.5" r="1.8"/><circle cx="18" cy="18.5" r="1.8"/></svg></i><span>货运</span></button>
+    <button id="multi" title="多站看板" aria-label="多站看板" aria-controls="boardsPage"><i data-i="PanelBottomClose"></i><span>多站看板</span></button>
+    <button id="platforms" title="站台占用" aria-label="站台占用" aria-controls="yardPage"><i data-i="TrainTrack"></i><span>站台占用</span></button>
+    <button id="tours" title="武汉旅游环线" aria-label="武汉旅游环线"><i data-i="Route"></i><span>旅游环线</span></button>
+    <button id="stats" title="运行统计" aria-label="运行统计"><i data-i="ChartNoAxesColumn"></i><span>运行统计</span></button>
+    <button id="dataButton" title="更新与导出运行图" aria-label="更新与导出运行图"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></svg></i><span>数据</span></button>
+    <button id="theme" title="切换明暗主题" aria-label="切换明暗主题"></button>
+    <button id="help" title="使用说明与数据来源" aria-label="使用说明与数据来源"><i data-i="CircleHelp"></i></button>
+    <button id="full" title="全屏 (F)" aria-label="全屏"><i data-i="Maximize"></i></button>
+  </div>
+</header>
+<main id="mapPage">
+  <div id="map" tabindex="0" aria-label="武汉铁路枢纽地图，可拖动、滚轮或双指缩放">
+    <div id="scene" aria-hidden="true"></div>
+    <div id="geographic" hidden aria-hidden="true"><canvas></canvas></div>
+    <canvas id="freightRails" hidden aria-hidden="true"></canvas>
+    <canvas id="traffic"></canvas>
+    <button id="freightStatus" class="glass" hidden title="打开货运到发板"></button>
+    <div class="metrics glass">
+      <button id="movingList" title="查看运行中的列车"><span><em class="pulse"></em>运行中</span><strong id="moving">—</strong></button>
+      <button id="dwellingList" title="查看在站列车"><span><em class="amber"></em>停站中</span><strong id="dwelling">—</strong></button>
+      <button id="allList" title="查看已筛选的全日行程"><span>全日行程</span><strong id="total">—</strong></button>
+    </div>
+    <div class="maptools">
+      <div id="mode" class="glass"><button id="real" aria-pressed="false">地理图</button><button id="diagram" aria-pressed="false">示意图</button></div>
+      <button id="layers" class="glass" title="图层设置"><i data-i="Layers"></i><span>图层</span><i data-i="ChevronDown"></i></button>
+      <button id="panel" class="glass" aria-label="收起到发板" title="收起到发板"><i data-i="PanelRightClose"></i></button>
+    </div>
+    <div id="layerMenu" class="popover" hidden>
+      <h3>图层设置</h3>
+      <label>车次标签<input type="checkbox" data-opt="labels" checked></label>
+      <label>客运站名<input type="checkbox" data-opt="names" checked></label>
+      <label>当日停站待核<input type="checkbox" data-opt="minor" checked></label>
+      <label>过境推算 <small id="throughCount"></small><input type="checkbox" data-opt="through"></label>
+      <label class="diagramOnly">昼夜配色<input type="checkbox" data-opt="cycle"></label>
+      <label class="mapOnly">其他铁路与站线<input type="checkbox" data-opt="tracks" checked></label>
+      <label class="mapOnly">道路<input type="checkbox" data-opt="roads" checked></label>
+      <label class="mapOnly">地名与水域名称<input type="checkbox" data-opt="places" checked></label>
+      <hr><h3>显示的列车</h3>
+      <div id="types"></div>
+    </div>
+    <div class="zoom glass">
+      <button id="network" class="mapOnly" title="查看全部线路" aria-label="查看全部线路"><i data-i="Network"></i></button>
+      <button id="plus" title="放大 (+)" aria-label="放大"><i data-i="Plus"></i></button>
+      <button id="minus" title="缩小 (-)" aria-label="缩小"><i data-i="Minus"></i></button>
+      <button id="reset" title="适应窗口 (0)" aria-label="适应窗口"><i data-i="Scan"></i></button>
+    </div>
+    <div class="legend" id="legend"></div>
+    <div id="est" class="estimate"><a href="https://www.openstreetmap.org/copyright" rel="noreferrer" target="_blank">© OpenStreetMap</a> · 线路示意</div>
+    <div id="mapcredit" class="mapOnly"><span id="ruler"></span><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© OpenStreetMap contributors</a> · 位置推算</div>
+    <button id="stopFollow" class="glass" hidden><i data-i="LocateFixed"></i><span></span><i data-i="X"></i></button>
+    <div id="tip" hidden></div>
+    <div id="overlap" class="popover" hidden></div>
+    <div id="failure" role="alert">正在读取本地时刻表…</div>
+  </div>
+  <aside id="side" aria-label="车站与列车详情">
+    <section id="freightPane" aria-label="货运到发板" hidden></section>
+    <div id="board">
+      <div class="sidecap"><span><i data-i="List"></i>车站到发</span><button id="stockList" title="全图车型与编组">车型</button><button id="stationYard" title="查看本站站台占用"><i data-i="TrainTrack"></i>站台</button><button id="now" title="定位到当前模拟时刻"><i data-i="LocateFixed"></i>当前时刻</button></div>
+      <div class="stationhead">
+        <button id="chooseStation" aria-label="切换车站"><strong id="stationName"></strong><i data-i="ChevronDown"></i></button>
+        <span id="stationTotal"></span>
+      </div>
+      <button id="stationPassages" hidden></button>
+      <button id="hankouList" hidden></button>
+      <div id="picker" class="popover" hidden></div>
+      <nav id="tabs"><button data-tab="all" class="active">全部</button><button data-tab="arr">到达</button><button data-tab="dep">出发</button></nav>
+      <div class="cols boardrow"><span>计划</span><span>车次</span><span>到发</span><span id="direction">来自 / 开往</span></div>
+      <div id="scroll" tabindex="0"><div id="rows"></div></div>
+      <div class="boardfoot" id="boardfoot"></div>
+    </div>
+    <div id="detail" hidden></div>
+  </aside>
+</main>
+<main id="boardsPage" hidden aria-label="多站看板">
+  <div class="multiBar">
+    <h2>多站看板</h2>
+    <button id="editBoards"><i data-i="Settings2"></i>选择车站 <b id="boardCount"></b></button>
+    <div id="boardFilters" role="group" aria-label="按到发筛选">
+      <button data-filter="all" aria-pressed="true">全部</button>
+      <button data-filter="arr" aria-pressed="false">到达</button>
+      <button data-filter="dep" aria-pressed="false">出发</button>
+    </div>
+    <button id="boardMaps" aria-pressed="true" aria-label="站区地图" title="显示或隐藏站区地图"><i data-i="Map"></i><span>站区地图</span></button>
+    <button id="boardYards" aria-pressed="false" aria-label="显示站台" title="同时显示各站站台占用推演"><i data-i="TrainTrack"></i><span>站台</span></button>
+    <button id="boardsNow" aria-label="同步到当前时刻" title="全部车站恢复跟随当前时刻"><i data-i="LocateFixed"></i><span>当前时刻</span></button>
+  </div>
+  <div id="boardGrid"></div>
+  <div class="multiCredit"><span>计划到发 · 车标位置按时刻推算</span><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© OpenStreetMap contributors</a></div>
+</main>
+<main id="yardPage" hidden aria-label="站台占用">
+  <div class="yardTools">
+    <select id="yardStation" aria-label="选择站台图车站"></select>
+    <span id="yardCount" role="status"></span>
+    <button id="yardList"><i data-i="List"></i>站次明细</button>
+    <button id="yardView" aria-controls="yardChart">时段图</button>
+    <button id="yardFull" aria-pressed="false" aria-controls="yardChart">放大站场</button>
+    <div class="yardRange" role="group" aria-label="时间跨度">
+      <button data-hours="1" aria-pressed="true">1 小时</button><button data-hours="3" aria-pressed="false">3 小时</button><button data-hours="24" aria-pressed="false">全天</button>
+    </div>
+    <label class="yardFilter" title="包括调图前的相近记录，隐藏推演分配、估时和通过列车"><input type="checkbox" id="sourcedOnly">仅有来源</label>
+    <button id="yardInfo" title="站台资料与推演规则" aria-label="站台资料与推演规则"><i data-i="Info"></i><span>数据说明</span></button>
+  </div>
+  <div class="yardFrame">
+    <div class="yardHead"><strong>站场动画</strong><span id="yardMeta"></span><button id="stockYardList" title="查看全图车型与编组">车型</button><button id="yardNext" title="从下一次进站、离站或通过开始播放"><i data-i="Play"></i>下一趟</button><button id="yardPasses" title="查看不停站列车的通过时刻和方向"></button><span id="yardCoverage"></span></div>
+    <div id="yardChart">
+      <canvas id="yardCanvas" aria-label="站台示意与占用时段，点空白时间轴跳转，点车次查看详情"></canvas>
+      <canvas id="yardMotion" aria-hidden="true"></canvas>
+      <div id="yardLine" hidden><time></time></div>
+    </div>
+    <div class="yardKey"><span class="reference">站台参考</span><span class="similar" title="调图前的时刻或停站等有变化，无法确认当日站台">旧图相近</span><span class="model">站台推演</span><span class="extension">始发、终到估时</span><span class="rangeKey" title="标有“估”的列车仅显示大致停靠范围，编组待核">估计范围</span><span class="passKey">通过推算</span><span id="yardIssue"></span><button id="yardToMap">本站地图<i data-i="ArrowUpRight"></i></button></div>
+  </div>
+  <div class="yardFoot"><span id="yardNotice"></span><a target="_blank" rel="noreferrer" href="https://api.railgo.dev/406961130e0">站台来源 · RailGo</a></div>
+</main>
+<footer>
+  <div id="clockwrap">
+    <button id="clock" title="点击跳转时间" aria-label="跳转到指定时间"><time>11:20:00</time><i data-i="ChevronUp"></i></button>
+    <span><em></em>计划回放<span class="local"> · 北京时间</span></span>
+    <form class="popover" id="jump" hidden>
+      <h3>跳转到北京时间</h3>
+      <div><input aria-label="时分秒" id="timeinput" type="time" step="1" required><button class="filled">跳转</button></div>
+      <div id="presets"></div>
+    </form>
+  </div>
+  <div class="transport">
+    <button id="back" title="后退 5 分钟 (←)" aria-label="后退5分钟"><i data-i="SkipBack"></i></button>
+    <button id="play" class="filled" title="播放 (空格)" aria-label="播放"><i data-i="Play"></i></button>
+    <button id="forward" title="前进 5 分钟 (→)" aria-label="前进5分钟"><i data-i="SkipForward"></i></button>
+  </div>
+  <div class="timeline">
+    <canvas id="activity"></canvas><div class="track"><div></div></div><div id="ticks"></div>
+    <input id="scrub" type="range" min="0" max="86399" step="1" aria-label="全天时间轴">
+    <div id="preview" hidden></div>
+  </div>
+  <div class="speeds">
+    <button id="speed"><span>30×</span><i data-i="ChevronUp"></i></button>
+    <div id="speedMenu" class="popover" hidden></div>
+    <button id="loop" title="循环播放" aria-label="循环播放" aria-pressed="true"><i data-i="Repeat"></i></button>
+  </div>
+</footer>
+<dialog id="dialog"><div id="modal"></div></dialog>
+<div id="toast" hidden></div>
+<noscript>运行此本地网页需要启用 JavaScript。</noscript>
+</body>
+</html>

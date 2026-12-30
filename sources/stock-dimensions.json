@@ -1,0 +1,608 @@
+{
+  "CRH1A-200": {
+    "m": 213.5,
+    "count": 8,
+    "formation": "5M3T",
+    "head": 26.95,
+    "pitch": 26.6,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH1A-200/"
+  },
+  "CRH1A-250": {
+    "m": 213.5,
+    "count": 8,
+    "formation": "5M3T",
+    "head": 26.95,
+    "pitch": 26.6,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH1A-250/"
+  },
+  "CRH1A-A": {
+    "m": 207.89,
+    "count": 8,
+    "formation": "5M3T",
+    "head": 26.995,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH1A-A/"
+  },
+  "CRH1B": {
+    "m": 426.3,
+    "count": 16,
+    "formation": "10M6T",
+    "head": 26.95,
+    "pitch": 26.6,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH1B/"
+  },
+  "CRH1E": {
+    "m": 428.96,
+    "count": 16,
+    "formation": "10M6T",
+    "head": 28.28,
+    "pitch": 26.6,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH1E/"
+  },
+  "CRH2A": {
+    "m": 201.4,
+    "count": 8,
+    "formation": "4M4T",
+    "head": 25.7,
+    "pitch": 25.0,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH2A/"
+  },
+  "CRH2A-T": {
+    "m": 201.4,
+    "count": 8,
+    "formation": "4M4T",
+    "head": 25.7,
+    "pitch": 25.0,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH2A-T/"
+  },
+  "CRH2B": {
+    "m": 401.4,
+    "count": 16,
+    "formation": "8M8T",
+    "head": 25.7,
+    "pitch": 25.0,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH2B/"
+  },
+  "CRH2C-Gen1": {
+    "m": 201.4,
+    "count": 8,
+    "formation": "6M2T",
+    "head": 25.7,
+    "pitch": 25.0,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH2C-Gen1/"
+  },
+  "CRH2E": {
+    "m": 401.4,
+    "count": 16,
+    "formation": "8M8T",
+    "head": 25.7,
+    "pitch": 25.0,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH2E/"
+  },
+  "CRH3A": {
+    "m": 209.75,
+    "count": 8,
+    "formation": "4M4T",
+    "head": 27.925,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH3A/"
+  },
+  "CRH3A-A": {
+    "m": 101.4,
+    "count": 4,
+    "formation": "2M2T",
+    "head": 25.7,
+    "pitch": 25.0,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH3A-A/"
+  },
+  "CRH3E": {
+    "m": 414.95,
+    "count": 16,
+    "formation": "8M8T",
+    "head": 27.925,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH3E/"
+  },
+  "CRH5A": {
+    "m": 211.5,
+    "count": 8,
+    "formation": "5M3T",
+    "head": 28.05,
+    "pitch": 25.9,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH5A/"
+  },
+  "CRH6A-Gen2": {
+    "m": 201.4,
+    "count": 8,
+    "formation": "4M4T",
+    "head": 25.7,
+    "pitch": 25.0,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH6A-Gen2/"
+  },
+  "CRH6A-A": {
+    "m": 101.4,
+    "count": 4,
+    "formation": "2M2T",
+    "head": 25.7,
+    "pitch": 25.0,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH6A-A/"
+  },
+  "CRH6F-A": {
+    "m": 101.4,
+    "count": 4,
+    "formation": "2M2T",
+    "head": 25.7,
+    "pitch": 25.0,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH6F-A/"
+  },
+  "CRH380A": {
+    "m": 203.0,
+    "count": 8,
+    "formation": "6M2T",
+    "head": 26.5,
+    "pitch": 25.0,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH380A/"
+  },
+  "CRH380A-T": {
+    "m": 203.0,
+    "count": 8,
+    "formation": "6M2T",
+    "head": 26.5,
+    "pitch": 25.0,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH380A-T/"
+  },
+  "CRH380AL-2": {
+    "m": 403.0,
+    "count": 16,
+    "formation": "14M2T",
+    "head": 26.5,
+    "pitch": 25.0,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH380AL-2/"
+  },
+  "CRH380B": {
+    "m": 202.95,
+    "count": 8,
+    "formation": "4M4T",
+    "head": 26.475,
+    "pitch": 25.0,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH380B/"
+  },
+  "CRH380BG": {
+    "m": 200.67,
+    "count": 8,
+    "formation": "4M4T",
+    "head": 25.86,
+    "pitch": 24.825,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH380BG/"
+  },
+  "CRH380BL-2": {
+    "m": 399.27,
+    "count": 16,
+    "formation": "8M8T",
+    "head": 25.86,
+    "pitch": 24.825,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH380BL-2/"
+  },
+  "CRH380CL": {
+    "m": 400.47,
+    "count": 16,
+    "formation": "8M8T",
+    "head": 26.525,
+    "pitch": 24.825,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH380CL/"
+  },
+  "CRH380D": {
+    "m": 215.3,
+    "count": 8,
+    "formation": "4M4T",
+    "head": 27.85,
+    "pitch": 26.6,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH380D/"
+  },
+  "CR300AF-1": {
+    "m": 208.95,
+    "count": 8,
+    "formation": "4M4T",
+    "head": 27.525,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CR300AF-1/"
+  },
+  "CR300BF-1": {
+    "m": 208.95,
+    "count": 8,
+    "formation": "4M4T",
+    "head": 27.525,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CR300BF-1/"
+  },
+  "CR400AF-1": {
+    "m": 208.95,
+    "count": 8,
+    "formation": "4M4T",
+    "head": 27.525,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CR400AF-1/"
+  },
+  "CR400BF-1": {
+    "m": 209.06,
+    "count": 8,
+    "formation": "4M4T",
+    "head": 27.58,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CR400BF-1/"
+  },
+  "CR400BF-G": {
+    "m": 209.06,
+    "count": 8,
+    "formation": "4M4T",
+    "head": 27.58,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CR400BF-G/"
+  },
+  "CR200J1-A": {
+    "m": 234.5,
+    "count": 9,
+    "formation": "1M8T",
+    "head": 28.5,
+    "pitch": 26.576,
+    "url": "https://www.china-emu.cn/Trains/Model/CR200J1-A/"
+  },
+  "CR200J3-A": {
+    "m": 234.5,
+    "count": 9,
+    "formation": "1M8T",
+    "head": 28.5,
+    "pitch": 26.576,
+    "url": "https://www.china-emu.cn/Trains/Model/CR200J3-A/"
+  },
+  "CR200J1-B": {
+    "m": 232.4,
+    "count": 9,
+    "formation": "1M8T",
+    "head": 28.3555,
+    "pitch": 26.3,
+    "url": "https://www.china-emu.cn/Trains/Model/CR200J1-B/"
+  },
+  "CR200J3-B": {
+    "m": 232.4,
+    "count": 9,
+    "formation": "1M8T",
+    "head": 28.3555,
+    "pitch": 26.3,
+    "url": "https://www.china-emu.cn/Trains/Model/CR200J3-B/"
+  },
+  "CR200J2-B": {
+    "m": 232.4,
+    "count": 9,
+    "formation": "1M8T",
+    "head": 28.3555,
+    "pitch": 26.3,
+    "url": "https://www.china-emu.cn/Trains/Model/CR200J2-B/"
+  },
+  "CR200J1-C": {
+    "m": 232.4,
+    "count": 9,
+    "formation": "1M8T",
+    "head": 28.3555,
+    "pitch": 26.3,
+    "url": "https://www.china-emu.cn/Trains/Model/CR200J1-C/"
+  },
+  "CR200J3-C": {
+    "m": 232.4,
+    "count": 9,
+    "formation": "1M8T",
+    "head": 28.3555,
+    "pitch": 26.3,
+    "url": "https://www.china-emu.cn/Trains/Model/CR200J3-C/"
+  },
+  "CR200J1-C-18": {
+    "m": 459.46,
+    "count": 18,
+    "formation": "2M16T",
+    "head": null,
+    "pitch": 26.3,
+    "url": "https://www.china-emu.cn/Trains/Model/CR200J1-C-18/"
+  },
+  "CR200J3-C-18": {
+    "m": 459.46,
+    "count": 18,
+    "formation": "2M16T",
+    "head": null,
+    "pitch": 26.3,
+    "url": "https://www.china-emu.cn/Trains/Model/CR200J3-C-18/"
+  },
+  "CR200J1-C-19": {
+    "m": 485.76,
+    "count": 19,
+    "formation": "2M17T",
+    "head": null,
+    "pitch": 26.3,
+    "url": "https://www.china-emu.cn/Trains/Model/CR200J1-C-19/"
+  },
+  "CR200J3-C-19": {
+    "m": 485.76,
+    "count": 19,
+    "formation": "2M17T",
+    "head": null,
+    "pitch": 26.3,
+    "url": "https://www.china-emu.cn/Trains/Model/CR200J3-C-19/"
+  },
+  "CR200J1-D": {
+    "m": 236.46,
+    "count": 9,
+    "formation": "1M8T",
+    "head": 28.3555,
+    "pitch": 26.3,
+    "url": "https://www.china-emu.cn/Trains/Model/CR200J1-D/"
+  },
+  "CR400AF-A": {
+    "m": 414.15,
+    "count": 16,
+    "formation": "8M8T",
+    "head": 27.525,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CR400AF-A/"
+  },
+  "CR400AF-B": {
+    "m": 439.8,
+    "count": 17,
+    "formation": "8M9T",
+    "head": 27.525,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CR400AF-B/"
+  },
+  "CR400AF-Z": {
+    "m": 209.06,
+    "count": 8,
+    "formation": "4M4T",
+    "head": 27.58,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CR400AF-Z/"
+  },
+  "CR400AF-AZ": {
+    "m": 414.26,
+    "count": 16,
+    "formation": "8M8T",
+    "head": 27.58,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CR400AF-AZ/"
+  },
+  "CR400AF-BZ": {
+    "m": 439.8,
+    "count": 17,
+    "formation": "8M9T",
+    "head": 27.525,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CR400AF-BZ/"
+  },
+  "CR400AF-S": {
+    "m": 209.06,
+    "count": 8,
+    "formation": "4M4T",
+    "head": 27.58,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CR400AF-S/"
+  },
+  "CR400AF-AS": {
+    "m": 414.26,
+    "count": 16,
+    "formation": "8M8T",
+    "head": 27.58,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CR400AF-AS/"
+  },
+  "CR400AF-BS": {
+    "m": 439.91,
+    "count": 17,
+    "formation": "8M9T",
+    "head": 27.58,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CR400AF-BS/"
+  },
+  "CR400AF-X": {
+    "m": 209.06,
+    "count": 8,
+    "formation": "4M4T",
+    "head": 27.58,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CR400AF-X/"
+  },
+  "CR400AF-AE": {
+    "m": 414.26,
+    "count": 16,
+    "formation": "8M8T",
+    "head": 27.58,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CR400AF-AE/"
+  },
+  "CR400BF-A": {
+    "m": 414.26,
+    "count": 16,
+    "formation": "8M8T",
+    "head": 27.58,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CR400BF-A/"
+  },
+  "CR400BF-B": {
+    "m": 439.91,
+    "count": 17,
+    "formation": "8M9T",
+    "head": 27.58,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CR400BF-B/"
+  },
+  "CR400BF-Z": {
+    "m": 211.31,
+    "count": 8,
+    "formation": "4M4T",
+    "head": 28.705,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CR400BF-Z/"
+  },
+  "CR400BF-AZ": {
+    "m": 416.51,
+    "count": 16,
+    "formation": "8M8T",
+    "head": 28.705,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CR400BF-AZ/"
+  },
+  "CR400BF-BZ": {
+    "m": 442.16,
+    "count": 17,
+    "formation": "8M9T",
+    "head": 28.705,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CR400BF-BZ/"
+  },
+  "CR400BF-S": {
+    "m": 211.31,
+    "count": 8,
+    "formation": "4M4T",
+    "head": 28.705,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CR400BF-S/"
+  },
+  "CR400BF-AS": {
+    "m": 416.51,
+    "count": 16,
+    "formation": "8M8T",
+    "head": 28.705,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CR400BF-AS/"
+  },
+  "CR400BF-BS": {
+    "m": 442.16,
+    "count": 17,
+    "formation": "8M9T",
+    "head": 28.705,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CR400BF-BS/"
+  },
+  "CR400BF-X": {
+    "m": 211.31,
+    "count": 8,
+    "formation": "4M4T",
+    "head": 28.705,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CR400BF-X/"
+  },
+  "CR400BF-GS": {
+    "m": 211.31,
+    "count": 8,
+    "formation": "4M4T",
+    "head": 28.705,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CR400BF-GS/"
+  },
+  "CR400BF-GZ": {
+    "m": 211.31,
+    "count": 8,
+    "formation": "4M4T",
+    "head": 28.705,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CR400BF-GZ/"
+  },
+  "CR400BF-GX": {
+    "m": 211.31,
+    "count": 8,
+    "formation": "4M4T",
+    "head": 28.705,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CR400BF-GX/"
+  },
+  "CR400AF-G": {
+    "m": 208.95,
+    "count": 8,
+    "formation": "4M4T",
+    "head": 27.525,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CR400AF-G/"
+  },
+  "CR400AF-C": {
+    "m": 209.06,
+    "count": 8,
+    "formation": "4M4T",
+    "head": 27.58,
+    "pitch": 25.65,
+    "url": "https://www.china-emu.cn/Trains/Model/CR400AF-C/"
+  },
+  "CRH3C-Gen1": {
+    "m": 200.67,
+    "count": 8,
+    "formation": "4M4T",
+    "head": null,
+    "pitch": null,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH3C-Gen1/"
+  },
+  "CR200J1-A-18": {
+    "count": 18,
+    "formation": "2M16T",
+    "m": 465.17,
+    "url": "https://www.china-emu.cn/Trains/Model/CR200J1-A-18/"
+  },
+  "CR200J3-A-18": {
+    "count": 18,
+    "formation": "2M16T",
+    "m": 465.17,
+    "url": "https://www.china-emu.cn/Trains/Model/CR200J3-A-18/"
+  },
+  "CR200J2-C-18": {
+    "count": 18,
+    "formation": "2M16T",
+    "m": 459.46,
+    "url": "https://www.china-emu.cn/Trains/Model/CR200J2-C-18/"
+  },
+  "CR200J2-A": {
+    "count": 9,
+    "formation": "1M8T",
+    "m": 234.5,
+    "url": "https://www.china-emu.cn/Trains/Model/CR200J2-A/"
+  },
+  "CR400BF-C": {
+    "count": 8,
+    "formation": "4M4T",
+    "m": 211.31,
+    "url": "https://www.china-emu.cn/Trains/Model/CR400BF-C/"
+  },
+  "CRH5G": {
+    "count": 8,
+    "formation": "5M3T",
+    "m": 211.5,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH5G/"
+  },
+  "CRH2G": {
+    "count": 8,
+    "formation": "4M4T",
+    "m": 201.4,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH2G/"
+  },
+  "CRH6F": {
+    "count": 8,
+    "formation": "4M4T",
+    "m": 201.4,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH6F/"
+  },
+  "CRH6A-A-Z": {
+    "count": 4,
+    "formation": "2M2T",
+    "m": 100.5,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH6A-A-Z/"
+  },
+  "CRH6A-A(2.0)": {
+    "m": 100.67,
+    "count": 4,
+    "formation": "2M2T",
+    "head": 25.085,
+    "pitch": 25,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH6A-A-2.0/"
+  },
+  "CRH2C-Gen2": {
+    "m": 201.4,
+    "count": 8,
+    "formation": "6M2T",
+    "head": 25.7,
+    "pitch": 25.0,
+    "url": "https://www.china-emu.cn/Trains/Model/CRH2C-Gen2/"
+  }
+}

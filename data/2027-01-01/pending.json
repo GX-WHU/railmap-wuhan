@@ -1,0 +1,74 @@
+{
+  "date": "2027-01-01",
+  "as_of": "2026-12-27",
+  "timezone": "Asia/Shanghai",
+  "announced_without_times": [],
+  "unconfirmed_station_service": [
+    "后湖",
+    "金银潭",
+    "天河街",
+    "花山南",
+    "左岭",
+    "乌龙泉南",
+    "土地堂东",
+    "盘龙城"
+  ],
+  "included_with_version_difference": [
+    {
+      "id": "2027-01-01_390000Y71801",
+      "station": "汉口",
+      "field": "arrive",
+      "selected": "19:13",
+      "alternative": "19:10",
+      "evidence": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=Y718&date=20270101",
+      "other_version": "https://www.gaotie.com.cn/checi/Y718.html"
+    }
+  ],
+  "service_conflicts": [
+    {
+      "id": "2027-01-01_26000G163100",
+      "code": "G1631",
+      "timetable": "https://search.12306.cn/search/v1/train/search?keyword=G1631&date=20270101",
+      "planned": "https://www.gaotie.com.cn/checi/G1631.html",
+      "calendar": "https://huoche.qunar.com/train/timetable/G1631?date=2027-01-01",
+      "note": "国铁车次检索和运行图快照均有该车，高铁网标注元旦计划开行，去哪儿日历标注停运。保留计划时刻，实际开行待核。"
+    },
+    {
+      "id": "2027-01-01_71000T140200",
+      "code": "T1402",
+      "timetable": "https://search.12306.cn/search/v1/train/search?keyword=T1402&date=20270101",
+      "planned": "https://www.gaotie.com.cn/checi/T1402.html",
+      "calendar": "https://huoche.qunar.com/train/timetable/T1402?date=2027-01-01",
+      "note": "国铁车次检索和运行图快照均有该车，高铁网标注元旦计划开行，去哪儿日历标注停运。保留计划时刻，实际开行待核。"
+    }
+  ],
+  "possible_through_trains": {
+    "service_date": "2026-12-31",
+    "included": false,
+    "note": "仅用于排查跨夜过境。站间为候选区间，未核定是否于元旦经过武汉境内，也未核定通过时刻和所走线路。",
+    "segments": [
+      {
+        "from": "襄阳东",
+        "to": "合肥南",
+        "codes": [
+          "K906"
+        ]
+      },
+      {
+        "from": "麻城北",
+        "to": "西安东",
+        "codes": [
+          "K905"
+        ]
+      }
+    ],
+    "other_route_leads": [
+      "K952",
+      "K954",
+      "K956"
+    ],
+    "check_previous_day_departure_near_midnight": [
+      "K914"
+    ]
+  }
+}

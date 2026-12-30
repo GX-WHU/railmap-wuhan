@@ -1,0 +1,95 @@
+{
+ "K618": {
+  "route": [
+   "武汉",
+   "08:48",
+   "成都东",
+   "18:51"
+  ],
+  "model": "CRH2A (旧型)",
+  "dates": [
+   "20261231",
+   "20270101"
+  ],
+  "source": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K618&date=20270101"
+ },
+ "D9": {
+  "route": [
+   "北京西",
+   "17:52",
+   "重庆北",
+   "11:27"
+  ],
+  "model": "CR200J3-C (长编)",
+  "dates": [
+   "20261231",
+   "20270101"
+  ],
+  "source": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=D9&date=20270101"
+ },
+ "K902": {
+  "route": [
+   "深圳北",
+   "18:25",
+   "北京西",
+   "06:37"
+  ],
+  "model": "CRH2E",
+  "dates": [
+   "20261231",
+   "20270101"
+  ],
+  "source": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K902&date=20270101"
+ },
+ "C231": {
+  "route": [
+   "汉口",
+   "06:08",
+   "利川",
+   "10:48"
+  ],
+  "model": "CRH2A (旧型)",
+  "dates": [],
+  "source": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=C231&date=20270101"
+ },
+ "T6876": {
+  "route": [
+   "襄阳东",
+   "07:35",
+   "汉口",
+   "09:23"
+  ],
+  "model": "CRH380AL (二阶)",
+  "dates": [
+   "20270101"
+  ],
+  "source": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=T6876&date=20270101"
+ },
+ "D1107": {
+  "route": [
+   "武昌",
+   "10:30",
+   "广州白云",
+   "21:10"
+  ],
+  "model": "CRH5A",
+  "dates": [
+   "20270101"
+  ],
+  "source": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=D1107&date=20270101"
+ },
+ "K940": {
+  "route": [
+   "昆明南",
+   "16:18",
+   "北京西",
+   "06:27"
+  ],
+  "model": "CRH2E",
+  "dates": [
+   "20261231",
+   "20270101"
+  ],
+  "source": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K940&date=20261231"
+ }
+}

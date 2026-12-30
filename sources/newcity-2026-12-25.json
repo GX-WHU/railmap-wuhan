@@ -1,0 +1,2048 @@
+[
+  {
+    "codes": [
+      "S8502",
+      "S8503"
+    ],
+    "source": "newcity",
+    "branch": "武咸",
+    "comparisons": {},
+    "printed": "S8502/3",
+    "id": "2026-12-25_S8502",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T07:20+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "贺胜桥东",
+        "arrive": "2026-12-25T07:50+08:00",
+        "depart": "2026-12-25T07:52+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "咸宁南",
+        "arrive": "2026-12-25T08:05+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8522",
+      "S8523"
+    ],
+    "source": "newcity",
+    "branch": "武咸",
+    "comparisons": {},
+    "printed": "S8522/3",
+    "id": "2026-12-25_S8522",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T07:59+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "贺胜桥东",
+        "arrive": "2026-12-25T08:29+08:00",
+        "depart": "2026-12-25T08:31+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "横沟桥东",
+        "arrive": "2026-12-25T08:38+08:00",
+        "depart": "2026-12-25T08:40+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "咸宁南",
+        "arrive": "2026-12-25T08:50+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8506",
+      "S8507"
+    ],
+    "source": "newcity",
+    "branch": "武咸",
+    "comparisons": {},
+    "printed": "S8506/7",
+    "id": "2026-12-25_S8506",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T09:19+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "横沟桥东",
+        "arrive": "2026-12-25T09:52+08:00",
+        "depart": "2026-12-25T09:54+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "咸宁南",
+        "arrive": "2026-12-25T10:04+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8526",
+      "S8527"
+    ],
+    "source": "newcity",
+    "branch": "武咸",
+    "comparisons": {},
+    "printed": "S8526/7",
+    "id": "2026-12-25_S8526",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T10:11+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "贺胜桥东",
+        "arrive": "2026-12-25T10:41+08:00",
+        "depart": "2026-12-25T10:43+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "咸宁南",
+        "arrive": "2026-12-25T10:56+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8510",
+      "S8511"
+    ],
+    "source": "newcity",
+    "branch": "武咸",
+    "comparisons": {},
+    "printed": "S8510/1",
+    "id": "2026-12-25_S8510",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T11:03+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "横沟桥东",
+        "arrive": "2026-12-25T11:36+08:00",
+        "depart": "2026-12-25T11:38+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "咸宁南",
+        "arrive": "2026-12-25T11:48+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8530",
+      "S8531"
+    ],
+    "source": "newcity",
+    "branch": "武咸",
+    "comparisons": {},
+    "printed": "S8530/1",
+    "id": "2026-12-25_S8530",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T13:00+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "贺胜桥东",
+        "arrive": "2026-12-25T13:31+08:00",
+        "depart": "2026-12-25T13:33+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "横沟桥东",
+        "arrive": "2026-12-25T13:40+08:00",
+        "depart": "2026-12-25T13:42+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "咸宁南",
+        "arrive": "2026-12-25T13:52+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8514",
+      "S8515"
+    ],
+    "source": "newcity",
+    "branch": "武咸",
+    "comparisons": {},
+    "printed": "S8514/5",
+    "id": "2026-12-25_S8514",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T14:16+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "贺胜桥东",
+        "arrive": "2026-12-25T14:46+08:00",
+        "depart": "2026-12-25T14:48+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "横沟桥东",
+        "arrive": "2026-12-25T14:55+08:00",
+        "depart": "2026-12-25T14:57+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "咸宁南",
+        "arrive": "2026-12-25T15:07+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8534",
+      "S8535"
+    ],
+    "source": "newcity",
+    "branch": "武咸",
+    "comparisons": {},
+    "printed": "S8534/5",
+    "id": "2026-12-25_S8534",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T15:32+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "横沟桥东",
+        "arrive": "2026-12-25T16:06+08:00",
+        "depart": "2026-12-25T16:08+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "咸宁南",
+        "arrive": "2026-12-25T16:18+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8518",
+      "S8519"
+    ],
+    "source": "newcity",
+    "branch": "武咸",
+    "comparisons": {},
+    "printed": "S8518/9",
+    "id": "2026-12-25_S8518",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T16:42+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "贺胜桥东",
+        "arrive": "2026-12-25T17:12+08:00",
+        "depart": "2026-12-25T17:14+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "横沟桥东",
+        "arrive": "2026-12-25T17:21+08:00",
+        "depart": "2026-12-25T17:23+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "咸宁南",
+        "arrive": "2026-12-25T17:33+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8538",
+      "S8539"
+    ],
+    "source": "newcity",
+    "branch": "武咸",
+    "comparisons": {},
+    "printed": "S8538/9",
+    "id": "2026-12-25_S8538",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T18:45+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "贺胜桥东",
+        "arrive": "2026-12-25T19:15+08:00",
+        "depart": "2026-12-25T19:17+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "横沟桥东",
+        "arrive": "2026-12-25T19:24+08:00",
+        "depart": "2026-12-25T19:26+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "咸宁南",
+        "arrive": "2026-12-25T19:36+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8524",
+      "S8521"
+    ],
+    "source": "newcity",
+    "branch": "武咸",
+    "comparisons": {},
+    "printed": "S8524/1",
+    "id": "2026-12-25_S8524",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "咸宁南",
+        "arrive": null,
+        "depart": "2026-12-25T06:59+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "横沟桥东",
+        "arrive": "2026-12-25T07:08+08:00",
+        "depart": "2026-12-25T07:10+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "贺胜桥东",
+        "arrive": "2026-12-25T07:17+08:00",
+        "depart": "2026-12-25T07:19+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T07:49+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8504",
+      "S8501"
+    ],
+    "source": "newcity",
+    "branch": "武咸",
+    "comparisons": {},
+    "printed": "S8504/1",
+    "id": "2026-12-25_S8504",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "咸宁南",
+        "arrive": null,
+        "depart": "2026-12-25T08:20+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "贺胜桥东",
+        "arrive": "2026-12-25T08:32+08:00",
+        "depart": "2026-12-25T08:34+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T09:04+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8528",
+      "S8525"
+    ],
+    "source": "newcity",
+    "branch": "武咸",
+    "comparisons": {},
+    "printed": "S8528/5",
+    "id": "2026-12-25_S8528",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "咸宁南",
+        "arrive": null,
+        "depart": "2026-12-25T09:08+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "横沟桥东",
+        "arrive": "2026-12-25T09:17+08:00",
+        "depart": "2026-12-25T09:19+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "贺胜桥东",
+        "arrive": "2026-12-25T09:26+08:00",
+        "depart": "2026-12-25T09:28+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T09:58+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8508",
+      "S8505"
+    ],
+    "source": "newcity",
+    "branch": "武咸",
+    "comparisons": {},
+    "printed": "S8508/5",
+    "id": "2026-12-25_S8508",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "咸宁南",
+        "arrive": null,
+        "depart": "2026-12-25T10:15+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T10:52+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8532",
+      "S8529"
+    ],
+    "source": "newcity",
+    "branch": "武咸",
+    "comparisons": {},
+    "printed": "S8532/29",
+    "id": "2026-12-25_S8532",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "咸宁南",
+        "arrive": null,
+        "depart": "2026-12-25T12:04+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "横沟桥东",
+        "arrive": "2026-12-25T12:13+08:00",
+        "depart": "2026-12-25T12:15+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T12:48+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8512",
+      "S8509"
+    ],
+    "source": "newcity",
+    "branch": "武咸",
+    "comparisons": {},
+    "printed": "S8512/09",
+    "id": "2026-12-25_S8512",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "咸宁南",
+        "arrive": null,
+        "depart": "2026-12-25T13:10+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "横沟桥东",
+        "arrive": "2026-12-25T13:19+08:00",
+        "depart": "2026-12-25T13:24+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "贺胜桥东",
+        "arrive": "2026-12-25T13:31+08:00",
+        "depart": "2026-12-25T13:36+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T14:06+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8536",
+      "S8533"
+    ],
+    "source": "newcity",
+    "branch": "武咸",
+    "comparisons": {},
+    "printed": "S8536/3",
+    "id": "2026-12-25_S8536",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "咸宁南",
+        "arrive": null,
+        "depart": "2026-12-25T14:27+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "横沟桥东",
+        "arrive": "2026-12-25T14:36+08:00",
+        "depart": "2026-12-25T14:38+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "贺胜桥东",
+        "arrive": "2026-12-25T14:45+08:00",
+        "depart": "2026-12-25T14:47+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T15:17+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8516",
+      "S8513"
+    ],
+    "source": "newcity",
+    "branch": "武咸",
+    "comparisons": {},
+    "printed": "S8516/3",
+    "id": "2026-12-25_S8516",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "咸宁南",
+        "arrive": null,
+        "depart": "2026-12-25T15:35+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "横沟桥东",
+        "arrive": "2026-12-25T15:44+08:00",
+        "depart": "2026-12-25T15:46+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "贺胜桥东",
+        "arrive": "2026-12-25T15:53+08:00",
+        "depart": "2026-12-25T15:55+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T16:25+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8540",
+      "S8537"
+    ],
+    "source": "newcity",
+    "branch": "武咸",
+    "comparisons": {},
+    "printed": "S8540/37",
+    "id": "2026-12-25_S8540",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "咸宁南",
+        "arrive": null,
+        "depart": "2026-12-25T17:11+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "贺胜桥东",
+        "arrive": "2026-12-25T17:23+08:00",
+        "depart": "2026-12-25T17:25+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T17:55+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8520",
+      "S8517"
+    ],
+    "source": "newcity",
+    "branch": "武咸",
+    "comparisons": {},
+    "printed": "S8520/17",
+    "id": "2026-12-25_S8520",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "咸宁南",
+        "arrive": null,
+        "depart": "2026-12-25T17:45+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "横沟桥东",
+        "arrive": "2026-12-25T17:54+08:00",
+        "depart": "2026-12-25T17:56+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "贺胜桥东",
+        "arrive": "2026-12-25T18:03+08:00",
+        "depart": "2026-12-25T18:05+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T18:35+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8544",
+      "S8541"
+    ],
+    "source": "newcity",
+    "branch": "武咸",
+    "comparisons": {},
+    "printed": "S8544/1",
+    "id": "2026-12-25_S8544",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "咸宁南",
+        "arrive": null,
+        "depart": "2026-12-25T20:00+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "横沟桥东",
+        "arrive": "2026-12-25T20:09+08:00",
+        "depart": "2026-12-25T20:11+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "贺胜桥东",
+        "arrive": "2026-12-25T20:18+08:00",
+        "depart": "2026-12-25T20:21+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T20:52+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8601"
+    ],
+    "source": "newcity",
+    "branch": "武石",
+    "comparisons": {},
+    "printed": "S8601",
+    "id": "2026-12-25_S8601",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T05:47+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "鄂州",
+        "arrive": "2026-12-25T06:12+08:00",
+        "depart": "2026-12-25T06:18+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "黄石北",
+        "arrive": "2026-12-25T06:32+08:00",
+        "depart": "2026-12-25T06:34+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "大冶北",
+        "arrive": "2026-12-25T06:42+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8661"
+    ],
+    "source": "newcity",
+    "branch": "武石",
+    "comparisons": {},
+    "printed": "S8661",
+    "id": "2026-12-25_S8661",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T06:38+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "鄂州",
+        "arrive": "2026-12-25T07:02+08:00",
+        "depart": "2026-12-25T07:08+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "黄石北",
+        "arrive": "2026-12-25T07:24+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8633"
+    ],
+    "source": "newcity",
+    "branch": "武石",
+    "comparisons": {},
+    "printed": "S8633",
+    "id": "2026-12-25_S8633",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T07:42+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "黄石北",
+        "arrive": "2026-12-25T08:16+08:00",
+        "depart": "2026-12-25T08:19+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "大冶北",
+        "arrive": "2026-12-25T08:27+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8663"
+    ],
+    "source": "newcity",
+    "branch": "武石",
+    "comparisons": {},
+    "printed": "S8663",
+    "id": "2026-12-25_S8663",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T08:50+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "葛店南",
+        "arrive": "2026-12-25T09:06+08:00",
+        "depart": "2026-12-25T09:08+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "黄石北",
+        "arrive": "2026-12-25T09:30+08:00",
+        "depart": "2026-12-25T09:32+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "大冶北",
+        "arrive": "2026-12-25T09:42+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8635"
+    ],
+    "source": "newcity",
+    "branch": "武石",
+    "comparisons": {},
+    "printed": "S8635",
+    "id": "2026-12-25_S8635",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T09:51+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "鄂州",
+        "arrive": "2026-12-25T10:16+08:00",
+        "depart": "2026-12-25T10:18+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "黄石北",
+        "arrive": "2026-12-25T10:31+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8665"
+    ],
+    "source": "newcity",
+    "branch": "武石",
+    "comparisons": {},
+    "printed": "S8665",
+    "id": "2026-12-25_S8665",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T11:25+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "葛店南",
+        "arrive": "2026-12-25T11:40+08:00",
+        "depart": "2026-12-25T11:42+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "鄂州",
+        "arrive": "2026-12-25T11:55+08:00",
+        "depart": "2026-12-25T11:57+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "大冶北",
+        "arrive": "2026-12-25T12:15+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8607"
+    ],
+    "source": "newcity",
+    "branch": "武石",
+    "comparisons": {},
+    "printed": "S8607",
+    "id": "2026-12-25_S8607",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T12:33+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "鄂州",
+        "arrive": "2026-12-25T12:59+08:00",
+        "depart": "2026-12-25T13:01+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "黄石北",
+        "arrive": "2026-12-25T13:14+08:00",
+        "depart": "2026-12-25T13:16+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "大冶北",
+        "arrive": "2026-12-25T13:24+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8667"
+    ],
+    "source": "newcity",
+    "branch": "武石",
+    "comparisons": {},
+    "printed": "S8667",
+    "id": "2026-12-25_S8667",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T13:37+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "黄石北",
+        "arrive": "2026-12-25T14:11+08:00",
+        "depart": "2026-12-25T14:13+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "大冶北",
+        "arrive": "2026-12-25T14:21+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8609"
+    ],
+    "source": "newcity",
+    "branch": "武石",
+    "comparisons": {},
+    "printed": "S8609",
+    "id": "2026-12-25_S8609",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T15:09+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "黄石北",
+        "arrive": "2026-12-25T15:43+08:00",
+        "depart": "2026-12-25T15:53+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "大冶北",
+        "arrive": "2026-12-25T16:01+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8641"
+    ],
+    "source": "newcity",
+    "branch": "武石",
+    "comparisons": {},
+    "printed": "S8641",
+    "id": "2026-12-25_S8641",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T16:12+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "鄂州",
+        "arrive": "2026-12-25T16:39+08:00",
+        "depart": "2026-12-25T16:41+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "大冶北",
+        "arrive": "2026-12-25T16:58+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8611"
+    ],
+    "source": "newcity",
+    "branch": "武石",
+    "comparisons": {},
+    "printed": "S8611",
+    "id": "2026-12-25_S8611",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T17:47+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "黄石北",
+        "arrive": "2026-12-25T18:21+08:00",
+        "depart": "2026-12-25T18:23+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "大冶北",
+        "arrive": "2026-12-25T18:30+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8643"
+    ],
+    "source": "newcity",
+    "branch": "武石",
+    "comparisons": {},
+    "printed": "S8643",
+    "id": "2026-12-25_S8643",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T18:28+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "鄂州",
+        "arrive": "2026-12-25T18:54+08:00",
+        "depart": "2026-12-25T18:56+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "黄石北",
+        "arrive": "2026-12-25T19:09+08:00",
+        "depart": "2026-12-25T19:11+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "大冶北",
+        "arrive": "2026-12-25T19:21+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8602"
+    ],
+    "source": "newcity",
+    "branch": "武石",
+    "comparisons": {},
+    "printed": "S8602",
+    "id": "2026-12-25_S8602",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "大冶北",
+        "arrive": null,
+        "depart": "2026-12-25T07:07+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "黄石北",
+        "arrive": "2026-12-25T07:15+08:00",
+        "depart": "2026-12-25T07:17+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "鄂州",
+        "arrive": "2026-12-25T07:31+08:00",
+        "depart": "2026-12-25T07:34+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "葛店南",
+        "arrive": "2026-12-25T07:47+08:00",
+        "depart": "2026-12-25T07:49+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T08:06+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8662"
+    ],
+    "source": "newcity",
+    "branch": "武石",
+    "comparisons": {},
+    "printed": "S8662",
+    "id": "2026-12-25_S8662",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "黄石北",
+        "arrive": null,
+        "depart": "2026-12-25T07:34+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "鄂州",
+        "arrive": "2026-12-25T07:49+08:00",
+        "depart": "2026-12-25T07:55+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T08:23+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8634"
+    ],
+    "source": "newcity",
+    "branch": "武石",
+    "comparisons": {},
+    "printed": "S8634",
+    "id": "2026-12-25_S8634",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "大冶北",
+        "arrive": null,
+        "depart": "2026-12-25T08:51+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "黄石北",
+        "arrive": "2026-12-25T08:59+08:00",
+        "depart": "2026-12-25T09:01+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T09:35+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8664"
+    ],
+    "source": "newcity",
+    "branch": "武石",
+    "comparisons": {},
+    "printed": "S8664",
+    "id": "2026-12-25_S8664",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "大冶北",
+        "arrive": null,
+        "depart": "2026-12-25T10:14+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "黄石北",
+        "arrive": "2026-12-25T10:22+08:00",
+        "depart": "2026-12-25T10:24+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "鄂州",
+        "arrive": "2026-12-25T10:38+08:00",
+        "depart": "2026-12-25T10:40+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "葛店南",
+        "arrive": "2026-12-25T10:53+08:00",
+        "depart": "2026-12-25T10:55+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T11:11+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8636"
+    ],
+    "source": "newcity",
+    "branch": "武石",
+    "comparisons": {},
+    "printed": "S8636",
+    "id": "2026-12-25_S8636",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "黄石北",
+        "arrive": null,
+        "depart": "2026-12-25T10:46+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "鄂州",
+        "arrive": "2026-12-25T11:00+08:00",
+        "depart": "2026-12-25T11:08+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T11:33+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8666"
+    ],
+    "source": "newcity",
+    "branch": "武石",
+    "comparisons": {},
+    "printed": "S8666",
+    "id": "2026-12-25_S8666",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "大冶北",
+        "arrive": null,
+        "depart": "2026-12-25T12:25+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "黄石北",
+        "arrive": "2026-12-25T12:33+08:00",
+        "depart": "2026-12-25T12:35+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T13:09+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8608"
+    ],
+    "source": "newcity",
+    "branch": "武石",
+    "comparisons": {},
+    "printed": "S8608",
+    "id": "2026-12-25_S8608",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "大冶北",
+        "arrive": null,
+        "depart": "2026-12-25T13:50+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "鄂州",
+        "arrive": "2026-12-25T14:08+08:00",
+        "depart": "2026-12-25T14:10+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T14:34+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8668"
+    ],
+    "source": "newcity",
+    "branch": "武石",
+    "comparisons": {},
+    "printed": "S8668",
+    "id": "2026-12-25_S8668",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "大冶北",
+        "arrive": null,
+        "depart": "2026-12-25T14:32+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "黄石北",
+        "arrive": "2026-12-25T14:39+08:00",
+        "depart": "2026-12-25T14:41+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "鄂州",
+        "arrive": "2026-12-25T14:55+08:00",
+        "depart": "2026-12-25T14:59+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "葛店南",
+        "arrive": "2026-12-25T15:14+08:00",
+        "depart": "2026-12-25T15:24+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T15:40+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8610"
+    ],
+    "source": "newcity",
+    "branch": "武石",
+    "comparisons": {},
+    "printed": "S8610",
+    "id": "2026-12-25_S8610",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "大冶北",
+        "arrive": null,
+        "depart": "2026-12-25T16:41+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "黄石北",
+        "arrive": "2026-12-25T16:48+08:00",
+        "depart": "2026-12-25T16:50+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "鄂州",
+        "arrive": "2026-12-25T17:04+08:00",
+        "depart": "2026-12-25T17:06+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "葛店南",
+        "arrive": "2026-12-25T17:19+08:00",
+        "depart": "2026-12-25T17:21+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T17:37+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8642"
+    ],
+    "source": "newcity",
+    "branch": "武石",
+    "comparisons": {},
+    "printed": "S8642",
+    "id": "2026-12-25_S8642",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "大冶北",
+        "arrive": null,
+        "depart": "2026-12-25T17:11+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "黄石北",
+        "arrive": "2026-12-25T17:18+08:00",
+        "depart": "2026-12-25T17:20+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "鄂州",
+        "arrive": "2026-12-25T17:33+08:00",
+        "depart": "2026-12-25T17:35+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "葛店南",
+        "arrive": "2026-12-25T17:49+08:00",
+        "depart": "2026-12-25T17:58+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T18:17+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8612"
+    ],
+    "source": "newcity",
+    "branch": "武石",
+    "comparisons": {},
+    "printed": "S8612",
+    "id": "2026-12-25_S8612",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "大冶北",
+        "arrive": null,
+        "depart": "2026-12-25T18:41+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "黄石北",
+        "arrive": "2026-12-25T18:49+08:00",
+        "depart": "2026-12-25T18:51+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "鄂州",
+        "arrive": "2026-12-25T19:04+08:00",
+        "depart": "2026-12-25T19:06+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T19:32+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8644"
+    ],
+    "source": "newcity",
+    "branch": "武石",
+    "comparisons": {},
+    "printed": "S8644",
+    "id": "2026-12-25_S8644",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "大冶北",
+        "arrive": null,
+        "depart": "2026-12-25T19:41+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "黄石北",
+        "arrive": "2026-12-25T19:48+08:00",
+        "depart": "2026-12-25T19:50+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "鄂州",
+        "arrive": "2026-12-25T20:04+08:00",
+        "depart": "2026-12-25T20:09+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T20:33+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8631"
+    ],
+    "source": "newcity",
+    "branch": "武冈",
+    "comparisons": {},
+    "printed": "S8631",
+    "id": "2026-12-25_S8631",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T06:17+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "黄冈西",
+        "arrive": "2026-12-25T06:42+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8603"
+    ],
+    "source": "newcity",
+    "branch": "武冈",
+    "comparisons": {},
+    "printed": "S8603",
+    "id": "2026-12-25_S8603",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T08:16+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "黄冈西",
+        "arrive": "2026-12-25T08:41+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8605"
+    ],
+    "source": "newcity",
+    "branch": "武冈",
+    "comparisons": {},
+    "printed": "S8605",
+    "id": "2026-12-25_S8605",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T10:44+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "黄冈西",
+        "arrive": "2026-12-25T11:09+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8637"
+    ],
+    "source": "newcity",
+    "branch": "武冈",
+    "comparisons": {},
+    "printed": "S8637",
+    "id": "2026-12-25_S8637",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T11:43+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "黄冈西",
+        "arrive": "2026-12-25T12:08+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8639"
+    ],
+    "source": "newcity",
+    "branch": "武冈",
+    "comparisons": {},
+    "printed": "S8639",
+    "id": "2026-12-25_S8639",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T13:56+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "黄冈西",
+        "arrive": "2026-12-25T14:21+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8669"
+    ],
+    "source": "newcity",
+    "branch": "武冈",
+    "comparisons": {},
+    "printed": "S8669",
+    "id": "2026-12-25_S8669",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T15:50+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "葛店南",
+        "arrive": "2026-12-25T16:06+08:00",
+        "depart": "2026-12-25T16:08+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "黄冈西",
+        "arrive": "2026-12-25T16:21+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8671"
+    ],
+    "source": "newcity",
+    "branch": "武冈",
+    "comparisons": {},
+    "printed": "S8671",
+    "id": "2026-12-25_S8671",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T17:29+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "黄冈西",
+        "arrive": "2026-12-25T17:55+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8673"
+    ],
+    "source": "newcity",
+    "branch": "武冈",
+    "comparisons": {},
+    "printed": "S8673",
+    "id": "2026-12-25_S8673",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T19:08+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "黄冈西",
+        "arrive": "2026-12-25T19:32+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8675"
+    ],
+    "source": "newcity",
+    "branch": "武冈",
+    "comparisons": {},
+    "printed": "S8675",
+    "id": "2026-12-25_S8675",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "武汉东",
+        "arrive": null,
+        "depart": "2026-12-25T20:20+08:00",
+        "in_scope": true
+      },
+      {
+        "station": "黄冈西",
+        "arrive": "2026-12-25T20:45+08:00",
+        "depart": null,
+        "in_scope": false
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8632"
+    ],
+    "source": "newcity",
+    "branch": "武冈",
+    "comparisons": {},
+    "printed": "S8632",
+    "id": "2026-12-25_S8632",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "黄冈西",
+        "arrive": null,
+        "depart": "2026-12-25T07:04+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T07:30+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8604"
+    ],
+    "source": "newcity",
+    "branch": "武冈",
+    "comparisons": {},
+    "printed": "S8604",
+    "id": "2026-12-25_S8604",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "黄冈西",
+        "arrive": null,
+        "depart": "2026-12-25T09:43+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "葛店南",
+        "arrive": "2026-12-25T09:57+08:00",
+        "depart": "2026-12-25T10:03+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T10:18+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8606"
+    ],
+    "source": "newcity",
+    "branch": "武冈",
+    "comparisons": {},
+    "printed": "S8606",
+    "id": "2026-12-25_S8606",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "黄冈西",
+        "arrive": null,
+        "depart": "2026-12-25T11:26+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T11:53+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8638"
+    ],
+    "source": "newcity",
+    "branch": "武冈",
+    "comparisons": {},
+    "printed": "S8638",
+    "id": "2026-12-25_S8638",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "黄冈西",
+        "arrive": null,
+        "depart": "2026-12-25T13:21+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T13:46+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8640"
+    ],
+    "source": "newcity",
+    "branch": "武冈",
+    "comparisons": {},
+    "printed": "S8640",
+    "id": "2026-12-25_S8640",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "黄冈西",
+        "arrive": null,
+        "depart": "2026-12-25T15:37+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T16:02+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8670"
+    ],
+    "source": "newcity",
+    "branch": "武冈",
+    "comparisons": {},
+    "printed": "S8670",
+    "id": "2026-12-25_S8670",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "黄冈西",
+        "arrive": null,
+        "depart": "2026-12-25T16:47+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T17:12+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8672"
+    ],
+    "source": "newcity",
+    "branch": "武冈",
+    "comparisons": {},
+    "printed": "S8672",
+    "id": "2026-12-25_S8672",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "黄冈西",
+        "arrive": null,
+        "depart": "2026-12-25T18:29+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T18:54+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8674"
+    ],
+    "source": "newcity",
+    "branch": "武冈",
+    "comparisons": {},
+    "printed": "S8674",
+    "id": "2026-12-25_S8674",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "黄冈西",
+        "arrive": null,
+        "depart": "2026-12-25T19:43+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T20:09+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  },
+  {
+    "codes": [
+      "S8676"
+    ],
+    "source": "newcity",
+    "branch": "武冈",
+    "comparisons": {},
+    "printed": "S8676",
+    "id": "2026-12-25_S8676",
+    "service_date": "2026-12-25",
+    "stops": [
+      {
+        "station": "黄冈西",
+        "arrive": null,
+        "depart": "2026-12-25T20:58+08:00",
+        "in_scope": false
+      },
+      {
+        "station": "武汉东",
+        "arrive": "2026-12-25T21:22+08:00",
+        "depart": null,
+        "in_scope": true
+      }
+    ]
+  }
+]

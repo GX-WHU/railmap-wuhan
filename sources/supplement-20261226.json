@@ -1,0 +1,1244 @@
+{
+  "date": "2027-01-01",
+  "as_of": "2026-12-26",
+  "timezone": "Asia/Shanghai",
+  "kind": "passenger_plan_supplement",
+  "terminal_numbers": [
+    {"id":"2027-01-01_390000Y72001","station":"武汉东","arrival":"2027-01-01T17:23:00+08:00","code":"Y717","source":"https://train.qunar.com/train/timetable/Y720?date=2026-12-24"}
+  ],
+  "notice": "过境列车在武汉的走向和经过时间按里程估算，均不计作市内停站。",
+  "sources": {
+    "railgo": "https://api.railgo.dev/",
+    "daily": "https://github.com/et4f/train-compass/blob/0f1e3e9f7296b78815443e38aec3590166b72896/data/history/daily/2026-12-31.json",
+    "lines": "https://github.com/wensimehrp/chinese-railway-gtfs/releases/tag/gtfs-20261226-081537"
+  },
+  "boundaries_km": {
+    "信阳东向": 1160,
+    "咸宁北向": 1286
+  },
+  "trains": [
+    {
+      "id": "2026-12-31_800000K94001",
+      "service_date": "2026-12-31",
+      "codes": [
+        "K940"
+      ],
+      "source": "railgo",
+      "stops": [
+        {
+          "station": "昆明南",
+          "arrive": null,
+          "depart": "2026-12-31T16:18+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "贵阳北",
+          "arrive": "2026-12-31T18:59+08:00",
+          "depart": "2026-12-31T19:03+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "凯里南",
+          "arrive": "2026-12-31T19:45+08:00",
+          "depart": "2026-12-31T19:51+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "怀化南",
+          "arrive": "2026-12-31T21:02+08:00",
+          "depart": "2026-12-31T21:07+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "长沙南",
+          "arrive": "2026-12-31T22:39+08:00",
+          "depart": "2026-12-31T22:43+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "石家庄",
+          "arrive": "2027-01-01T05:02+08:00",
+          "depart": "2027-01-01T05:05+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "北京西",
+          "arrive": "2027-01-01T06:27+08:00",
+          "depart": null,
+          "in_scope": false
+        }
+      ],
+      "window": [
+        553,
+        2740
+      ],
+      "through": [
+        "咸宁北向",
+        "信阳东向"
+      ],
+      "pass_code": "K940",
+      "estimate": true,
+      "segment": [
+        "长沙南",
+        "石家庄"
+      ],
+      "km": [
+        1584,
+        274
+      ],
+      "proof": {
+        "railgo": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K940&date=20261231",
+        "pair": "https://huoche.qunar.com/train/tickets/changshanan-to-shijiazhuang/2026-12-31",
+        "verified": [
+          "K940",
+          "长沙南",
+          "2026-12-31T22:43+08:00",
+          "石家庄",
+          "2027-01-01T05:02+08:00"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-31_6i0000K90201",
+      "service_date": "2026-12-31",
+      "codes": [
+        "K902"
+      ],
+      "source": "railgo",
+      "stops": [
+        {
+          "station": "深圳北",
+          "arrive": null,
+          "depart": "2026-12-31T18:25+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "广州新塘",
+          "arrive": "2026-12-31T19:09+08:00",
+          "depart": "2026-12-31T19:11+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "广州",
+          "arrive": "2026-12-31T19:36+08:00",
+          "depart": "2026-12-31T19:44+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "广州白云",
+          "arrive": "2026-12-31T19:55+08:00",
+          "depart": "2026-12-31T20:01+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "广州北",
+          "arrive": "2026-12-31T20:18+08:00",
+          "depart": "2026-12-31T20:20+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "长沙南",
+          "arrive": "2026-12-31T22:50+08:00",
+          "depart": "2026-12-31T22:54+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "石家庄",
+          "arrive": "2027-01-01T05:12+08:00",
+          "depart": "2027-01-01T05:15+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "北京西",
+          "arrive": "2027-01-01T06:37+08:00",
+          "depart": null,
+          "in_scope": false
+        }
+      ],
+      "window": [
+        1199,
+        3381
+      ],
+      "through": [
+        "咸宁北向",
+        "信阳东向"
+      ],
+      "pass_code": "K902",
+      "estimate": true,
+      "segment": [
+        "长沙南",
+        "石家庄"
+      ],
+      "km": [
+        1584,
+        274
+      ],
+      "proof": {
+        "railgo": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K902&date=20261231",
+        "pair": "https://huoche.qunar.com/train/tickets/changshanan-to-shijiazhuang/2026-12-31",
+        "verified": [
+          "K902",
+          "长沙南",
+          "2026-12-31T22:54+08:00",
+          "石家庄",
+          "2027-01-01T05:12+08:00"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-31_6e0000K92401",
+      "service_date": "2026-12-31",
+      "codes": [
+        "K924"
+      ],
+      "source": "railgo",
+      "stops": [
+        {
+          "station": "珠海",
+          "arrive": null,
+          "depart": "2026-12-31T19:10+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "中山",
+          "arrive": "2026-12-31T19:33+08:00",
+          "depart": "2026-12-31T19:35+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "广州南",
+          "arrive": "2026-12-31T20:06+08:00",
+          "depart": "2026-12-31T20:12+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "长沙南",
+          "arrive": "2026-12-31T22:55+08:00",
+          "depart": "2026-12-31T22:59+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "石家庄",
+          "arrive": "2027-01-01T05:07+08:00",
+          "depart": "2027-01-01T05:10+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "北京西",
+          "arrive": "2027-01-01T06:32+08:00",
+          "depart": null,
+          "in_scope": false
+        }
+      ],
+      "window": [
+        1363,
+        3487
+      ],
+      "through": [
+        "咸宁北向",
+        "信阳东向"
+      ],
+      "pass_code": "K924",
+      "estimate": true,
+      "segment": [
+        "长沙南",
+        "石家庄"
+      ],
+      "km": [
+        1584,
+        274
+      ],
+      "proof": {
+        "railgo": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K924&date=20261231",
+        "pair": "https://huoche.qunar.com/train/tickets/changshanan-to-shijiazhuang/2026-12-31",
+        "verified": [
+          "K924",
+          "长沙南",
+          "2026-12-31T22:59+08:00",
+          "石家庄",
+          "2027-01-01T05:07+08:00"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-31_6i0000K90401",
+      "service_date": "2026-12-31",
+      "codes": [
+        "K904"
+      ],
+      "source": "railgo",
+      "stops": [
+        {
+          "station": "深圳北",
+          "arrive": null,
+          "depart": "2026-12-31T18:34+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "东莞南",
+          "arrive": "2026-12-31T18:52+08:00",
+          "depart": "2026-12-31T18:55+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "东莞",
+          "arrive": "2026-12-31T19:14+08:00",
+          "depart": "2026-12-31T19:16+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "广州",
+          "arrive": "2026-12-31T19:57+08:00",
+          "depart": "2026-12-31T20:03+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "广州北",
+          "arrive": "2026-12-31T20:27+08:00",
+          "depart": "2026-12-31T20:29+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "长沙南",
+          "arrive": "2026-12-31T23:00+08:00",
+          "depart": "2026-12-31T23:04+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "石家庄",
+          "arrive": "2027-01-01T05:27+08:00",
+          "depart": "2027-01-01T05:29+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "定州东",
+          "arrive": "2027-01-01T05:53+08:00",
+          "depart": "2027-01-01T05:55+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "北京西",
+          "arrive": "2027-01-01T06:57+08:00",
+          "depart": null,
+          "in_scope": false
+        }
+      ],
+      "window": [
+        1868,
+        4078
+      ],
+      "through": [
+        "咸宁北向",
+        "信阳东向"
+      ],
+      "pass_code": "K904",
+      "estimate": true,
+      "segment": [
+        "长沙南",
+        "石家庄"
+      ],
+      "km": [
+        1584,
+        274
+      ],
+      "proof": {
+        "railgo": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K904&date=20261231",
+        "pair": "https://huoche.qunar.com/train/tickets/changshanan-to-shijiazhuang/2026-12-31",
+        "verified": [
+          "K904",
+          "长沙南",
+          "2026-12-31T23:04+08:00",
+          "石家庄",
+          "2027-01-01T05:27+08:00"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-31_6j0000K92501",
+      "service_date": "2026-12-31",
+      "codes": [
+        "K925",
+        "K928"
+      ],
+      "source": "railgo",
+      "stops": [
+        {
+          "station": "潮汕",
+          "arrive": null,
+          "depart": "2026-12-31T17:50+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "深圳北",
+          "arrive": "2026-12-31T19:33+08:00",
+          "depart": "2026-12-31T19:38+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "虎门",
+          "arrive": "2026-12-31T19:56+08:00",
+          "depart": "2026-12-31T19:58+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "广州南",
+          "arrive": "2026-12-31T20:17+08:00",
+          "depart": "2026-12-31T20:22+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "长沙南",
+          "arrive": "2026-12-31T23:05+08:00",
+          "depart": "2026-12-31T23:09+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "定州东",
+          "arrive": "2027-01-01T06:01+08:00",
+          "depart": "2027-01-01T06:03+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "北京西",
+          "arrive": "2027-01-01T07:05+08:00",
+          "depart": null,
+          "in_scope": false
+        }
+      ],
+      "window": [
+        2240,
+        4480
+      ],
+      "through": [
+        "咸宁北向",
+        "信阳东向"
+      ],
+      "pass_code": "K928",
+      "estimate": true,
+      "segment": [
+        "长沙南",
+        "定州东"
+      ],
+      "km": [
+        1584,
+        194
+      ],
+      "proof": {
+        "railgo": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K925&date=20261231",
+        "pair": "https://huoche.qunar.com/train/tickets/changshanan-to-dingzhoudong/2026-12-31",
+        "verified": [
+          "K928",
+          "长沙南",
+          "2026-12-31T23:09+08:00",
+          "定州东",
+          "2027-01-01T06:01+08:00"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-31_710000K92001",
+      "service_date": "2026-12-31",
+      "codes": [
+        "K920"
+      ],
+      "source": "railgo",
+      "stops": [
+        {
+          "station": "南宁东",
+          "arrive": null,
+          "depart": "2026-12-31T17:35+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "柳州",
+          "arrive": "2026-12-31T18:39+08:00",
+          "depart": "2026-12-31T18:45+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "桂林北",
+          "arrive": "2026-12-31T19:56+08:00",
+          "depart": "2026-12-31T20:00+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "永州",
+          "arrive": "2026-12-31T21:12+08:00",
+          "depart": "2026-12-31T21:18+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "祁阳",
+          "arrive": "2026-12-31T21:34+08:00",
+          "depart": "2026-12-31T21:37+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "祁东",
+          "arrive": "2026-12-31T21:52+08:00",
+          "depart": "2026-12-31T21:55+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "长沙南",
+          "arrive": "2026-12-31T23:10+08:00",
+          "depart": "2026-12-31T23:14+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "石家庄",
+          "arrive": "2027-01-01T05:45+08:00",
+          "depart": "2027-01-01T05:48+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "北京西",
+          "arrive": "2027-01-01T07:10+08:00",
+          "depart": null,
+          "in_scope": false
+        }
+      ],
+      "window": [
+        2577,
+        4833
+      ],
+      "through": [
+        "咸宁北向",
+        "信阳东向"
+      ],
+      "pass_code": "K920",
+      "estimate": true,
+      "segment": [
+        "长沙南",
+        "石家庄"
+      ],
+      "km": [
+        1584,
+        274
+      ],
+      "proof": {
+        "railgo": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K920&date=20261231",
+        "pair": "https://huoche.qunar.com/train/tickets/changshanan-to-shijiazhuang/2026-12-31",
+        "verified": [
+          "K920",
+          "长沙南",
+          "2026-12-31T23:14+08:00",
+          "石家庄",
+          "2027-01-01T05:45+08:00"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-31_240000K90301",
+      "service_date": "2026-12-31",
+      "codes": [
+        "K903"
+      ],
+      "source": "railgo",
+      "stops": [
+        {
+          "station": "北京西",
+          "arrive": null,
+          "depart": "2026-12-31T19:33+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "保定东",
+          "arrive": "2026-12-31T20:23+08:00",
+          "depart": "2026-12-31T20:29+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "定州东",
+          "arrive": "2026-12-31T20:48+08:00",
+          "depart": "2026-12-31T20:57+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "石家庄",
+          "arrive": "2026-12-31T21:22+08:00",
+          "depart": "2026-12-31T21:24+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "郑州东",
+          "arrive": "2026-12-31T23:05+08:00",
+          "depart": "2026-12-31T23:14+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "广州",
+          "arrive": "2027-01-01T06:35+08:00",
+          "depart": "2027-01-01T06:38+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "广州新塘",
+          "arrive": "2027-01-01T07:02+08:00",
+          "depart": "2027-01-01T07:04+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "东莞南",
+          "arrive": "2027-01-01T07:35+08:00",
+          "depart": "2027-01-01T07:37+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "深圳北",
+          "arrive": "2027-01-01T07:59+08:00",
+          "depart": null,
+          "in_scope": false
+        }
+      ],
+      "window": [
+        5153,
+        7256
+      ],
+      "through": [
+        "信阳东向",
+        "咸宁北向"
+      ],
+      "pass_code": "K903",
+      "estimate": true,
+      "segment": [
+        "郑州东",
+        "广州"
+      ],
+      "km": [
+        686,
+        2271
+      ],
+      "proof": {
+        "railgo": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K903&date=20261231",
+        "pair": "https://huoche.qunar.com/train/tickets/zhengzhoudong-to-guangzhounan/2026-12-31",
+        "verified": [
+          "K903",
+          "郑州东",
+          "2026-12-31T23:14+08:00",
+          "广州",
+          "2027-01-01T06:35+08:00"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-31_240000K90101",
+      "service_date": "2026-12-31",
+      "codes": [
+        "K901"
+      ],
+      "source": "railgo",
+      "stops": [
+        {
+          "station": "北京西",
+          "arrive": null,
+          "depart": "2026-12-31T19:43+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "涿州东",
+          "arrive": "2026-12-31T20:09+08:00",
+          "depart": "2026-12-31T20:15+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "高碑店东",
+          "arrive": "2026-12-31T20:25+08:00",
+          "depart": "2026-12-31T20:30+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "石家庄",
+          "arrive": "2026-12-31T21:26+08:00",
+          "depart": "2026-12-31T21:28+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "郑州东",
+          "arrive": "2026-12-31T23:09+08:00",
+          "depart": "2026-12-31T23:19+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "广州北",
+          "arrive": "2027-01-01T06:23+08:00",
+          "depart": "2027-01-01T06:25+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "广州",
+          "arrive": "2027-01-01T06:47+08:00",
+          "depart": "2027-01-01T06:51+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "东莞",
+          "arrive": "2027-01-01T07:31+08:00",
+          "depart": "2027-01-01T07:33+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "东莞南",
+          "arrive": "2027-01-01T07:54+08:00",
+          "depart": "2027-01-01T07:56+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "深圳北",
+          "arrive": "2027-01-01T08:18+08:00",
+          "depart": null,
+          "in_scope": false
+        }
+      ],
+      "window": [
+        5280,
+        7337
+      ],
+      "through": [
+        "信阳东向",
+        "咸宁北向"
+      ],
+      "pass_code": "K901",
+      "estimate": true,
+      "segment": [
+        "郑州东",
+        "广州北"
+      ],
+      "km": [
+        686,
+        2244
+      ],
+      "proof": {
+        "railgo": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K901&date=20261231",
+        "pair": "https://huoche.qunar.com/train/tickets/zhengzhoudong-to-guangzhounan/2026-12-31",
+        "verified": [
+          "K901",
+          "郑州东",
+          "2026-12-31T23:19+08:00",
+          "广州北",
+          "2027-01-01T06:23+08:00"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-31_240000K92701",
+      "service_date": "2026-12-31",
+      "codes": [
+        "K927",
+        "K926"
+      ],
+      "source": "railgo",
+      "stops": [
+        {
+          "station": "北京西",
+          "arrive": null,
+          "depart": "2026-12-31T20:07+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "石家庄",
+          "arrive": "2026-12-31T21:30+08:00",
+          "depart": "2026-12-31T21:33+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "安阳东",
+          "arrive": "2026-12-31T22:32+08:00",
+          "depart": "2026-12-31T22:34+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "郑州东",
+          "arrive": "2026-12-31T23:20+08:00",
+          "depart": "2026-12-31T23:25+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "广州南",
+          "arrive": "2027-01-01T06:50+08:00",
+          "depart": "2027-01-01T06:55+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "虎门",
+          "arrive": "2027-01-01T07:14+08:00",
+          "depart": "2027-01-01T07:20+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "深圳北",
+          "arrive": "2027-01-01T07:39+08:00",
+          "depart": "2027-01-01T07:44+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "潮汕",
+          "arrive": "2027-01-01T09:21+08:00",
+          "depart": null,
+          "in_scope": false
+        }
+      ],
+      "window": [
+        5785,
+        7881
+      ],
+      "through": [
+        "信阳东向",
+        "咸宁北向"
+      ],
+      "pass_code": "K927",
+      "estimate": true,
+      "segment": [
+        "郑州东",
+        "广州南"
+      ],
+      "km": [
+        686,
+        2291
+      ],
+      "proof": {
+        "railgo": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K927&date=20261231",
+        "pair": "https://huoche.qunar.com/train/tickets/zhengzhoudong-to-guangzhounan/2026-12-31",
+        "verified": [
+          "K927",
+          "郑州东",
+          "2026-12-31T23:25+08:00",
+          "广州南",
+          "2027-01-01T06:50+08:00"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-31_240000K92301",
+      "service_date": "2026-12-31",
+      "codes": [
+        "K923"
+      ],
+      "source": "railgo",
+      "stops": [
+        {
+          "station": "北京西",
+          "arrive": null,
+          "depart": "2026-12-31T20:22+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "石家庄",
+          "arrive": "2026-12-31T21:44+08:00",
+          "depart": "2026-12-31T21:47+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "邢台东",
+          "arrive": "2026-12-31T22:17+08:00",
+          "depart": "2026-12-31T22:19+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "郑州东",
+          "arrive": "2026-12-31T23:35+08:00",
+          "depart": "2026-12-31T23:40+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "广州南",
+          "arrive": "2027-01-01T06:42+08:00",
+          "depart": "2027-01-01T06:55+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "中山",
+          "arrive": "2027-01-01T07:26+08:00",
+          "depart": "2027-01-01T07:29+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "珠海",
+          "arrive": "2027-01-01T07:55+08:00",
+          "depart": null,
+          "in_scope": false
+        }
+      ],
+      "window": [
+        6278,
+        8265
+      ],
+      "through": [
+        "信阳东向",
+        "咸宁北向"
+      ],
+      "pass_code": "K923",
+      "estimate": true,
+      "segment": [
+        "郑州东",
+        "广州南"
+      ],
+      "km": [
+        686,
+        2291
+      ],
+      "proof": {
+        "railgo": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K923&date=20261231",
+        "pair": "https://huoche.qunar.com/train/tickets/zhengzhoudong-to-guangzhounan/2026-12-31",
+        "verified": [
+          "K923",
+          "郑州东",
+          "2026-12-31T23:40+08:00",
+          "广州南",
+          "2027-01-01T06:42+08:00"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-31_240000G8970G",
+      "service_date": "2026-12-31",
+      "codes": [
+        "G897"
+      ],
+      "source": "railgo",
+      "stops": [
+        {
+          "station": "北京西",
+          "arrive": null,
+          "depart": "2026-12-31T21:01+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "石家庄",
+          "arrive": "2026-12-31T22:04+08:00",
+          "depart": "2026-12-31T22:08+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "郑州东",
+          "arrive": "2026-12-31T23:45+08:00",
+          "depart": "2026-12-31T23:50+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "广州南",
+          "arrive": "2027-01-01T06:23+08:00",
+          "depart": "2027-01-01T06:28+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "深圳北",
+          "arrive": "2027-01-01T06:57+08:00",
+          "depart": "2027-01-01T07:01+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "香港西九龙",
+          "arrive": "2027-01-01T07:19+08:00",
+          "depart": null,
+          "in_scope": false
+        }
+      ],
+      "window": [
+        6364,
+        8215
+      ],
+      "through": [
+        "信阳东向",
+        "咸宁北向"
+      ],
+      "pass_code": "G897",
+      "estimate": true,
+      "segment": [
+        "郑州东",
+        "广州南"
+      ],
+      "km": [
+        686,
+        2291
+      ],
+      "proof": {
+        "railgo": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=G897&date=20261231",
+        "pair": "https://huoche.qunar.com/train/tickets/zhengzhoudong-to-guangzhounan/2026-12-31",
+        "verified": [
+          "G897",
+          "郑州东",
+          "2026-12-31T23:50+08:00",
+          "广州南",
+          "2027-01-01T06:23+08:00"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-31_240000K93901",
+      "service_date": "2026-12-31",
+      "codes": [
+        "K939"
+      ],
+      "source": "railgo",
+      "stops": [
+        {
+          "station": "北京西",
+          "arrive": null,
+          "depart": "2026-12-31T20:12+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "石家庄",
+          "arrive": "2026-12-31T21:34+08:00",
+          "depart": "2026-12-31T21:38+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "邯郸东",
+          "arrive": "2026-12-31T22:21+08:00",
+          "depart": "2026-12-31T22:23+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "郑州东",
+          "arrive": "2026-12-31T23:25+08:00",
+          "depart": "2026-12-31T23:30+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "怀化南",
+          "arrive": "2027-01-01T06:00+08:00",
+          "depart": "2027-01-01T06:06+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "凯里南",
+          "arrive": "2027-01-01T07:19+08:00",
+          "depart": "2027-01-01T07:23+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "贵阳北",
+          "arrive": "2027-01-01T08:05+08:00",
+          "depart": "2027-01-01T08:15+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "昆明南",
+          "arrive": "2027-01-01T10:58+08:00",
+          "depart": null,
+          "in_scope": false
+        }
+      ],
+      "window": [
+        7218,
+        9615
+      ],
+      "through": [
+        "信阳东向",
+        "咸宁北向"
+      ],
+      "pass_code": "K939",
+      "estimate": true,
+      "segment": [
+        "郑州东",
+        "怀化南"
+      ],
+      "km": [
+        686,
+        1916
+      ],
+      "proof": {
+        "railgo": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K939&date=20261231",
+        "pair": "https://huoche.qunar.com/train/tickets/zhengzhoudong-to-huaihuanan/2026-12-31",
+        "verified": [
+          "K939",
+          "郑州东",
+          "2026-12-31T23:30+08:00",
+          "怀化南",
+          "2027-01-01T06:00+08:00"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-31_240000K91901",
+      "service_date": "2026-12-31",
+      "codes": [
+        "K919"
+      ],
+      "source": "railgo",
+      "stops": [
+        {
+          "station": "北京西",
+          "arrive": null,
+          "depart": "2026-12-31T20:17+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "石家庄",
+          "arrive": "2026-12-31T21:39+08:00",
+          "depart": "2026-12-31T21:43+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "邯郸东",
+          "arrive": "2026-12-31T22:26+08:00",
+          "depart": "2026-12-31T22:28+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "郑州东",
+          "arrive": "2026-12-31T23:30+08:00",
+          "depart": "2026-12-31T23:35+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "祁东",
+          "arrive": "2027-01-01T06:05+08:00",
+          "depart": "2027-01-01T06:07+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "祁阳",
+          "arrive": "2027-01-01T06:21+08:00",
+          "depart": "2027-01-01T06:23+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "永州",
+          "arrive": "2027-01-01T06:40+08:00",
+          "depart": "2027-01-01T06:49+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "桂林北",
+          "arrive": "2027-01-01T08:00+08:00",
+          "depart": "2027-01-01T08:04+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "柳州",
+          "arrive": "2027-01-01T09:10+08:00",
+          "depart": "2027-01-01T09:14+08:00",
+          "in_scope": false
+        },
+        {
+          "station": "南宁东",
+          "arrive": "2027-01-01T10:17+08:00",
+          "depart": null,
+          "in_scope": false
+        }
+      ],
+      "window": [
+        8162,
+        10730
+      ],
+      "through": [
+        "信阳东向",
+        "咸宁北向"
+      ],
+      "pass_code": "K919",
+      "estimate": true,
+      "segment": [
+        "郑州东",
+        "祁东"
+      ],
+      "km": [
+        686,
+        1834
+      ],
+      "proof": {
+        "railgo": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K919&date=20261231",
+        "pair": "https://huoche.qunar.com/train/tickets/zhengzhoudong-to-yongzhou/2026-12-31",
+        "verified": [
+          "K919",
+          "郑州东",
+          "2026-12-31T23:35+08:00",
+          "永州",
+          "2027-01-01T06:40+08:00"
+        ]
+      }
+    }
+  ],
+  "corrections": [
+    {
+      "id": "2027-01-01_650000Z13802",
+      "station": "郴州",
+      "arrive": "2027-01-01T12:10+08:00",
+      "depart": "2027-01-01T12:14+08:00",
+      "previous": [
+        "2027-01-01T12:10+08:00",
+        "2027-01-01T12:15+08:00"
+      ],
+      "proof": {
+        "railgo": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=Z138&date=20270101",
+        "depart": "https://huoche.qunar.com/train/tickets/chenzhou-to-wuhan/2027-01-01"
+      }
+    },
+    {
+      "id": "2027-01-01_650000Z13802",
+      "station": "衡阳",
+      "arrive": "2027-01-01T13:53+08:00",
+      "depart": "2027-01-01T13:58+08:00",
+      "previous": [
+        "2027-01-01T13:54+08:00",
+        "2027-01-01T13:59+08:00"
+      ],
+      "proof": {
+        "railgo": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=Z138&date=20270101",
+        "arrive": "https://huoche.qunar.com/train/tickets/guangzhou-to-hengyang/2027-01-01",
+        "depart": "https://huoche.qunar.com/train/tickets/hengyang-to-wuhan/2027-01-01"
+      }
+    },
+    {
+      "id": "2027-01-01_650000Z13802",
+      "station": "株洲",
+      "arrive": "2027-01-01T15:21+08:00",
+      "depart": "2027-01-01T15:25+08:00",
+      "previous": [
+        "2027-01-01T15:22+08:00",
+        "2027-01-01T15:27+08:00"
+      ],
+      "proof": {
+        "railgo": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=Z138&date=20270101",
+        "arrive": "https://huoche.qunar.com/train/tickets/guangzhou-to-zhuzhou/2027-01-01",
+        "depart": "https://huoche.qunar.com/train/tickets/zhuzhou-to-wuhan/2027-01-01"
+      }
+    },
+    {
+      "id": "2027-01-01_650000Z13802",
+      "station": "长沙",
+      "arrive": "2027-01-01T16:01+08:00",
+      "depart": "2027-01-01T16:09+08:00",
+      "previous": [
+        "2027-01-01T16:04+08:00",
+        "2027-01-01T16:11+08:00"
+      ],
+      "proof": {
+        "railgo": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=Z138&date=20270101",
+        "arrive": "https://huoche.qunar.com/train/tickets/guangzhou-to-changsha/2027-01-01",
+        "depart": "https://huoche.qunar.com/train/tickets/changsha-to-wuhan/2027-01-01"
+      }
+    },
+    {
+      "id": "2027-01-01_650000Z13802",
+      "station": "西宁",
+      "arrive": "2027-01-02T17:21+08:00",
+      "depart": "2027-01-02T17:28+08:00",
+      "previous": [
+        "2027-01-02T17:19+08:00",
+        "2027-01-02T17:28+08:00"
+      ],
+      "proof": {
+        "railgo": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=Z138&date=20270101",
+        "arrive": "https://huoche.qunar.com/train/tickets/xian-to-xining/2027-01-02"
+      }
+    },
+    {
+      "id": "2027-01-01_650000Z13802",
+      "station": "吐鲁番北",
+      "arrive": "2027-01-03T06:11+08:00",
+      "depart": "2027-01-03T06:13+08:00",
+      "previous": [
+        "2027-01-03T06:13+08:00",
+        "2027-01-03T06:15+08:00"
+      ],
+      "proof": {
+        "railgo": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=Z138&date=20270101",
+        "arrive": "https://huoche.qunar.com/train/tickets/wuhan-to-tulufanbei/2027-01-01",
+        "depart": "https://huoche.qunar.com/train/tickets/tulufanbei-to-wulumuqi/2027-01-03"
+      }
+    }
+  ]
+}

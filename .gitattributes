@@ -1,0 +1,25 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+# Replay snapshots, their inputs and exports are checked byte for byte.
+data/** -text !eol
+open-data/** -text !eol
+sources/** -text !eol
+web/data.js -text !eol
+web/data-20*.js -text !eol
+web/platform-data*.js -text !eol
+web/platform-20*.js -text !eol
+web/land.js -text !eol
+web/rail.js -text !eol
+*.csv -text !eol
+
+*.png binary !eol
+*.jpg binary !eol
+*.gif binary !eol
+*.webp binary !eol
+*.zip binary !eol
+*.gz binary !eol
+*.pbf binary !eol
+*.woff2 binary !eol

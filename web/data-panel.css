@@ -1,0 +1,63 @@
+#dataButton {font-size:14px}
+#dataButton svg {width:18px;height:18px}
+#dataButton i,.localDate #day,.localDate #shortDay,#localCSV {color:var(--mint)}
+.localDate {box-shadow:inset 0 -2px var(--mint)}
+#dataPane {font-size:14px}
+.feedHeader,.feedActions,.storeRow,.fileHeading,.fileFooter {display:flex;align-items:center;gap:12px}
+.feedHeader label,.storeRow span {margin-right:auto}
+.feedHeader label {font-weight:600}
+#dataPane button {color:var(--mint);font-size:13px}
+#dataPane button:hover {background:var(--hover,var(--light))}
+.feedActions {margin:10px 0}
+#feedDay {width:0;flex:1;min-width:0;color:var(--ink);height:42px;border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:0 12px;font:600 16px var(--mono);color-scheme:inherit}
+#dataPane #fetchSchedule {height:42px;min-width:128px;padding:0 16px;font-size:14px;font-weight:600;background:var(--mint);color:#082b2b}
+[data-theme=light] #dataPane #fetchSchedule {color:white}
+#dataPane #fetchSchedule:hover {filter:brightness(1.08)}
+#dataPane #fetchSchedule.working {background:var(--light);color:var(--ink);border:1px solid var(--line)}
+.storeRow {flex-wrap:wrap;gap:6px 10px;font-size:12px;color:var(--soft)}
+.storeRow span {overflow-wrap:anywhere}
+#feedResult {border-radius:9px;padding:12px 14px;margin:16px 0 20px;background:var(--bg);color:var(--soft);font-size:13px;line-height:1.75;position:relative;overflow:hidden;overflow-wrap:anywhere}
+#feedResult.success {background:color-mix(in srgb,var(--mint) 10%,var(--panel));color:var(--ink)}
+#feedResult.error {color:#f8877e}
+[data-theme=light] #feedResult.error {color:#a33828}
+#feedResult.progress:after {content:"";position:absolute;width:35%;height:2px;bottom:0;left:0;background:var(--mint);animation:feeding 1.6s infinite ease-in-out}
+@keyframes feeding {from {left:-35%}to {left:100%}}
+#dataPane #openFeed {display:flex;margin-top:6px;font-weight:600;padding:4px 0}
+.fileHeading {border-top:1px solid var(--line);justify-content:space-between;padding:18px 0 12px}
+#dataPane .fileHeading h3 {margin:0;font-size:14px}
+.fileHeading label {font-weight:600}
+.fileHeading span,#dataPane small {color:var(--soft);font-size:12px}
+.localTools {display:flex;align-items:center;gap:10px}
+#localDay {flex:1;min-width:0;height:36px;border:1px solid var(--line);border-radius:7px;padding:0 8px;background:var(--bg);color:var(--ink);font-size:13px}
+#dataPane #deleteLocal {min-height:36px;padding:0 10px;border:1px solid var(--line);color:#ffaca5}
+[data-theme=light] #dataPane #deleteLocal {color:#aa3e30}
+#dataPane #deleteLocal:hover {background:color-mix(in srgb,currentColor 8%,var(--panel))}
+#dataPane button:disabled {opacity:.55;cursor:default}
+#localNotice:not(:empty) {margin-top:8px;font-size:13px;line-height:1.6}
+.localHint {display:block;margin-top:10px;line-height:1.7;overflow-wrap:anywhere}
+.dataFiles {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+#dataPane .dataFiles button {border:1px solid var(--line);padding:14px 8px;display:flex;flex-direction:column;gap:6px;color:var(--ink)}
+.dataFiles button strong {font:600 15px var(--mono);color:var(--ink)}
+.dataFiles button span {font-size:12px;color:var(--soft)}
+.fileFooter {justify-content:space-between;margin:14px 0 10px;font-size:13px}
+.fileFooter a {text-decoration:none}
+.feedSources{font-size:12px;color:var(--soft);margin-bottom:12px}
+@media(max-width:1150px){#dataButton span {display:none}}
+@media(max-width:1250px){.topbar{gap:10px}.headtools{gap:2px}.topbar .searchbox{min-width:0;flex-shrink:1}}
+@media(max-width:1060px){.topbar .brand div {display:none}}
+@media(max-width:675px){.topbar .headtools{gap:0}.topbar .brand{display:none}.topbar .headtools #dataButton{min-width:26px;padding:0 4px}}
+@media(max-width:530px){
+  .dataFiles {grid-template-columns:repeat(2,minmax(0,1fr))}
+  #dataPane .dataFiles button {flex-direction:row;justify-content:space-between;flex-wrap:wrap;padding:10px}
+  .dataFiles button strong{font-size:13px}
+  .dataFiles button span{font-size:11px}
+  .feedHeader,.feedActions {gap:6px}
+  #dataPane #fetchSchedule {min-width:96px;padding:0 8px}
+  #feedDay{font-size:14px;padding:0 5px}
+  .localTools {gap:6px}
+  #localDay {font-size:12px;padding:0 4px}
+  #dataPane #deleteLocal {padding:0 6px}
+  #dataPane button,.fileFooter {font-size:12px}
+}
+@media(max-width:420px){.topbar .headtools #dataButton,.topbar .headtools #multi,.topbar .headtools #platforms {min-width:22px;padding:0 3px}.topbar .searchbox input::placeholder{color:transparent}}
+@media(max-width:350px){.topbar .headtools #stats{display:none}}

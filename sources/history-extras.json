@@ -1,0 +1,210 @@
+{
+  "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=Y719&date=20261122": [
+    [
+      "武汉东",
+      "18:19",
+      "18:19",
+      "Y718"
+    ],
+    [
+      "汉口",
+      "19:10",
+      "19:19",
+      "Y719"
+    ],
+    [
+      "武昌",
+      "19:37",
+      "19:43",
+      "Y719"
+    ],
+    [
+      "武汉  东",
+      "20:08",
+      "20:08",
+      "Y719"
+    ]
+  ],
+  "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=Y712&date=20261122": [
+    [
+      "武昌",
+      "09:09",
+      "09:09",
+      "Y713"
+    ],
+    [
+      "武汉东",
+      "09:33",
+      "09:39",
+      "Y712"
+    ],
+    [
+      "汉口",
+      "10:27",
+      "10:33",
+      "Y713"
+    ],
+    [
+      "武  昌",
+      "10:57",
+      "10:57",
+      "Y713"
+    ]
+  ],
+  "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=Y717&date=20261122": [
+    [
+      "武汉东",
+      "15:39",
+      "15:39",
+      "Y720"
+    ],
+    [
+      "武昌",
+      "16:02",
+      "16:08",
+      "Y720"
+    ],
+    [
+      "汉口",
+      "16:29",
+      "16:35",
+      "Y720"
+    ],
+    [
+      "武汉  东",
+      "17:23",
+      "17:23",
+      "Y717"
+    ]
+  ],
+  "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=Y719&date=20261225": [
+    [
+      "武汉东",
+      "18:19",
+      "18:19",
+      "Y718"
+    ],
+    [
+      "汉口",
+      "19:10",
+      "19:19",
+      "Y719"
+    ],
+    [
+      "武昌",
+      "19:37",
+      "19:43",
+      "Y719"
+    ],
+    [
+      "武汉  东",
+      "20:08",
+      "20:08",
+      "Y719"
+    ]
+  ],
+  "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=Y712&date=20261225": [
+    [
+      "武昌",
+      "09:09",
+      "09:09",
+      "Y713"
+    ],
+    [
+      "武汉东",
+      "09:33",
+      "09:39",
+      "Y712"
+    ],
+    [
+      "汉口",
+      "10:27",
+      "10:33",
+      "Y713"
+    ],
+    [
+      "武  昌",
+      "10:57",
+      "10:57",
+      "Y713"
+    ]
+  ],
+  "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=Y717&date=20261225": [
+    [
+      "武汉东",
+      "15:39",
+      "15:39",
+      "Y720"
+    ],
+    [
+      "武昌",
+      "16:02",
+      "16:08",
+      "Y720"
+    ],
+    [
+      "汉口",
+      "16:29",
+      "16:35",
+      "Y720"
+    ],
+    [
+      "武汉  东",
+      "17:23",
+      "17:23",
+      "Y717"
+    ]
+  ],
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D982&stationTelecode=WCN&date=20261225&kind=arrival": "",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D982&stationTelecode=WCN&date=20261225&kind=departure": "",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D986&stationTelecode=WCN&date=20261225&kind=arrival": "2",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D986&stationTelecode=WCN&date=20261225&kind=departure": "2",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D987&stationTelecode=WCN&date=20261225&kind=arrival": "",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D987&stationTelecode=WCN&date=20261225&kind=departure": "",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D983&stationTelecode=WCN&date=20261225&kind=arrival": "",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D983&stationTelecode=WCN&date=20261225&kind=departure": "",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D618&stationTelecode=WHN&date=20261122&kind=departure": "16",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D619&stationTelecode=HKN&date=20261122&kind=departure": "1",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D5758&stationTelecode=WCN&date=20261122&kind=departure": "9",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=G1190&stationTelecode=WHN&date=20261122&kind=departure": "4",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D54&stationTelecode=WCN&date=20261122&kind=departure": "2",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D76&stationTelecode=WCN&date=20261122&kind=departure": "1",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D618&stationTelecode=WHN&date=20261225&kind=departure": "16",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D619&stationTelecode=HKN&date=20261225&kind=departure": "1",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D5758&stationTelecode=WCN&date=20261225&kind=departure": "9",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=G1190&stationTelecode=WHN&date=20261225&kind=departure": "4",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D54&stationTelecode=WCN&date=20261225&kind=departure": "2",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D76&stationTelecode=WCN&date=20261225&kind=departure": "1",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D54&stationTelecode=WCN&date=20261122&kind=arrival": "2",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D76&stationTelecode=WCN&date=20261122&kind=arrival": "1",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=Z230&stationTelecode=WCN&date=20261122&kind=arrival": "5",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=Z230&stationTelecode=WCN&date=20261122&kind=departure": "5",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=Z231&stationTelecode=WCN&date=20261122&kind=arrival": "",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=Z231&stationTelecode=WCN&date=20261122&kind=departure": "",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=G1190&stationTelecode=WHN&date=20261122&kind=arrival": "4",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D5758&stationTelecode=WCN&date=20261122&kind=arrival": "9",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D54&stationTelecode=WCN&date=20261225&kind=arrival": "2",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D76&stationTelecode=WCN&date=20261225&kind=arrival": "1",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=Z230&stationTelecode=WCN&date=20261225&kind=arrival": "5",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=Z230&stationTelecode=WCN&date=20261225&kind=departure": "5",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=Z231&stationTelecode=WCN&date=20261225&kind=arrival": "",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=Z231&stationTelecode=WCN&date=20261225&kind=departure": "",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=G1190&stationTelecode=WHN&date=20261225&kind=arrival": "4",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D5758&stationTelecode=WCN&date=20261225&kind=arrival": "9",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=K618&stationTelecode=WHN&date=20270101&kind=arrival": "",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=K5878&stationTelecode=WCN&date=20270101&kind=arrival": "",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D376&stationTelecode=WCN&date=20270101&kind=arrival": "",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=Z230&stationTelecode=WCN&date=20270101&kind=arrival": "5",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=K767&stationTelecode=WCN&date=20261122&kind=arrival": "",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=K767&stationTelecode=WCN&date=20261122&kind=departure": "",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=K770&stationTelecode=WCN&date=20261122&kind=arrival": "",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=K770&stationTelecode=WCN&date=20261122&kind=departure": "",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=V767&stationTelecode=WCN&date=20261225&kind=arrival": "",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=V767&stationTelecode=WCN&date=20261225&kind=departure": "",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=V770&stationTelecode=WCN&date=20261225&kind=arrival": "3",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=V770&stationTelecode=WCN&date=20261225&kind=departure": "3",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=Z61&stationTelecode=WCN&date=20261225&kind=arrival": "7",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=Z61&stationTelecode=WCN&date=20261225&kind=departure": "7",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=Z6&stationTelecode=WCN&date=20261225&kind=arrival": "1",
+  "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=Z6&stationTelecode=WCN&date=20261225&kind=departure": "1"
+}

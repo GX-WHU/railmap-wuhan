@@ -1,0 +1,42 @@
+{
+  "app.json": {
+    "url": "https://raw.githubusercontent.com/et4f/train-compass/0f1e3e9f7296b78815443e38aec3590166b72896/data/app.json",
+    "sha256": "0cb71ce0e3e7cff535f9a0a9bd8202403579156fd00b2fe91eb9182ca4db77db"
+  },
+  "gtfs.zip": {
+    "url": "https://github.com/wensimehrp/chinese-railway-gtfs/releases/download/gtfs-20261226-081537/output_gtfs.zip",
+    "sha256": "c615fb3df8d14db8d41892bab8642fefd3a2abad05d5c2126949d41a407cbedf"
+  },
+  "2027-01-01.json": {
+    "url": "https://raw.githubusercontent.com/et4f/train-compass/0f1e3e9f7296b78815443e38aec3590166b72896/data/history/daily/2027-01-01.json",
+    "sha256": "1ee3caf2be7e8d7a2a1a20773bba70546c6e9301a96d4930520be3de0310cfac"
+  },
+  "2026-12-31.json": {
+    "url": "https://raw.githubusercontent.com/et4f/train-compass/0f1e3e9f7296b78815443e38aec3590166b72896/data/history/daily/2026-12-31.json",
+    "sha256": "ed0a609103b5c7012da13a05bf98d88143bdacc406c7c18ee5709aa1484716c6"
+  },
+  "2026-12-30.json": {
+    "url": "https://raw.githubusercontent.com/et4f/train-compass/0f1e3e9f7296b78815443e38aec3590166b72896/data/history/daily/2026-12-30.json",
+    "sha256": "93d5bf786e394a8b8cf02402afece51d643b48c9eed47c7a4ea2c2c0225e8414"
+  },
+  "2026-12-29.json": {
+    "url": "https://raw.githubusercontent.com/et4f/train-compass/0f1e3e9f7296b78815443e38aec3590166b72896/data/history/daily/2026-12-29.json",
+    "sha256": "c8cd6c74ed03d0e6b455752968d2b1d8ec51cde2eac541ec06eb04f9bb652f21"
+  },
+  "2026-12-28.json": {
+    "url": "https://raw.githubusercontent.com/et4f/train-compass/0f1e3e9f7296b78815443e38aec3590166b72896/data/history/daily/2026-12-28.json",
+    "sha256": "07ff910b0f6faf4c4fa53360f963af1ed83680cf8cce36b848b413b867c3ec46"
+  },
+  "linkboyxtrains.json": {
+    "url": "https://raw.githubusercontent.com/linkboyx/railway-panorama/496abcbe454204be1dcfaef03f923c5c956f1245/web/data/trains.json",
+    "sha256": "9c4c4c6098195152a8a55424acedc41e93413ced0db7b6a509cf4f5728336f18"
+  },
+  "linkboyxstations.json": {
+    "url": "https://raw.githubusercontent.com/linkboyx/railway-panorama/496abcbe454204be1dcfaef03f923c5c956f1245/web/data/stations.json",
+    "sha256": "41101c7eb750f28be976a247ae886b5a1569f69f62a86dd59edfbc1f43b1ee1c"
+  },
+  "linkboyxmeta.json": {
+    "url": "https://raw.githubusercontent.com/linkboyx/railway-panorama/496abcbe454204be1dcfaef03f923c5c956f1245/web/data/meta.json",
+    "sha256": "c6c94d2d1c8f6c6aa57e311dfa5504391e9e76b373a016fe3ed5f5b75442b8e1"
+  }
+}

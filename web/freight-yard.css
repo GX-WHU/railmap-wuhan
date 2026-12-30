@@ -1,0 +1,47 @@
+#dialog:has(#freightYardView){width:min(820px,96vw);max-height:93dvh}
+#dialog:has(#freightYardView) #modal{padding:18px 23px 20px}
+#dialog:has(#freightYardView) .mhead{margin:0 0 14px}
+#freightYardView{font:14px/1.5 "Microsoft YaHei UI","PingFang SC",sans-serif}
+#freightYardView button,#fyStation{border:1px solid var(--line);background:var(--panel);color:var(--ink);font-size:13px;line-height:1.2;min-height:32px;border-radius:7px;padding:4px 11px;cursor:pointer}
+#freightYardView button:hover,#fyStation:hover{border-color:var(--mint);color:var(--mint)}
+#freightYardView #fyPlay{background:var(--mint);color:var(--panel);border-color:var(--mint);font-weight:600;padding-inline:18px}
+#fyStation{width:100%;min-width:0;font-weight:600;min-height:34px}
+.fyTools,.fyCall{display:grid;align-items:center;gap:12px}
+.fyTools{grid-template-columns:minmax(150px,1fr) auto 1fr}
+.fyControls,.fyClock,.fyCaption,.fyTicks,.fyCall>div,.fyHeading,.fyFacts{display:flex;align-items:center;gap:6px}
+.fyClock{justify-content:flex-end;font:600 20px var(--mono);font-variant-numeric:tabular-nums;color:var(--mint)}
+.fyClock span{font-size:12px;font-weight:400;color:var(--soft)}
+#fyScene{display:grid;gap:8px;background:var(--bg);padding:15px 18px;border-radius:10px;border:1px solid var(--line);margin-top:15px;font-size:13px;overflow-wrap:anywhere}
+#fyScene strong{font-size:19px}
+#fyScene a{margin-left:auto;white-space:nowrap}
+.fyHeading,.fyFacts{gap:12px;flex-wrap:wrap}
+.fyFacts{color:var(--soft)}
+.fyFacts>b{color:var(--cargo)}
+#fyWagons{flex:0 0 100%;display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:8px 4px;max-height:180px;overflow:auto;padding:0 0 3px}
+#fyWagons i{height:14px;border-radius:2px;border:1px solid var(--mint);background:repeating-linear-gradient(90deg,transparent 0 3px,color-mix(in srgb,var(--mint) 22%,transparent) 3px 4px),color-mix(in srgb,var(--mint) 12%,var(--panel));position:relative}
+#fyWagons i:after{position:absolute;bottom:-3px;left:0;right:0;height:3px;content:"";background:linear-gradient(90deg,transparent 10%,var(--soft) 10% 26%,transparent 26% 74%,var(--soft) 74% 90%,transparent 90%)}
+.fyCaption{justify-content:space-between;margin:14px 1px 7px;font-size:13px}
+.fyCaption span{color:var(--soft);font-size:12px}
+.fyRuler{position:relative;border-radius:5px;overflow:hidden;box-shadow:0 0 0 1px var(--line)}
+#fyDay{position:relative;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px calc(100% / 24)),var(--bg);height:28px;touch-action:none;cursor:crosshair}
+#fyDay i{position:absolute;top:6px;bottom:3px;width:4px;background:var(--cargo);border-radius:2px;transform:translateX(-2px);pointer-events:none}
+#fyNeedle{pointer-events:none;position:absolute;width:2px;top:0;bottom:0;background:var(--ink);transform:translateX(-1px)}
+#fyNeedle:after{content:"";position:absolute;border:5px solid transparent;border-top:6px solid var(--ink);left:-4px}
+.fyTicks{justify-content:space-between;color:var(--soft);font:12px var(--mono);margin:6px 0}
+#fyNote{font-size:12px;line-height:1.7;color:var(--soft);margin-top:12px}
+#fyCalls{margin-top:14px;max-height:min(26dvh,245px);overflow:auto;border-top:1px solid var(--line)}
+.fyCall{grid-template-columns:minmax(120px,1fr) minmax(155px,1.7fr) minmax(100px,1fr) auto;gap:8px;border-bottom:1px solid var(--line);padding:9px 8px;font-size:13px;overflow-wrap:anywhere}
+.fyCall.fyActive{box-shadow:inset 3px 0 var(--mint);background:color-mix(in srgb,var(--mint) 8%,transparent)}
+.fyLane{color:var(--soft);font-size:12px}
+@media(max-width:720px){
+  #dialog:has(#freightYardView) #modal{padding:12px}
+  #freightYardView .fyCall{grid-template-columns:minmax(0,1fr) auto;gap:5px;font-size:12px}
+  .fyLane{grid-column:2;grid-row:1;text-align:right}
+  .fyTools{grid-template-columns:minmax(0,1fr) auto;gap:9px}
+  .fyClock{font-size:17px;flex-direction:column;gap:2px}
+  .fyControls{grid-column:1/-1;grid-row:2}
+  .fyControls button{flex:1}
+  #freightYardView button,#fyStation{font-size:12px;padding-inline:6px}
+  #fyScene{padding:12px}
+  #fyNote{font-size:11px}
+}

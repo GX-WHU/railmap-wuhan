@@ -1,0 +1,158 @@
+{
+  "as_of": "2026-12-27",
+  "service_date": "2027-01-01",
+  "timezone": "Asia/Shanghai",
+  "stop_fields": ["station", "arrive", "depart", "code"],
+  "pair_fields": ["page", "code", "origin", "depart", "destination", "arrive"],
+  "trains": [
+    {
+      "railgo": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K4731&date=20270101",
+      "rundays": ["20270101", "20270104"],
+      "train_no": "39000K473100",
+      "reference": "https://github.com/wensimehrp/chinese-railway-gtfs/releases/tag/gtfs-20261226-081537",
+      "stops": [
+        ["汉口", "01:59", "01:59", "K4731"],
+        ["宜昌东", "03:42", "03:46", "K4731"],
+        ["恩施", "05:30", "05:34", "K4731"],
+        ["重庆北", "07:56", "08:00", "K4731"],
+        ["潼南", "08:47", "08:47", "K4731"]
+      ],
+      "qunar": [
+        ["https://huoche.qunar.com/train/tickets/hankou-to-yichangdong/2027-01-01", "K4731", "汉口", "01:59", "宜昌东", "03:42"],
+        ["https://huoche.qunar.com/train/tickets/wuhan-to-chongqing/2027-01-01", "K4731", "汉口", "01:59", "重庆北", "07:56"]
+      ]
+    },
+    {
+      "railgo": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K4902&date=20270101",
+      "rundays": ["20270101"],
+      "reference": "https://www.12306.cn/mormhweb/zxdt_news/202612/t20261225_46788.html",
+      "stops": [
+        ["汉口", "02:03", "02:03", "K4902"],
+        ["合肥南", "03:45", "03:49", "K4902"],
+        ["南京南", "04:41", "04:41", "K4902"]
+      ],
+      "qunar": [
+        ["https://huoche.qunar.com/train/tickets/hankou-to-nanjingnan/2027-01-01", "K4902", "汉口", "02:03", "南京南", "04:41"],
+        ["https://huoche.qunar.com/train/tickets/wuhan-to-hefei/2027-01-01", "K4902", "汉口", "02:03", "合肥南", "03:45"]
+      ]
+    },
+    {
+      "railgo": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K4738&date=20270101",
+      "rundays": ["20270101", "20270104"],
+      "alias_url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K4735&date=20270101",
+      "stops": [
+        ["武汉", "02:46", "02:46", "K4738"],
+        ["汉口", "03:05", "03:09", "K4735"],
+        ["宜昌东", "04:52", "04:56", "K4735"],
+        ["恩施", "06:40", "06:44", "K4735"],
+        ["黄水", "07:49", "07:51", "K4735"],
+        ["石柱县", "08:09", "08:11", "K4735"],
+        ["丰都", "08:30", "08:32", "K4735"],
+        ["涪陵北", "08:51", "08:54", "K4735"],
+        ["重庆北", "09:33", "09:39", "K4735"],
+        ["合川", "10:04", "10:06", "K4735"],
+        ["潼南", "10:30", "10:32", "K4735"],
+        ["遂宁", "11:00", "11:00", "K4735"]
+      ],
+      "qunar": [
+        ["https://huoche.qunar.com/train/tickets/wuhan-to-hankou/2027-01-01", "K4738", "武汉", "02:46", "汉口", "03:05"],
+        ["https://huoche.qunar.com/train/tickets/wuhan-to-yichang/2027-01-01", "K4738", "武汉", "02:46", "宜昌东", "04:52"],
+        ["https://huoche.qunar.com/train/tickets/wuhan-to-yichang/2027-01-01", "K4735", "汉口", "03:09", "宜昌东", "04:52"],
+        ["https://huoche.qunar.com/train/tickets/wuhan-to-chongqing/2027-01-01", "K4738", "武汉", "02:46", "重庆北", "09:33"],
+        ["https://huoche.qunar.com/train/tickets/wuhan-to-chongqing/2027-01-01", "K4735", "汉口", "03:09", "重庆北", "09:33"]
+      ]
+    },
+    {
+      "railgo": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=D1107&date=20270101",
+      "rundays": ["20270101", "20270103"],
+      "train_no": "39000D110700",
+      "reference": "https://search.12306.cn/search/v1/train/search?keyword=D1107&date=20270101",
+      "stops": [
+        ["武昌", "10:30", "10:30", "D1107"],
+        ["岳阳", "12:29", "12:32", "D1107"],
+        ["长沙", "13:54", "14:00", "D1107"],
+        ["广州白云", "21:10", "21:10", "D1107"]
+      ],
+      "qunar": [
+        ["https://huoche.qunar.com/train/tickets/wuhan-to-guangzhou/2027-01-01", "D1107", "武昌", "10:30", "广州白云", "21:10"],
+        ["https://huoche.qunar.com/train/tickets/wuhan-to-yueyang/2027-01-01", "D1107", "武昌", "10:30", "岳阳", "12:29"]
+      ]
+    },
+    {
+      "railgo": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=T4045&date=20270101",
+      "rundays": ["20270101", "20270102", "20270103", "20270104", "20270105", "20270106", "20270107", "20270108", "20270109", "20270110", "20270111", "20270112", "20270113", "20270114", "20270115", "20270116", "20270117", "20270118", "20270119", "20270120", "20270121"],
+      "stops": [
+        ["汉口", "15:45", "15:45", "T4045"],
+        ["孝感东", "16:13", "16:15", "T4045"],
+        ["随州南", "16:43", "16:45", "T4045"],
+        ["襄阳东", "17:15", "17:19", "T4045"],
+        ["十堰东", "18:03", "18:05", "T4045"],
+        ["商洛西", "18:48", "18:50", "T4045"],
+        ["西安东", "19:16", "19:20", "T4045"],
+        ["西安北", "19:42", "20:03", "T4044"],
+        ["渭南北", "20:23", "20:26", "T4044"],
+        ["大荔", "20:44", "20:46", "T4044"],
+        ["永济北", "21:06", "21:07", "T4044"],
+        ["运城北", "21:27", "21:29", "T4044"],
+        ["侯马西", "21:51", "21:53", "T4044"],
+        ["临汾西", "22:13", "22:15", "T4044"],
+        ["太原南", "23:25", "23:25", "T4044"]
+      ],
+      "qunar": [
+        ["https://huoche.qunar.com/train/tickets/wuhan-to-xiaogan/2027-01-01", "T4045", "汉口", "15:45", "孝感东", "16:13"],
+        ["https://huoche.qunar.com/train/tickets/wuhan-to-shiyan/2027-01-01", "T4045", "汉口", "15:45", "十堰东", "18:03"],
+        ["https://huoche.qunar.com/train/tickets/wuhan-to-taiyuan/2027-01-01", "T4045", "汉口", "15:45", "太原南", "23:25"]
+      ]
+    }
+  ],
+  "review": {
+    "included_with_version_difference": [
+      {
+        "id": "2027-01-01_390000Y71801",
+        "station": "汉口",
+        "field": "arrive",
+        "selected": "19:13",
+        "alternative": "19:10",
+        "evidence": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=Y718&date=20270101",
+        "other_version": "https://www.gaotie.com.cn/checi/Y718.html"
+      }
+    ],
+    "service_conflicts": [
+      {
+        "id": "2027-01-01_26000G163100",
+        "code": "G1631",
+        "timetable": "https://search.12306.cn/search/v1/train/search?keyword=G1631&date=20270101",
+        "planned": "https://www.gaotie.com.cn/checi/G1631.html",
+        "calendar": "https://huoche.qunar.com/train/timetable/G1631?date=2027-01-01",
+        "note": "国铁车次检索和运行图快照均有该车，高铁网标注元旦计划开行，去哪儿日历标注停运。保留计划时刻，实际开行待核。"
+      },
+      {
+        "id": "2027-01-01_71000T140200",
+        "code": "T1402",
+        "timetable": "https://search.12306.cn/search/v1/train/search?keyword=T1402&date=20270101",
+        "planned": "https://www.gaotie.com.cn/checi/T1402.html",
+        "calendar": "https://huoche.qunar.com/train/timetable/T1402?date=2027-01-01",
+        "note": "国铁车次检索和运行图快照均有该车，高铁网标注元旦计划开行，去哪儿日历标注停运。保留计划时刻，实际开行待核。"
+      }
+    ],
+    "possible_through_trains": {
+      "service_date": "2026-12-31",
+      "included": false,
+      "note": "仅用于排查跨夜过境。站间为候选区间，未核定是否于元旦经过武汉境内，也未核定通过时刻和所走线路。",
+      "segments": [
+        {
+          "from": "襄阳东",
+          "to": "合肥南",
+          "codes": ["K906"]
+        },
+        {
+          "from": "麻城北",
+          "to": "西安东",
+          "codes": ["K905"]
+        }
+      ],
+      "other_route_leads": ["K952", "K954", "K956"],
+      "check_previous_day_departure_near_midnight": ["K914"]
+    }
+  }
+}

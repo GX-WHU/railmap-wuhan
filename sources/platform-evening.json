@@ -1,0 +1,72 @@
+[
+ {
+  "source": "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D54&stationTelecode=WCN&date=20270101&kind=arrival",
+  "platform": "1",
+  "queriedAt": "2026-12-26T14:55:26+00:00"
+ },
+ {
+  "source": "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D54&stationTelecode=WCN&date=20270101&kind=departure",
+  "platform": "1",
+  "queriedAt": "2026-12-26T14:55:27+00:00"
+ },
+ {
+  "source": "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D54&stationTelecode=WCN&date=20261226&kind=arrival",
+  "platform": "2",
+  "queriedAt": "2026-12-26T14:55:29+00:00"
+ },
+ {
+  "source": "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D54&stationTelecode=WCN&date=20261226&kind=departure",
+  "platform": "1",
+  "queriedAt": "2026-12-26T14:55:30+00:00"
+ },
+ {
+  "source": "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D76&stationTelecode=WCN&date=20261226&kind=arrival",
+  "platform": "1",
+  "queriedAt": "2026-12-26T14:55:31+00:00"
+ },
+ {
+  "source": "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=D76&stationTelecode=WCN&date=20261226&kind=departure",
+  "platform": "1",
+  "queriedAt": "2026-12-26T14:55:32+00:00"
+ },
+ {
+  "source": "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=V770&stationTelecode=WCN&date=20270101&kind=arrival",
+  "platform": "5",
+  "queriedAt": "2026-12-26T14:55:34+00:00"
+ },
+ {
+  "source": "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=V770&stationTelecode=WCN&date=20270101&kind=departure",
+  "platform": "3",
+  "queriedAt": "2026-12-26T14:55:35+00:00"
+ },
+ {
+  "source": "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=V770&stationTelecode=WCN&date=20261226&kind=arrival",
+  "platform": "3",
+  "queriedAt": "2026-12-26T14:55:37+00:00"
+ },
+ {
+  "source": "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=V770&stationTelecode=WCN&date=20261226&kind=departure",
+  "platform": "3",
+  "queriedAt": "2026-12-26T14:55:38+00:00"
+ },
+ {
+  "source": "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=Z230&stationTelecode=WCN&date=20270101&kind=arrival",
+  "platform": "5",
+  "queriedAt": "2026-12-26T14:55:39+00:00"
+ },
+ {
+  "source": "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=Z230&stationTelecode=WCN&date=20270101&kind=departure",
+  "platform": "5",
+  "queriedAt": "2026-12-26T14:55:41+00:00"
+ },
+ {
+  "source": "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=Z230&stationTelecode=WCN&date=20261226&kind=arrival",
+  "platform": "2",
+  "queriedAt": "2026-12-26T14:55:42+00:00"
+ },
+ {
+  "source": "https://rg-api.zenglingkun.cn/api/v2/getExit?trainNum=Z230&stationTelecode=WCN&date=20261226&kind=departure",
+  "platform": "2",
+  "queriedAt": "2026-12-26T14:55:43+00:00"
+ }
+]

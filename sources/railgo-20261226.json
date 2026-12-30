@@ -1,0 +1,1208 @@
+[
+  {
+    "train": "K5226",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K5226&date=20270101",
+    "times": [
+      [
+        "南湖东",
+        "08:10",
+        "08:14",
+        "K5223"
+      ],
+      [
+        "汉口",
+        "07:27",
+        "07:32",
+        "K5223"
+      ],
+      [
+        "武昌",
+        "07:51",
+        "07:57",
+        "K5223"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "K5250",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K5250&date=20270101",
+    "times": [
+      [
+        "普安",
+        "19:06",
+        "19:08",
+        "K5250"
+      ],
+      [
+        "山坡东",
+        "18:45",
+        "18:47",
+        "K5250"
+      ],
+      [
+        "纸坊东",
+        "18:59",
+        "19:01",
+        "K5250"
+      ],
+      [
+        "汤逊湖",
+        "19:14",
+        "19:16",
+        "K5250"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "K5252",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K5252&date=20270101",
+    "times": [
+      [
+        "南湖东",
+        "17:26",
+        "17:28",
+        "K5249"
+      ],
+      [
+        "庙山",
+        "17:40",
+        "17:42",
+        "K5249"
+      ],
+      [
+        "纸坊东",
+        "17:48",
+        "17:50",
+        "K5249"
+      ],
+      [
+        "山坡东",
+        "18:02",
+        "18:04",
+        "K5249"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "K5882",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K5882&date=20270101",
+    "times": [
+      [
+        "普安",
+        "11:35",
+        "11:37",
+        "K5882"
+      ],
+      [
+        "庙山",
+        "11:40",
+        "11:42",
+        "K5882"
+      ],
+      [
+        "南湖东",
+        "11:55",
+        "11:57",
+        "K5882"
+      ],
+      [
+        "山坡东",
+        "11:13",
+        "11:15",
+        "K5882"
+      ],
+      [
+        "纸坊东",
+        "11:27",
+        "11:29",
+        "K5882"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "K5884",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K5884&date=20270101",
+    "times": [
+      [
+        "南湖东",
+        "09:39",
+        "09:41",
+        "K5881"
+      ],
+      [
+        "庙山",
+        "09:53",
+        "09:55",
+        "K5881"
+      ],
+      [
+        "普安",
+        "09:59",
+        "10:01",
+        "K5881"
+      ],
+      [
+        "纸坊东",
+        "10:06",
+        "10:08",
+        "K5881"
+      ],
+      [
+        "山坡东",
+        "10:20",
+        "10:22",
+        "K5881"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "Y718",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=Y718&date=20270101",
+    "times": [
+      [
+        "汉口",
+        "19:13",
+        "19:19",
+        "Y719"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "D107",
+    "date": "2026-12-31",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=D107&date=20261231",
+    "times": [
+      [
+        "武昌",
+        "06:16",
+        "06:22",
+        "D106"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "D167",
+    "date": "2026-12-31",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=D167&date=20261231",
+    "times": [
+      [
+        "武昌",
+        "03:08",
+        "03:15",
+        "D167"
+      ]
+    ],
+    "service_date_listed": false
+  },
+  {
+    "train": "D224",
+    "date": "2026-12-31",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=D224&date=20261231",
+    "times": [
+      [
+        "武昌",
+        "06:22",
+        "06:28",
+        "D224"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "D332",
+    "date": "2026-12-31",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=D332&date=20261231",
+    "times": [
+      [
+        "武昌",
+        "06:54",
+        "07:01",
+        "D332"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "D336",
+    "date": "2026-12-31",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=D336&date=20261231",
+    "times": [
+      [
+        "武昌",
+        "02:51",
+        "02:57",
+        "D336"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "D347",
+    "date": "2026-12-31",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=D347&date=20261231",
+    "times": [
+      [
+        "武昌",
+        "06:34",
+        "06:40",
+        "D346"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "D378",
+    "date": "2026-12-31",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=D378&date=20261231",
+    "times": [
+      [
+        "武昌",
+        "04:50",
+        "04:57",
+        "D375"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "D52",
+    "date": "2026-12-31",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=D52&date=20261231",
+    "times": [
+      [
+        "武昌",
+        "07:15",
+        "07:21",
+        "D53"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "D73",
+    "date": "2026-12-31",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=D73&date=20261231",
+    "times": [
+      [
+        "武昌",
+        "01:26",
+        "01:32",
+        "D73"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "D74",
+    "date": "2026-12-31",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=D74&date=20261231",
+    "times": [
+      [
+        "武昌",
+        "00:41",
+        "00:49",
+        "D74"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "D80",
+    "date": "2026-12-31",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=D80&date=20261231",
+    "times": [
+      [
+        "武昌",
+        "02:45",
+        "02:51",
+        "D80"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "D9",
+    "date": "2026-12-31",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=D9&date=20261231",
+    "times": [
+      [
+        "汉口",
+        "04:23",
+        "04:29",
+        "D9"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "N145",
+    "date": "2026-12-31",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=N145&date=20261231",
+    "times": [
+      [
+        "武昌",
+        "00:50",
+        "00:56",
+        "N145"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "N52",
+    "date": "2026-12-31",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=N52&date=20261231",
+    "times": [
+      [
+        "武昌",
+        "03:49",
+        "04:06",
+        "N53"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "V107",
+    "date": "2026-12-31",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=V107&date=20261231",
+    "times": [
+      [
+        "武昌",
+        "00:14",
+        "00:20",
+        "V107"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "V1258",
+    "date": "2026-12-31",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=V1258&date=20261231",
+    "times": [
+      [
+        "武昌",
+        "04:38",
+        "05:09",
+        "V1255"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "V184",
+    "date": "2026-12-31",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=V184&date=20261231",
+    "times": [
+      [
+        "武昌",
+        "00:02",
+        "00:26",
+        "V181"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "V530",
+    "date": "2026-12-31",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=V530&date=20261231",
+    "times": [
+      [
+        "武昌",
+        "10:39",
+        "11:01",
+        "V531"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "V600",
+    "date": "2026-12-31",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=V600&date=20261231",
+    "times": [
+      [
+        "武昌",
+        "03:29",
+        "03:52",
+        "V600"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "V768",
+    "date": "2026-12-31",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=V768&date=20261231",
+    "times": [
+      [
+        "武昌",
+        "05:15",
+        "05:39",
+        "V769"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "Z132",
+    "date": "2026-12-31",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=Z132&date=20261231",
+    "times": [
+      [
+        "武昌",
+        "01:20",
+        "01:26",
+        "Z133"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "Z232",
+    "date": "2026-12-31",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=Z232&date=20261231",
+    "times": [
+      [
+        "武昌",
+        "05:57",
+        "06:21",
+        "Z229"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "Z390",
+    "date": "2026-12-31",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=Z390&date=20261231",
+    "times": [
+      [
+        "武昌",
+        "09:53",
+        "10:18",
+        "Z391"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "Z5",
+    "date": "2026-12-31",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=Z5&date=20261231",
+    "times": [
+      [
+        "武昌",
+        "02:50",
+        "02:56",
+        "Z5"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "Z87",
+    "date": "2026-12-31",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=Z87&date=20261231",
+    "times": [
+      [
+        "武昌",
+        "02:56",
+        "03:03",
+        "Z87"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "Z88",
+    "date": "2026-12-31",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=Z88&date=20261231",
+    "times": [
+      [
+        "武昌",
+        "00:53",
+        "01:01",
+        "Z88"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "Z97",
+    "date": "2026-12-31",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=Z97&date=20261231",
+    "times": [
+      [
+        "武昌",
+        "03:02",
+        "03:09",
+        "Z97"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "C258",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=C258&date=20270101",
+    "times": [
+      [
+        "汉口",
+        "19:08",
+        "19:12",
+        "C258"
+      ]
+    ],
+    "service_date_listed": false
+  },
+  {
+    "train": "C262",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=C262&date=20270101",
+    "times": [
+      [
+        "汉口",
+        "20:31",
+        "20:35",
+        "C262"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "C298",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=C298&date=20270101",
+    "times": [
+      [
+        "汉口",
+        "21:12",
+        "21:16",
+        "C298"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "D105",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=D105&date=20270101",
+    "times": [
+      [
+        "武昌",
+        "20:39",
+        "20:49",
+        "D105"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "D223",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=D223&date=20270101",
+    "times": [
+      [
+        "武昌",
+        "19:31",
+        "19:37",
+        "D223"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "D331",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=D331&date=20270101",
+    "times": [
+      [
+        "武昌",
+        "21:59",
+        "22:08",
+        "D331"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "D345",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=D345&date=20270101",
+    "times": [
+      [
+        "武昌",
+        "21:40",
+        "21:50",
+        "D345"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "G410",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=G410&date=20270101",
+    "times": [
+      [
+        "汉口",
+        "19:02",
+        "19:21",
+        "G411"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "G412",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=G412&date=20270101",
+    "times": [
+      [
+        "汉口",
+        "10:35",
+        "10:55",
+        "G412"
+      ],
+      [
+        "武汉",
+        "11:18",
+        "11:21",
+        "G409"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "K3286",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K3286&date=20270101",
+    "times": [
+      [
+        "武汉",
+        "10:54",
+        "11:00",
+        "K3287"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "K368",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K368&date=20270101",
+    "times": [
+      [
+        "汉口",
+        "19:28",
+        "19:53",
+        "K368"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "K5224",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K5224&date=20270101",
+    "times": [
+      [
+        "南湖东",
+        "09:23",
+        "09:25",
+        "K5224"
+      ],
+      [
+        "武昌",
+        "09:38",
+        "09:44",
+        "K5224"
+      ],
+      [
+        "汉口",
+        "10:03",
+        "10:13",
+        "K5225"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "K5228",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K5228&date=20270101",
+    "times": [
+      [
+        "天河机场",
+        "11:45",
+        "11:51",
+        "K5228"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "K5229",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K5229&date=20270101",
+    "times": [
+      [
+        "天河机场",
+        "12:32",
+        "12:42",
+        "K5229"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "K5230",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K5230&date=20270101",
+    "times": [
+      [
+        "天河机场",
+        "14:19",
+        "14:26",
+        "K5230"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "K5231",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K5231&date=20270101",
+    "times": [
+      [
+        "天河机场",
+        "15:23",
+        "15:29",
+        "K5231"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "K5232",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K5232&date=20270101",
+    "times": [
+      [
+        "天河机场",
+        "16:54",
+        "16:59",
+        "K5232"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "K5233",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K5233&date=20270101",
+    "times": [
+      [
+        "天河机场",
+        "17:55",
+        "17:57",
+        "K5233"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "K5234",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K5234&date=20270101",
+    "times": [
+      [
+        "天河机场",
+        "19:12",
+        "19:14",
+        "K5234"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "K5248",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K5248&date=20270101",
+    "times": [
+      [
+        "南湖东",
+        "12:31",
+        "12:33",
+        "K5245"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "K5278",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K5278&date=20270101",
+    "times": [
+      [
+        "天河机场",
+        "11:26",
+        "11:28",
+        "K5279"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "K5280",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K5280&date=20270101",
+    "times": [
+      [
+        "天河机场",
+        "17:31",
+        "17:42",
+        "K5280"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "K5294",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K5294&date=20270101",
+    "times": [
+      [
+        "南湖东",
+        "19:12",
+        "19:14",
+        "K5294"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "K5886",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K5886&date=20270101",
+    "times": [
+      [
+        "南湖东",
+        "11:21",
+        "11:24",
+        "K5886"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "K5888",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K5888&date=20270101",
+    "times": [
+      [
+        "武汉",
+        "07:29",
+        "07:45",
+        "K5885"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "K5896",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K5896&date=20270101",
+    "times": [
+      [
+        "武汉",
+        "12:35",
+        "12:41",
+        "K5893"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "K620",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K620&date=20270101",
+    "times": [
+      [
+        "汉口",
+        "15:22",
+        "15:29",
+        "K620"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "K958",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=K958&date=20270101",
+    "times": [
+      [
+        "汉口",
+        "23:31",
+        "23:49",
+        "K955"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "T6793",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=T6793&date=20270101",
+    "times": [
+      [
+        "天河机场",
+        "10:20",
+        "10:27",
+        "T6793"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "T6794",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=T6794&date=20270101",
+    "times": [
+      [
+        "天河机场",
+        "13:35",
+        "13:37",
+        "T6794"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "T6795",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=T6795&date=20270101",
+    "times": [
+      [
+        "天河机场",
+        "14:23",
+        "14:25",
+        "T6795"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "T6796",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=T6796&date=20270101",
+    "times": [
+      [
+        "天河机场",
+        "19:51",
+        "19:53",
+        "T6796"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "T6799",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=T6799&date=20270101",
+    "times": [
+      [
+        "天河机场",
+        "20:38",
+        "20:40",
+        "T6799"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "T6819",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=T6819&date=20270101",
+    "times": [
+      [
+        "天河机场",
+        "12:56",
+        "13:03",
+        "T6819"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "T6820",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=T6820&date=20270101",
+    "times": [
+      [
+        "天河机场",
+        "11:16",
+        "11:25",
+        "T6820"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "T6823",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=T6823&date=20270101",
+    "times": [
+      [
+        "天河机场",
+        "19:21",
+        "19:34",
+        "T6823"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "T6824",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=T6824&date=20270101",
+    "times": [
+      [
+        "天河机场",
+        "17:06",
+        "17:22",
+        "T6824"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "T6842",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=T6842&date=20270101",
+    "times": [
+      [
+        "天河机场",
+        "15:05",
+        "15:07",
+        "T6842"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "T6843",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=T6843&date=20270101",
+    "times": [
+      [
+        "天河机场",
+        "15:48",
+        "15:50",
+        "T6843"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "T6844",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=T6844&date=20270101",
+    "times": [
+      [
+        "天河机场",
+        "20:49",
+        "20:58",
+        "T6844"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "T6845",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=T6845&date=20270101",
+    "times": [
+      [
+        "天河机场",
+        "21:42",
+        "21:44",
+        "T6845"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "T6846",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=T6846&date=20270101",
+    "times": [
+      [
+        "天河机场",
+        "13:11",
+        "13:13",
+        "T6846"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "T6851",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=T6851&date=20270101",
+    "times": [
+      [
+        "天河机场",
+        "13:53",
+        "13:55",
+        "T6851"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "T6852",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=T6852&date=20270101",
+    "times": [
+      [
+        "天河机场",
+        "20:33",
+        "20:35",
+        "T6852"
+      ]
+    ],
+    "service_date_listed": true
+  },
+  {
+    "train": "T6853",
+    "date": "2027-01-01",
+    "url": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=T6853&date=20270101",
+    "times": [
+      [
+        "天河机场",
+        "21:19",
+        "21:21",
+        "T6853"
+      ]
+    ],
+    "service_date_listed": true
+  }
+]

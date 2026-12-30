@@ -1,0 +1,138 @@
+[
+  {
+    "train": "Y713",
+    "date": "2027-01-01",
+    "source": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=Y713&date=20270101",
+    "confirmedInCalendar": true,
+    "stops": [
+      {
+        "station": "武昌",
+        "trainCode": "Y713",
+        "arrive": "09:09",
+        "depart": "09:09"
+      },
+      {
+        "station": "武汉东",
+        "trainCode": "Y712",
+        "arrive": "09:33",
+        "depart": "09:39"
+      },
+      {
+        "station": "汉口",
+        "trainCode": "Y713",
+        "arrive": "10:27",
+        "depart": "10:33"
+      },
+      {
+        "station": "武  昌",
+        "trainCode": "Y713",
+        "arrive": "10:57",
+        "depart": "10:57"
+      }
+    ]
+  },
+  {
+    "train": "Y720",
+    "date": "2027-01-01",
+    "source": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=Y720&date=20270101",
+    "confirmedInCalendar": true,
+    "stops": [
+      {
+        "station": "武汉东",
+        "trainCode": "Y720",
+        "arrive": "15:39",
+        "depart": "15:39"
+      },
+      {
+        "station": "武昌",
+        "trainCode": "Y720",
+        "arrive": "16:02",
+        "depart": "16:08"
+      },
+      {
+        "station": "汉口",
+        "trainCode": "Y720",
+        "arrive": "16:29",
+        "depart": "16:35"
+      },
+      {
+        "station": "武汉  东",
+        "trainCode": "Y717",
+        "arrive": "17:23",
+        "depart": "17:23"
+      }
+    ]
+  },
+  {
+    "train": "Y718",
+    "date": "2027-01-01",
+    "source": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=Y718&date=20270101",
+    "confirmedInCalendar": true,
+    "stops": [
+      {
+        "station": "武汉东",
+        "trainCode": "Y718",
+        "arrive": "18:19",
+        "depart": "18:19"
+      },
+      {
+        "station": "汉口",
+        "trainCode": "Y719",
+        "arrive": "19:13",
+        "depart": "19:19"
+      },
+      {
+        "station": "武昌",
+        "trainCode": "Y719",
+        "arrive": "19:37",
+        "depart": "19:43"
+      },
+      {
+        "station": "武汉  东",
+        "trainCode": "Y719",
+        "arrive": "20:08",
+        "depart": "20:08"
+      }
+    ]
+  },
+  {
+    "train": "Y711",
+    "date": "2027-01-01",
+    "source": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=Y711&date=20270101",
+    "confirmedInCalendar": true,
+    "stops": [
+      {
+        "station": "武昌",
+        "trainCode": "Y711",
+        "arrive": "11:37",
+        "depart": "11:37"
+      },
+      {
+        "station": "武汉东",
+        "trainCode": "Y711",
+        "arrive": "12:03",
+        "depart": "12:03"
+      }
+    ]
+  },
+  {
+    "train": "Y716",
+    "date": "2027-01-01",
+    "source": "https://rg-api.zenglingkun.cn/api/v2/getTrainMain?trainNum=Y716&date=20270101",
+    "confirmedInCalendar": true,
+    "stops": [
+      {
+        "station": "武汉东",
+        "trainCode": "Y716",
+        "arrive": "21:05",
+        "depart": "21:05"
+      },
+      {
+        "station": "武昌",
+        "trainCode": "Y716",
+        "arrive": "21:29",
+        "depart": "21:29"
+      }
+    ]
+  }
+]

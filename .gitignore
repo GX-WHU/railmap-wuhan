@@ -1,0 +1,42 @@
+# Local browser profile, replay history, exports and build intermediates
+.cache/
+.railmap-local/
+.railmap-tmp/
+导出/
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+*.part
+*.crdownload
+
+# Local tooling and private configuration
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Distribute standalone builds as GitHub Release assets
+/dist/
+/*.zip
+/*.zip.sha256
+# Retain the offline datasets
+!open-data/**/gtfs.zip
+!sources/osm-rail-*.zip

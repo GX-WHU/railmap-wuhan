@@ -1,0 +1,126 @@
+/* Multi-station schedule and station-area maps share the main playback clock. */
+#multi,#tours{padding:0 11px;font-size:14px}
+#multi{color:var(--mint);background:#14342f;border:1px solid #26524d}
+#multi:hover{background:#1a4944}
+#tours i{color:#f996bb}
+#boardsPage{flex-direction:column;padding:0 20px;min-width:0;background:#0a1421}
+.multiBar,.boardTop,.bFoot,.multiCredit,.presets,.pickBottom,.pickList label{display:flex;align-items:center}
+.multiBar{gap:12px;min-height:65px;flex:none}
+.multiBar h2{font-size:19px;letter-spacing:1px;margin-right:4px}
+.multiBar button,.presets button{height:34px;background:#17263a;border:1px solid #293c53;padding:0 13px;font-size:13px;color:#c0d3e6}
+#editBoards{background:var(--mint);color:#082922;font-weight:600;border-color:transparent}
+#editBoards:hover{background:#79f4d9}
+#boardCount{font:600 13px/20px var(--mono);padding:0 6px;border-radius:6px;background:#0976612b}
+#boardFilters{display:flex;background:#111e2f;padding:3px;gap:1px;border-radius:9px;margin-left:auto;border:1px solid #25384b}
+#boardFilters button{height:27px;background:none;border:0;border-radius:6px;min-width:56px}
+#boardFilters button[aria-pressed=true]{background:#2a4059;color:#fff}
+#boardMaps[aria-pressed=true],#boardsNow:hover,.presets button:hover,#boardFilters button:hover{color:var(--mint);background:#153337}
+#boardGrid{flex:1;min-height:0;min-width:0;display:grid;grid-template-columns:repeat(var(--cols,4),minmax(0,1fr));grid-auto-rows:var(--cardH,400px);gap:12px;align-content:start;overflow:auto;position:relative;overflow-anchor:none}
+.stationBoard{min-width:0;background:#101e2e;border:1px solid #283b51;border-radius:13px;display:flex;flex-direction:column;overflow:hidden}
+.boardTop{flex:none;padding:0 11px 0 15px;gap:10px;height:53px;background:linear-gradient(110deg,#192e44,#132236)}
+.openStation{font-weight:600;font-size:19px;letter-spacing:1px}
+.openStation:hover{color:var(--mint);background:none}
+.openStation i svg{height:15px;width:15px;color:#88a4c0}
+.dwells{margin-left:auto;display:inline-flex;align-items:center;border-radius:6px;background:#243448;color:#94a9be;font-size:12px;padding:3px 9px}
+.dwells.occupied{color:#ffd18a;background:#4c3827}
+.bLocate{width:29px;height:29px;color:#849db6}
+.bLocate.manual{color:var(--mint);background:#1c4a45}
+.bLocate i svg{width:16px;height:16px}
+.bMap{position:relative;flex:none;height:var(--mapH);background:#f8f9f6;cursor:pointer}
+.bMap canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.noMaps .bMap,.noMaps .multiCredit a{display:none}
+.bFaces{display:contents}
+.bYardGrid canvas,.movingYards .bFaces{display:none}
+#boardsPage.movingYards .bYardGrid{display:block;position:relative;flex:none;height:var(--stageH);width:100%;padding:0;overflow:hidden}
+.movingYards .bYardGrid canvas{display:block;position:absolute;inset:0;width:100%;height:100%}
+#boardsPage #boardCells[aria-pressed=true]{color:var(--mint);background:var(--light);border-color:var(--line)}
+#boardsPage.yardMode .multiCredit span{max-width:100%}
+.multiRow{width:100%;display:grid;grid-template-columns:19% 31% 17% minmax(0,1fr);align-items:center;gap:0;padding:0 13px 0 16px;text-align:left}
+.multiRow>*{justify-self:start;min-width:0;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.bCols{height:33px;color:#90a8c2;background:#16273b;font-size:12px;flex:none}
+.bScroll{flex:1;overflow:auto;min-height:0;overflow-anchor:none;scrollbar-width:thin;scrollbar-color:#34485d transparent}
+.bScroll>div{position:relative}
+.bScroll .empty{font-size:13px;padding:16px 5px}
+button.multiRow{position:absolute;left:0;height:38px;border-radius:0;border-bottom:1px solid #213145;font-size:13px}
+button.multiRow time,button.multiRow b{font:500 15px var(--mono);font-variant-numeric:tabular-nums}
+button.multiRow time{color:#dae6f2}
+button.multiRow b{font-weight:600}
+button.multiRow .wideCode{font-size:12px}
+button.multiRow .tag{padding:2px 6px}
+button.multiRow.upcoming{background:#133936;box-shadow:inset 3px 0 var(--mint)}
+button.multiRow.upcoming time{color:var(--mint)}
+button.multiRow.elapsed:not(:hover){opacity:.54}
+button.multiRow:hover{background:#243c54}
+.bFoot{height:34px;flex:none;justify-content:space-between;font-size:12px;padding:0 15px;border-top:1px solid #28394c;color:#9eb4c8}
+.bFoot span+span{color:#bfd4e5}
+.multiCredit{height:28px;flex:none;justify-content:space-between;color:#859db6;font-size:11px}
+.multiCredit a{color:#92afc7;text-decoration:none}
+.pickList{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.pickList label{padding:9px 10px;gap:8px;border:1px solid var(--line);background:#17273a;border-radius:7px;cursor:pointer;font-size:14px}
+.pickList input{width:15px;height:15px;accent-color:var(--mint);cursor:pointer}
+.pickList small{margin-left:auto}
+.pickList label:has(:checked){background:#133833;border-color:#327062;color:var(--mint)}
+.presets{gap:7px;flex-wrap:wrap}
+.presets button{font-size:12px;height:30px;padding:0 10px}
+.pickBottom{margin-top:20px;justify-content:space-between;color:#acc1d6}
+.pickBottom .filled{padding:10px 18px}
+#tourList button{width:100%;display:grid;grid-template-columns:minmax(90px,1fr) auto 1fr 18px;gap:5px 10px;justify-items:start;padding:11px 14px;margin:6px 0;background:#192c41;border:1px solid #263f58;text-align:left}
+#tourList button:hover{border-color:#4b8e8b;background:#1a3647}
+#tourList .tourNumber{color:#ffafca;font:600 17px var(--mono)}
+#tourList b{font-size:12px;font-weight:500;color:var(--mint)}
+#tourList time{font:14px var(--mono);justify-self:end;color:#d6e7f3}
+#tourList i{grid-area:1/4/3/5;color:#8ba3bc}
+#tourList .tourStops{grid-area:2/1/3/4;color:#a7bbd1;font-size:13px}
+@media(max-width:460px){
+ #tourList button{padding:10px 8px;grid-template-columns:1fr auto 1fr;gap:6px}
+ #tourList .tourNumber,#tourList time{font-size:13px}
+ #tourList .tourStops,#tourList b{font-size:11px}
+ #tourList i{display:none}
+}
+@media(max-width:1220px){
+  .topbar{gap:14px}.headtools{gap:4px}.headtools #stats,#multi,#tours{margin-right:0;padding:0 9px}
+  .date{padding-left:12px;gap:6px}.date b{display:none}
+}
+@media(max-width:1080px){.date{display:none}}
+@media(max-width:1040px){#boardCells span,#boardsNow span{display:none}.multiBar button{padding:0 9px}}
+@media(max-width:880px){#boardMaps span,#boardYards span{display:none}}
+@media(max-width:950px){
+  #boardsPage{padding:0 12px}.multiBar{gap:7px;min-height:57px}
+  .multiBar button{padding:0 10px}.multiBar h2{font-size:17px}
+  .headtools #stats span,#tours span{display:none}
+  #tours{padding:0 4px}
+}
+@media(max-width:760px){
+  .multiBar h2,#boardsNow span,#boardMaps span{display:none}
+  .multiBar{gap:5px;min-height:51px}.multiBar button{padding:0 7px;height:32px;gap:4px;font-size:12px}
+  #boardFilters button{min-width:37px;height:24px;padding:0 5px}
+  #boardsPage{padding:0 8px}
+  #multi{font-size:12px;padding:0 7px;gap:4px;height:33px}
+  #multi i{display:none}
+  .headtools{gap:1px}.headtools #stats,#tours{padding:0 4px}
+  .multiCredit{font-size:10px;height:24px}.boardTop{height:45px}.openStation{font-size:17px}
+  .bFoot{height:29px}.bCols{height:29px}
+}
+@media(max-width:560px){
+  .brand div{display:none}.topbar{gap:7px}.pickList{grid-template-columns:repeat(2,1fr)}
+  .pickList label{font-size:13px}.pickList small{font-size:11px}
+  .multiCredit span{max-width:46%;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+}
+@media(max-width:380px){
+  .headtools button,.headtools #stats{min-width:26px}
+  .topbar{padding:0 6px;gap:4px}
+  #editBoards>i{display:none}
+  #boardCount{padding:0 4px}
+  #boardsPage{padding:0 5px}
+  .pickList label{padding:8px 6px;gap:5px}
+}
+@media(max-width:430px){
+  #boardsPage .multiBar{gap:3px}
+  #boardsPage .multiBar>button:not(#editBoards){width:30px;padding:0}
+  #boardsPage .multiBar>button svg{width:16px}
+}
+@media(max-width:355px){
+  #boardsPage .multiBar>button:not(#editBoards){width:27px}
+  #boardFilters button{min-width:34px;padding:0 3px}
+}
+@media(max-height:540px){.multiBar{min-height:43px}.multiCredit{height:19px}}

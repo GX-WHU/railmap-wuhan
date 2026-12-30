@@ -1,0 +1,138 @@
+:root{--yard-similar:#ffbb72;--yard-ref:#45cfba;--yard-text:#092032}
+:root[data-theme=light]{--yard-similar:#995217;--yard-ref:#006e69;--yard-text:#fff}
+#yardPage{min-width:0;flex-direction:column;padding:0 20px;background:var(--bg)}
+.yardTools,.yardHead,.yardFoot,.yardActions,.yardRange,.yardKey,.yardKey span,.yardFilter,.rosterTools,.yardDetail{display:flex;align-items:center}
+.yardTools{gap:14px;min-height:64px;flex-shrink:0}
+.yardTools button,.yardActions button,.rosterTools button{padding:7px 12px;font-size:13px;border:1px solid var(--line);background:var(--panel)}
+#yardStation{font:600 19px "Microsoft YaHei UI",sans-serif;border:none;cursor:pointer;padding:4px 8px;background:var(--bg);color:var(--ink)}
+#yardCount{font-size:13px;color:var(--mint);font-weight:600}
+#yardView{color:var(--mint)}
+@media(min-width:701px){#yardView{display:none}}
+@media(max-width:700px){#yardChart{scrollbar-gutter:auto}.yardTools{flex-wrap:wrap;padding:6px 0}.yardRange{order:3;margin:0}.yardFilter{order:4;margin-left:auto}#yardInfo{order:5}#yardList{margin-left:auto}}
+@media(max-width:385px){#yardCount{font-size:11px}.yardTools #yardStation{width:98px;padding:3px;font-size:14px}.yardTools #yardView,.yardTools #yardList{padding:5px 4px}}
+.yardRange{margin-left:auto;background:var(--light);padding:3px;border-radius:6px}
+.yardRange button{border:none;background:transparent;color:var(--soft);padding:6px 14px;border-radius:4px}
+.yardRange button[aria-pressed=true],.rosterTools button[aria-pressed=true]{color:var(--ink);background:var(--panel);box-shadow:0 1px 3px #192c4312}
+.yardFilter{gap:6px;cursor:pointer;font-size:13px}.yardFilter input{accent-color:var(--mint);width:15px;height:15px}
+.yardFrame{min-height:0;flex:1;display:flex;flex-direction:column;border-radius:9px;overflow:hidden;border:1px solid var(--line);background:var(--panel)}
+.yardHead,.yardKey,.yardFoot{color:var(--soft);font-size:12px;gap:14px;flex:none;min-height:42px;padding:0 15px}
+.yardHead strong{font-size:15px;color:var(--ink)}
+.yardHead{flex-wrap:wrap;row-gap:3px}
+#yardCoverage{white-space:nowrap}
+#yardCoverage,.yardFoot a,#yardToMap{margin-left:auto}
+#yardChart{flex:1;min-height:0;position:relative;overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable}
+#yardCanvas{display:block}
+#yardLine{position:absolute;top:0;width:1.5px;background:#dc563f;pointer-events:none}
+#yardLine time{position:absolute;top:7px;left:-22px;font:600 12px/21px var(--mono);color:white;text-align:center;width:46px;background:#c7442d;border-radius:4px}
+#yardLine.nearEnd time{left:-45px}
+.yardKey{border-top:1px solid var(--line)}
+.yardKey span{gap:6px}
+.yardKey span[class]:before{content:"";width:19px;height:11px;border-radius:2px}
+.yardKey .reference:before{background:var(--yard-ref)}
+.yardKey .similar:before{background:var(--yard-similar)}
+.yardKey .model:before{border:1px dashed #3b6ba1;background:#dbe9f9}
+:root[data-theme=dark] .yardKey .model:before{border-color:#87b5ed;background:#233e61}
+.yardKey .extension:before{background:repeating-linear-gradient(135deg,#789bab 0 2px,#dae8ef 2px 5px)}
+#yardToMap{padding:4px 5px;color:var(--mint)}#yardToMap svg{width:14px}
+.yardFoot{min-height:32px;padding:0;line-height:1.5;font-size:12px}
+.yardFoot a{white-space:nowrap;text-decoration:none}
+#yardIssue{color:#b77014}
+.yardDetail{justify-content:space-between;margin-bottom:10px}.yardDetail strong{color:var(--mint);font-size:17px}
+.yardDetail .similar,#roster .similar{color:var(--yard-similar)}
+.yardActions,.rosterTools{gap:12px}.yardActions button.filled{background:var(--mint)}
+.rosterTools input{flex:1;border:1px solid var(--line);padding:7px 10px;border-radius:7px;background:var(--bg);min-width:0}
+#roster{height:55dvh;overflow:auto;margin-top:15px}
+#roster button{height:40px;width:100%;display:grid;grid-template-columns:1fr 1.3fr 1fr 40px;gap:3px;font-size:13px;border-bottom:1px solid var(--line);border-radius:0;text-align:left}
+#roster b,#roster time{font:500 14px var(--mono)}
+.bYardGrid{display:none}
+.bYard,.bLocate{width:24px;height:27px;color:var(--soft)}.bYard svg{width:16px}
+.yardMode .bYardGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:var(--bg);padding:10px;border-radius:0}
+.bYardGrid span{display:flex;align-items:center;gap:5px;padding:0 4px;letter-spacing:-.2px;overflow:hidden;font:600 12px var(--mono);height:24px;background:var(--panel);border:1px solid var(--line);border-radius:3px}
+.bYardGrid b{color:var(--soft);font-size:11px;width:17px;font-weight:500}
+.bYardGrid .reference,.bYardGrid .dated{background:var(--yard-ref);color:var(--yard-text);border-color:var(--yard-ref)}
+.bYardGrid .similar{background:var(--yard-similar);color:var(--yard-text);border-color:var(--yard-similar)}
+.bYardGrid .model{background:#dbe9f9;color:#194571;border:1px dashed #3b6ba1}
+.bYardGrid .reference b,.bYardGrid .dated b,.bYardGrid .similar b,.bYardGrid .model b{color:inherit}
+.bYardGrid small{grid-column:1/-1;font-size:11px;margin-top:3px}
+.bYardGrid .estimated{background-image:repeating-linear-gradient(135deg,transparent 0 4px,#8ba4bb47 4px 6px)}
+.yardMode .bYardGrid{grid-template-rows:repeat(7,24px) 24px;align-content:start}
+.yardMode .bYardGrid small{grid-row:8}
+#hankouList,#seeBypass{color:var(--blue);font-size:12px;justify-content:flex-start;min-height:28px;margin:0 18px 6px;padding:0 7px}
+#seeBypass{margin:6px 18px 0}
+#triplist .triprow.local .name{padding-bottom:13px;gap:4px}
+#triplist .platformTag{font:11px "Microsoft YaHei UI",sans-serif;color:var(--mint);position:absolute;bottom:1px;left:38px}
+#triplist .platformTag:hover{text-decoration:underline}
+#boardYards[aria-pressed=true]{color:var(--mint);background:var(--light)}
+button.multiRow b{color:var(--number)}
+#multi,#platforms{background:none;border:none;font-size:14px;padding:0 9px;color:var(--ink);font-weight:500}
+#multi:hover,#platforms:hover{background:var(--light);color:var(--mint)}
+#stationYard{margin-left:auto;margin-right:12px}
+#legend b,#types em{background:var(--color)}
+.legend .stationLegend{padding-left:10px;border-left:1px solid #b0bfcb86}
+.hasCall,.noCall{width:10px;height:10px;box-sizing:border-box}
+.hasCall{border-radius:50%;background:#056a91;box-shadow:0 0 0 1px #fff}
+.noCall{background:var(--panel);border:1.8px solid #8296a7}
+@media(max-width:1320px){.topbar{gap:12px;padding:0 15px}.searchbox{width:clamp(164px,17vw,265px)}.date{font-size:14px}.date b{display:none}.headtools{gap:3px}.headtools #stats span{display:none}.headtools #stats{padding:0 7px;margin-right:0}}
+@media(max-width:1120px){.date{display:none}#tours span{display:none}.searchbox{flex:1;max-width:310px}.headtools button{min-width:32px}}
+@media(max-width:950px){.topbar{padding:0 10px;gap:10px}#multi,#platforms{padding:0 6px;font-size:13px}.headtools{gap:0}.brand h1{font-size:17px}.yardTools{gap:7px}.yardRange button{padding:6px 9px}.yardHead{gap:6px}.yardHead strong{font-size:14px}#yardMeta{display:none}#yardInfo span{display:none}#yardPage{padding:0 9px}}
+@media(max-width:800px){#platforms i,#multi i,#boardYards span{display:none}.headtools button{min-width:27px;padding:0 5px}.headtools #full{display:none}.headtools #stats{padding:0 4px}.brand h1{font-size:15px}.yardTools{min-height:53px}.yardTools button:not([data-hours]){padding:6px}.yardTools button svg{width:16px}#yardStation{font-size:16px}.yardKey{gap:8px;padding:0 9px}.yardFoot{font-size:11px}.yardHead{padding:0 10px}.yardFilter{font-size:12px}}
+@media(max-width:670px){.brand div{display:none}.yardTools{padding:6px 0;gap:5px 10px;flex-wrap:wrap}#yardList{margin-left:auto}.yardRange{order:3;margin:0}.yardFilter{order:4;margin-left:auto}#yardInfo{order:5}.yardTools button{font-size:12px}.yardHead{min-height:35px;padding-block:4px}.yardHead strong{font-size:12px}#yardCoverage{font-size:10px}.yardFoot{font-size:10px;line-height:1.35}.yardKey{font-size:10px;flex-wrap:wrap;padding:6px;gap:5px 10px}.yardKey span{gap:3px}#yardToMap i{display:none}#yardIssue:empty{display:none}#yardPage{padding:0 5px}.yardKey span[class]:before{width:12px;height:8px}.topbar{gap:4px}.headtools #tours{padding:0 4px}.searchbox{min-width:0}}
+@media(max-width:490px){.topbar{padding:0 6px}.brand img{width:27px;height:27px}.headtools button{min-width:24px;padding:0 3px}.headtools i svg{width:17px;height:17px}#multi,#platforms{font-size:12px;padding:0 4px}.multiBar{gap:3px}#boardCount{display:none}.multiBar button{padding:0 6px}.legend .stationLegend{padding-left:4px}.geoview .legend{max-width:calc(100% - 60px)}#roster button,#roster b,#roster time{font-size:11px}.yardTools{gap:4px}.yardHead strong{letter-spacing:-.5px}#yardStation{width:113px}#yardToMap{padding:2px}#yardChart{scrollbar-gutter:auto}}
+@media(max-width:385px){#platforms span,#multi span{display:none}#platforms i,#multi i{display:flex}#editBoards>i{display:none}.headtools #multi,.headtools #platforms{min-width:28px}.multiBar button{padding:0 5px}.yardTools #yardList i{display:none}.yardHead{flex-wrap:wrap}.yardKey{font-size:10px}.yardFoot a{font-size:9px}}
+
+#yardMotion{position:absolute;top:0;left:0;pointer-events:none}
+#yardLine{left:0}
+#yardNext{padding:4px 8px;color:var(--mint);background:var(--light);font-size:12px;gap:4px}
+#yardNext svg{width:12px;height:12px;fill:currentColor}
+#yardNext:disabled{opacity:.5;cursor:default}
+#yardFull[aria-pressed=true]{color:var(--mint);background:var(--light)}
+@media(max-width:1100px){#yardMeta{display:none}.yardTools{gap:7px}.yardTools button:not([data-hours]){padding:6px 7px}.yardRange button{padding:6px 9px}}
+@media(max-width:910px){.yardTools{flex-wrap:wrap;padding:5px 0}.yardTools button{font-size:12px}}
+@media(max-width:700px){#yardFull{display:none}#yardNext{font-size:11px;padding:3px 5px}#yardNext i{display:none}}
+@media(max-width:400px){.yardHead{padding:0 5px;gap:3px}.yardHead strong{font-size:11px}#yardCoverage{font-size:9px}}
+
+/* Keep the running date accessible on all three screens. */
+.topbar .date{position:relative;display:flex;flex:none;align-items:center;gap:7px;cursor:pointer;padding:6px 10px;border:1px solid var(--line);border-radius:8px}
+.topbar .date:hover{background:var(--light)}
+.date:focus-within{outline:2px solid var(--mint);outline-offset:2px}
+.date select{position:absolute;inset:0;width:100%;height:100%;cursor:pointer;opacity:0}
+.date i:last-of-type svg{width:14px;height:14px}
+#shortDay{display:none}
+@media(max-width:1150px){.topbar .date{gap:4px;padding:4px 6px;font-size:13px}.topbar .date i:first-child{display:none}.brand h1{font-size:16px}}
+@media(max-width:940px){.brand div{display:none}.topbar .date{margin-right:2px}.topbar .searchbox{min-width:0}}
+@media(max-width:765px){.topbar .date{font-size:12px;padding:3px 5px}.date #day{display:none}#shortDay{display:block}.topbar{gap:6px}}
+@media(max-width:565px){.topbar .brand{display:none}.topbar #multi span,.topbar #platforms span{display:none}.topbar #multi i,.topbar #platforms i{display:flex}.topbar #multi,.topbar #platforms{padding:0 5px}}
+@media(max-width:390px){.topbar .date{padding:2px 4px;gap:2px}.topbar{gap:3px}.topbar .searchbox input{min-width:0;width:100%}}
+
+:root{--pass-ink:#d7adff;--pass-bg:#332945}
+:root[data-theme=light]{--pass-ink:#704299;--pass-bg:#f2ebfa}
+#yardPasses{background:var(--pass-bg);color:var(--pass-ink);font-size:12px;font-weight:600;padding:4px 9px;white-space:nowrap}
+#yardPasses:hover{box-shadow:inset 0 0 0 1px currentColor}
+.yardKey .passKey:before{background:var(--pass-ink);clip-path:polygon(25% 0,85% 50%,25% 100%)}
+.yardDetail.passDetail{flex-wrap:wrap;gap:6px}
+.yardDetail.passDetail strong,#roster.passRows small,#passNext,#seePass{color:var(--pass-ink)}
+#seePass,#stationPassages{color:var(--pass-ink);font-size:12px;justify-content:flex-start;margin:6px 18px 0;padding:0 7px;min-height:28px}
+.passActions{flex-wrap:wrap;gap:8px}
+#roster.passRows{height:min(50dvh,500px);margin-top:4px}
+#roster.passRows button{grid-template-columns:1.1fr 1fr 1.4fr 58px;padding-inline:6px}
+#roster.passRows b,#roster.passRows time{font-size:13px}
+#roster.passRows small{font-size:12px;text-align:right}
+#modal .passNote{font-size:12px;line-height:1.55;margin:9px 0}
+@media(max-width:760px){
+  .yardHead{padding-block:6px;gap:4px 6px}
+  #yardPasses{font-size:11px;padding:3px 6px}
+  #yardCoverage{font-size:10px}
+  .yardKey{flex-wrap:wrap;line-height:1.3;padding-block:5px}
+}
+@media(max-width:560px){
+  .yardHead{justify-content:flex-start}
+  #yardCoverage{flex-basis:100%;margin:0;word-spacing:0}
+  #yardPasses{margin-left:auto}
+  #roster.passRows button{grid-template-columns:1fr 1fr 52px;grid-template-rows:18px 16px;gap:0 3px;padding:2px 3px}
+  #roster.passRows b,#roster.passRows time{font-size:11px}
+  #roster.passRows small{grid-column:3;grid-row:1;font-size:11px}
+  #roster.passRows span{grid-column:1/-1;grid-row:2;color:var(--soft);font-size:11px}
+  .passActions button{font-size:12px;padding:6px 8px}
+}
+.bYardGrid .passing{color:var(--pass-ink);font-weight:600}
+#yardPasses{max-width:min(225px,48vw);overflow:hidden;text-overflow:ellipsis;display:block}
